@@ -56,6 +56,9 @@ This Master Edition encompasses 8 widescreen content plates (10 total plates in 
 | **Tadabbur Contemplation Guide** | Markdown | Spiritual Application | 6 Contemplative Stations: Atom's Weight, Dawud's Iron, The Termite, Burst Dam, Proximity Fatigue & Solitary Walk | `06_TADABBUR/DEEPER-THOUGHT-TADABBUR-SABA.md` |
 | **Primary Research Dossier** | Markdown | Exegetical Discovery | Comprehensive lexical, historical, and thematic research on Surah Saba | `01_RESEARCH/DEEPER-THOUGHT-RESEARCH-SABA.md` |
 | **Verification & QA Audit** | Markdown | Claim-Level Provenance | 24 core theological, historical, and legal claims verified Tier-1 with Sunni consensus | `02_VERIFICATION/DEEPER-THOUGHT-VERIFY-SABA.md` |
+| **Flagship Video Master** | MP4 (H.264/AAC) | ~75.0 MB | Full 720p HD Master (1280x720, 24fps) with Section 40D curated living creation slow-mo, discrete trademark watermark, zero burned subtitles. | `10_VIDEO/renders/QURAN-COMEBACK-EP34-FULL-MASTER.mp4` |
+| **Vertical Short (Cut A)** | MP4 (H.264/AAC) | ~13.0 MB | 9:16 Vertical Cut (720x1280, 24fps) for YouTube Shorts & Instagram Reels. | `10_VIDEO/renders/QURAN-COMEBACK-EP34-SHORT-001A.mp4` |
+| **Studio Master Audio** | MP3 (192 kbps) | ~6.5 MB | Broadcast narration mastered to -14 LUFS (EBU R128), 48kHz, Zero Music Policy with Halal nature foley beds. | `11_AUDIO/EP34_audio.mp3` |
 
 ---
 
