@@ -1,5 +1,5 @@
 // Huurs Studio — Quran Study Portal & Digital Vault Service Worker
-const CACHE_NAME = 'huurs-quran-vault-v1';
+const CACHE_NAME = 'huurs-quran-vault-v2';
 const CORE_ASSETS = [
   './',
   './START_HERE.html',
@@ -9,6 +9,7 @@ const CORE_ASSETS = [
   './icons/icon-512.png',
   './icons/icon.svg',
   './icons/favicon.png',
+  './10_VIDEO/seasons_manifest.js',
   './12_PRODUCTS/SACRED_CONCEPTS_EXPLAINED.html'
 ];
 
@@ -45,6 +46,11 @@ self.addEventListener('fetch', (event) => {
 
   // Ignore non-http(s) requests (e.g. chrome-extension://)
   if (!event.request.url.startsWith('http')) return;
+
+  // Bypass service worker cache for video streaming / Range requests
+  if (event.request.headers.has('range') || event.request.url.includes('.mp4')) {
+    return;
+  }
 
   event.respondWith(
     caches.match(event.request).then((cachedResponse) => {

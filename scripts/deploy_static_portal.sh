@@ -18,8 +18,22 @@ cp "$ROOT_DIR/manifest.json" "$DEPLOY_DIR/manifest.json"
 cp "$ROOT_DIR/sw.js" "$DEPLOY_DIR/sw.js"
 cp -r "$ROOT_DIR/icons" "$DEPLOY_DIR/"
 
-# Copy to docs/ for GitHub Pages
-cp -r "$DEPLOY_DIR"/* "$DOCS_DIR/"
+# Copy to docs/ for GitHub Pages (excluding symlinks to avoid duplicate large data)
+cp "$DEPLOY_DIR/portal.html" "$DOCS_DIR/portal.html"
+cp "$DEPLOY_DIR/index.html" "$DOCS_DIR/index.html"
+cp "$DEPLOY_DIR/guide.html" "$DOCS_DIR/guide.html"
+cp "$DEPLOY_DIR/manifest.json" "$DOCS_DIR/manifest.json"
+cp "$DEPLOY_DIR/sw.js" "$DOCS_DIR/sw.js"
+cp -r "$DEPLOY_DIR/icons" "$DOCS_DIR/"
 touch "$DOCS_DIR/.nojekyll"
+
+# Symlink multimedia directories for local and static reviews
+[ -e "$DEPLOY_DIR/10_VIDEO" ] || ln -s ../../10_VIDEO "$DEPLOY_DIR/10_VIDEO"
+[ -e "$DEPLOY_DIR/08_SCRIPTS" ] || ln -s ../../08_SCRIPTS "$DEPLOY_DIR/08_SCRIPTS"
+[ -e "$DEPLOY_DIR/11_AUDIO" ] || ln -s ../../11_AUDIO "$DEPLOY_DIR/11_AUDIO"
+
+[ -e "$DOCS_DIR/10_VIDEO" ] || ln -s ../10_VIDEO "$DOCS_DIR/10_VIDEO"
+[ -e "$DOCS_DIR/08_SCRIPTS" ] || ln -s ../08_SCRIPTS "$DOCS_DIR/08_SCRIPTS"
+[ -e "$DOCS_DIR/11_AUDIO" ] || ln -s ../11_AUDIO "$DOCS_DIR/11_AUDIO"
 
 echo "✅ PWA deployment packages updated and ready for GitHub Pages / Cloudflare Pages / Local Review!"
