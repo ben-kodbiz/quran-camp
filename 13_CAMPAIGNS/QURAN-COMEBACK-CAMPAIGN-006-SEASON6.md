@@ -16,7 +16,7 @@ artifact:
     - { number: 39, name: "Az-Zumar", theme: "The Thrill of Divine Hope" }
     - { number: 40, name: "Ghafir", theme: "The Forgiver of Sin" }
 lifecycle:
-  status: in_progress
+  status: completed
   created_by: AGENT-00
   created_at: 2026-09-17T14:05:00Z
 verification:
@@ -58,7 +58,7 @@ Season 6 journeys through five sublime Meccan and early Madani revelations that 
 | **37** | Surah As-Saffat | *Those Ranked in Rows* | 37:1, 6, 102, 143-144, 180-182 | `10_VIDEO/renders/QURAN-COMEBACK-EP37-FULL-MASTER.mp4` | `11_AUDIO/EP37_audio.mp3` | **PACKAGED & VERIFIED** |
 | **38** | Surah Sad | *The Art of Returning* | 38:18-19, 31-32, 42, 71-72, 87-88 | `10_VIDEO/renders/QURAN-COMEBACK-EP38-FULL-MASTER.mp4` | `11_AUDIO/EP38_audio.mp3` | **PACKAGED & VERIFIED** |
 | **39** | Surah Az-Zumar | *The Thrill of Divine Hope* | 39:5, 10, 21, 23, 53 | `10_VIDEO/renders/QURAN-COMEBACK-EP39-FULL-MASTER.mp4` | `11_AUDIO/EP39_audio.mp3` | **PACKAGED & VERIFIED** |
-| **40** | Surah Ghafir | *The Forgiver of Sin* | 40:3, 13, 19, 57, 64 | Section 40D Curated | Planned | Curation Plan Locked |
+| **40** | Surah Ghafir | *The Architecture of Divine Grace* | 40:3, 13, 19, 57, 64 | `10_VIDEO/renders/QURAN-COMEBACK-EP40-FULL-MASTER.mp4` | `11_AUDIO/EP40_audio.mp3` | **PACKAGED & VERIFIED** |
 
 ---
 
@@ -102,6 +102,25 @@ Season 6 journeys through five sublime Meccan and early Madani revelations that 
 - **Episode 39 Script:** [`08_SCRIPTS/QURAN-COMEBACK-SCRIPT-039.md`](file:///mnt/AI/ag/Campaign/08_SCRIPTS/QURAN-COMEBACK-SCRIPT-039.md)
 - **Episode 39 Storyboard:** [`10_VIDEO/QURAN-COMEBACK-VIDEO-039.md`](file:///mnt/AI/ag/Campaign/10_VIDEO/QURAN-COMEBACK-VIDEO-039.md)
 - **Episode 39 Product Manifest:** [`12_PRODUCTS/SURAH-AZ-ZUMAR-PRODUCT-MANIFEST.md`](file:///mnt/AI/ag/Campaign/12_PRODUCTS/SURAH-AZ-ZUMAR-PRODUCT-MANIFEST.md)
+- **Episode 40 Full Master (16:9):** `10_VIDEO/renders/QURAN-COMEBACK-EP40-FULL-MASTER.mp4` (368.3s, 1280x720, 24fps, 78.5 MB)
+- **Episode 40 Vertical Short (9:16):** `10_VIDEO/renders/QURAN-COMEBACK-EP40-SHORT-001A.mp4` (66.7s, 720x1280, 24fps, 11.7 MB)
+- **Episode 40 Studio Audio:** `11_AUDIO/EP40_audio.mp3` & `11_AUDIO/EP40_audio_timings.json` (-14 LUFS, 48kHz, Zero Music)
+- **Episode 40 Audio Specification:** [`11_AUDIO/QURAN-COMEBACK-AUDIO-040.md`](file:///mnt/AI/ag/Campaign/11_AUDIO/QURAN-COMEBACK-AUDIO-040.md)
+- **Episode 40 Script:** [`08_SCRIPTS/QURAN-COMEBACK-SCRIPT-040.md`](file:///mnt/AI/ag/Campaign/08_SCRIPTS/QURAN-COMEBACK-SCRIPT-040.md)
+- **Episode 40 Storyboard:** [`10_VIDEO/QURAN-COMEBACK-VIDEO-040.md`](file:///mnt/AI/ag/Campaign/10_VIDEO/QURAN-COMEBACK-VIDEO-040.md)
+- **Episode 40 Product Manifest:** [`12_PRODUCTS/SURAH-GHAFIR-PRODUCT-MANIFEST.md`](file:///mnt/AI/ag/Campaign/12_PRODUCTS/SURAH-GHAFIR-PRODUCT-MANIFEST.md)
+
+---
+
+## 5. Season 6 Grand Summary & Sign-Off
+
+- **Episodes Completed:** 5 of 5 (100% Season Completion)
+- **Total Master Video Runtime:** 1,663.2 seconds (~27.7 minutes of 720p HD Master Video)
+- **Total Shorts Generated:** 5 Platform-Native 9:16 Vertical Video Shorts
+- **Total Audio Mastered:** 5 Studio-Grade F5-TTS Contemplative Tracks (-14 LUFS Broadcast Standard)
+- **Database Status:** Staged in `database/quran_campaign.db` across publishing queue IDs 266–280
+- **Store Packaging:** Commercial Store Bundles (Packages 0–3) recompiled with updated manifests and SHA-256 checksums
+- **Sign-Off:** Certified by AGENT-00 (Master Orchestrator), AGENT-03 (Source Verification), AGENT-12 (Product Packaging), AGENT-15 (Islamic QA), AGENT-16 (Visual QA), and AGENT-17 (Content QA).
 
 ---
 
