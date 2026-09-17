@@ -58,6 +58,13 @@ In response to the user's directive for an expanded, ultra-detailed edition, Sur
 | **Tadabbur Contemplation Guide** | Markdown | Spiritual Application | 8 Contemplative Stations: Epistemic Anchor, The Running Believer, Acoustic Blast, Green Fire, etc. | `06_TADABBUR/DEEPER-THOUGHT-TADABBUR-YASIN.md` |
 | **Primary Research Dossier** | Markdown | Exegetical Discovery | Comprehensive lexical, historical, and thematic research on Surah Ya-Sin | `01_RESEARCH/DEEPER-THOUGHT-RESEARCH-YASIN.md` |
 | **Verification & QA Audit** | Markdown | Claim-Level Provenance | 24 core theological, historical, and physical claims verified Tier-1 with Sunni consensus | `02_VERIFICATION/DEEPER-THOUGHT-VERIFY-YASIN.md` |
+| **Episode 36 Production Script** | Markdown | Production Directives | Flagship video narrative script for Surah Ya-Sin (36:33, 36, 38, 41, 82) | `08_SCRIPTS/QURAN-COMEBACK-SCRIPT-036.md` |
+| **Episode 36 Curated Storyboard** | Markdown | Visual Storyboard | Section 40D semantic curation plan & shot list across 5 curated scenes | `10_VIDEO/QURAN-COMEBACK-VIDEO-036.md` |
+| **Episode 36 Audio Specification** | Markdown | Acoustic Directives | Voice cloning cadence, foley bed mixing, EBU R128 (-14 LUFS) standard | `11_AUDIO/QURAN-COMEBACK-AUDIO-036.md` |
+| **Episode 36 Video Master (16:9)** | Video MP4 | 1280 &times; 720 HD | 5 curated 720p HD nature scenes with slow-motion interpolation & watermark | `10_VIDEO/renders/QURAN-COMEBACK-EP36-FULL-MASTER.mp4` |
+| **Episode 36 Vertical Short (9:16)** | Video MP4 | 720 &times; 1280 Vertical Cut | Hook-focused vertical cut for YouTube Shorts / Reels / TikTok | `10_VIDEO/renders/QURAN-COMEBACK-EP36-SHORT-001A.mp4` |
+| **Episode 36 Master Audio** | Audio MP3 | 48kHz / 192kbps / -14 LUFS | Studio-grade F5-TTS narration with halal acoustic environmental foley | `11_AUDIO/EP36_audio.mp3` |
+| **Episode 36 Assembly Script** | Python / FFmpeg | Automated Assembly Pipeline | Standalone CLI script executing continuous slow-motion video assembly | `scripts/assemble_ep36_full_master.py` |
 
 ---
 
