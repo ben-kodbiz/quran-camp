@@ -55,7 +55,7 @@ Season 6 journeys through five sublime Meccan and early Madani revelations that 
 | Ep | Surah Examined | Core Theme | Ayat | Master Video | Master Audio | Packaging Status |
 |:---|:---|:---|:---|:---|:---|:---|
 | **36** | Surah Ya-Sin | *The Pulse of Resurrection* | 36:33, 36, 38, 41, 82 | `10_VIDEO/renders/QURAN-COMEBACK-EP36-FULL-MASTER.mp4` | `11_AUDIO/EP36_audio.mp3` | **PACKAGED & VERIFIED** |
-| **37** | Surah As-Saffat | *Those Ranked in Rows* | 37:1, 6, 102, 144, 180 | Section 40D Curated | Planned | Curation Plan Locked |
+| **37** | Surah As-Saffat | *Those Ranked in Rows* | 37:1, 6, 102, 143-144, 180-182 | `10_VIDEO/renders/QURAN-COMEBACK-EP37-FULL-MASTER.mp4` | `11_AUDIO/EP37_audio.mp3` | **PACKAGED & VERIFIED** |
 | **38** | Surah Sad | *The Art of Returning* | 38:18, 31, 42, 71, 88 | Section 40D Curated | Planned | Curation Plan Locked |
 | **39** | Surah Az-Zumar | *The Thrill of Divine Hope* | 39:5, 10, 21, 23, 53 | Section 40D Curated | Planned | Curation Plan Locked |
 | **40** | Surah Ghafir | *The Forgiver of Sin* | 40:3, 13, 19, 57, 64 | Section 40D Curated | Planned | Curation Plan Locked |
@@ -81,6 +81,13 @@ Season 6 journeys through five sublime Meccan and early Madani revelations that 
 - **Episode 36 Script:** [`08_SCRIPTS/QURAN-COMEBACK-SCRIPT-036.md`](file:///mnt/AI/ag/Campaign/08_SCRIPTS/QURAN-COMEBACK-SCRIPT-036.md)
 - **Episode 36 Storyboard:** [`10_VIDEO/QURAN-COMEBACK-VIDEO-036.md`](file:///mnt/AI/ag/Campaign/10_VIDEO/QURAN-COMEBACK-VIDEO-036.md)
 - **Episode 36 Product Manifest:** [`12_PRODUCTS/SURAH-YASIN-PRODUCT-MANIFEST.md`](file:///mnt/AI/ag/Campaign/12_PRODUCTS/SURAH-YASIN-PRODUCT-MANIFEST.md)
+- **Episode 37 Full Master (16:9):** `10_VIDEO/renders/QURAN-COMEBACK-EP37-FULL-MASTER.mp4` (332.9s, 1280x720, 24fps, 69.9 MB)
+- **Episode 37 Vertical Short (9:16):** `10_VIDEO/renders/QURAN-COMEBACK-EP37-SHORT-001A.mp4` (63.2s, 720x1280, 24fps, 8.5 MB)
+- **Episode 37 Studio Audio:** `11_AUDIO/EP37_audio.mp3` & `11_AUDIO/EP37_audio_timings.json` (-14 LUFS, 48kHz, Zero Music)
+- **Episode 37 Audio Specification:** [`11_AUDIO/QURAN-COMEBACK-AUDIO-037.md`](file:///mnt/AI/ag/Campaign/11_AUDIO/QURAN-COMEBACK-AUDIO-037.md)
+- **Episode 37 Script:** [`08_SCRIPTS/QURAN-COMEBACK-SCRIPT-037.md`](file:///mnt/AI/ag/Campaign/08_SCRIPTS/QURAN-COMEBACK-SCRIPT-037.md)
+- **Episode 37 Storyboard:** [`10_VIDEO/QURAN-COMEBACK-VIDEO-037.md`](file:///mnt/AI/ag/Campaign/10_VIDEO/QURAN-COMEBACK-VIDEO-037.md)
+- **Episode 37 Product Manifest:** [`12_PRODUCTS/SURAH-AS-SAFFAT-PRODUCT-MANIFEST.md`](file:///mnt/AI/ag/Campaign/12_PRODUCTS/SURAH-AS-SAFFAT-PRODUCT-MANIFEST.md)
 
 ---
 
