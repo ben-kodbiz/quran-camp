@@ -70,6 +70,8 @@ Have you ever stopped to ask: What did Allah Himself say this Book was for?"
 
 $$\text{ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ}$$
 
+«Dhālikal-kitābu lā rayba fīh, hudan lil-muttaqīn.»
+
 *‘This is the Book! There is no doubt about it—a guide for those mindful of Allah.’*
 
 Notice what Allah called it. He didn’t call it an encyclopedia. He didn’t call it an ornament for your shelf.  

@@ -19,6 +19,7 @@ RENDERS_DIR = os.path.join(ROOT_DIR, "10_VIDEO/renders")
 AUDIO_DIR = os.path.join(ROOT_DIR, "11_AUDIO")
 CAPTIONS_DIR = os.path.join(ROOT_DIR, "10_VIDEO/captions")
 OUTPUT_JSON = os.path.join(ROOT_DIR, "10_VIDEO/seasons_manifest.json")
+OUTPUT_JS = os.path.join(ROOT_DIR, "10_VIDEO/seasons_manifest.js")
 
 os.makedirs(CAPTIONS_DIR, exist_ok=True)
 
@@ -177,8 +178,9 @@ def generate_vtt_subtitles(ep_num, sections, total_duration, vtt_path):
                 if p_end <= p_start:
                     p_end = p_start + 1.0
                     
-                # Wrap text to 60 chars per line for subtitle readability
-                words = para.split()
+                # Clean LaTeX and markdown from subtitle display text
+                clean_p = para.replace("$$", "").replace("\\text{", "").replace("}", "").replace("**", "")
+                words = clean_p.split()
                 lines = []
                 curr_line = []
                 curr_len = 0
@@ -256,6 +258,29 @@ def build_all():
         
         sections = parse_script_sections(script_content)
         
+        # Synchronize section timings from F5-TTS audio timings JSON if present
+        timings_path = os.path.join(ROOT_DIR, f"11_AUDIO/EP{ep_num:02d}_audio_timings.json")
+        if not os.path.exists(timings_path):
+            timings_path = os.path.join(ROOT_DIR, f"11_AUDIO/EP{ep_num}_audio_timings.json")
+            
+        if os.path.exists(timings_path):
+            try:
+                with open(timings_path, "r", encoding="utf-8") as tf:
+                    tdata = json.load(tf)
+                t_sections = tdata.get("sections", [])
+                cur_time = 0.0
+                for s_i, s_obj in enumerate(sections):
+                    if s_i < len(t_sections):
+                        s_dur = float(t_sections[s_i].get("duration", 0.0))
+                        s_start = cur_time
+                        s_end = cur_time + s_dur
+                        cur_time = s_end
+                        s_obj["start_time_sec"] = round(s_start, 2)
+                        s_obj["end_time_sec"] = round(s_end, 2)
+                        s_obj["timecode_display"] = f"{int(s_start // 60):02d}:{int(s_start % 60):02d} – {int(s_end // 60):02d}:{int(s_end % 60):02d}"
+            except Exception as e:
+                pass
+        
         # Fix last section end time
         if sections and (sections[-1]["end_time_sec"] == 0.0 or sections[-1]["end_time_sec"] < sections[-1]["start_time_sec"]):
             sections[-1]["end_time_sec"] = duration_sec
@@ -300,10 +325,13 @@ def build_all():
 
     with open(OUTPUT_JSON, "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=2, ensure_ascii=False)
+
+    with open(OUTPUT_JS, "w", encoding="utf-8") as f:
+        f.write("window.HUURS_SEASONS_DATA = " + json.dumps(manifest, ensure_ascii=False) + ";\n")
         
     print("-" * 72)
     print(f"✅ Generated {len(all_episodes)} accessible episode manifests and WebVTT caption files.")
-    print(f"Saved to: {OUTPUT_JSON}")
+    print(f"Saved to: {OUTPUT_JSON} and {OUTPUT_JS}")
     print(f"Total Video Runtime: {manifest['total_master_duration_sec'] / 60:.1f} minutes ({manifest['total_master_storage_mb']:.1f} MB)")
     print("=" * 72)
 
