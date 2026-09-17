@@ -22,10 +22,10 @@ source_layer:
   translation_reference: "The Clear Quran (Dr. Mustafa Khattab)"
 
 lifecycle:
-  status: active
+  status: completed
   created_by: AGENT-00
   created_at: 2026-09-17T13:30:00Z
-  updated_at: 2026-09-17T13:30:00Z
+  updated_at: 2026-09-18T02:20:00Z
 
 provenance:
   parent_artifacts:
@@ -83,10 +83,10 @@ Every episode strictly implements:
 | Ep | Surah Examined | Core Theme | Ayat | Master Video | Master Audio | Packaging Status |
 |:---|:---|:---|:---|:---|:---|:---|
 | **31** | Surah Luqman | *The Architecture of Wisdom* | 31:16, 27, 29, 17, 19 | `10_VIDEO/renders/QURAN-COMEBACK-EP31-FULL-MASTER.mp4` | `11_AUDIO/EP31_audio.mp3` | **PACKAGED & VERIFIED** |
-| **32** | Surah As-Sajdah | *The Honour of the Forehead* | 32:7, 16, 17, 27, 15 | Section 40D Curated | Planned | Curation Plan Locked |
-| **33** | Surah Al-Ahzab | *The Cosmic Trust* | 33:9, 21, 41, 72, 46 | Section 40D Curated | Planned | Curation Plan Locked |
-| **34** | Surah Saba | *The Philosophy of Gratitude* | 34:10, 12, 15, 16, 39 | Section 40D Curated | Planned | Curation Plan Locked |
-| **35** | Surah Fatir | *The Self-Sufficient Creator* | 35:1, 9, 12, 27, 28 | Section 40D Curated | Planned | Curation Plan Locked |
+| **32** | Surah As-Sajdah | *The Honour of the Forehead* | 32:7, 16, 17, 27, 15 | `10_VIDEO/renders/QURAN-COMEBACK-EP32-FULL-MASTER.mp4` | `11_AUDIO/EP32_audio.mp3` | **PACKAGED & VERIFIED** |
+| **33** | Surah Al-Ahzab | *The Cosmic Trust* | 33:9, 21, 41, 72, 46 | `10_VIDEO/renders/QURAN-COMEBACK-EP33-FULL-MASTER.mp4` | `11_AUDIO/EP33_audio.mp3` | **PACKAGED & VERIFIED** |
+| **34** | Surah Saba | *The Philosophy of Gratitude* | 34:10, 12, 15, 16, 39 | `10_VIDEO/renders/QURAN-COMEBACK-EP34-FULL-MASTER.mp4` | `11_AUDIO/EP34_audio.mp3` | **PACKAGED & VERIFIED** |
+| **35** | Surah Fatir | *The Self-Sufficient Creator* | 35:1, 9, 12, 27, 28 | `10_VIDEO/renders/QURAN-COMEBACK-EP35-FULL-MASTER.mp4` | `11_AUDIO/EP35_audio.mp3` | **PACKAGED & VERIFIED** |
 
 ---
 
@@ -101,3 +101,31 @@ Every episode strictly implements:
 - **Episode 31 Script:** [`08_SCRIPTS/QURAN-COMEBACK-SCRIPT-031.md`](file:///mnt/AI/ag/Campaign/08_SCRIPTS/QURAN-COMEBACK-SCRIPT-031.md)
 - **Episode 31 Storyboard:** [`10_VIDEO/QURAN-COMEBACK-VIDEO-031.md`](file:///mnt/AI/ag/Campaign/10_VIDEO/QURAN-COMEBACK-VIDEO-031.md)
 - **Episode 31 Product Manifest:** [`12_PRODUCTS/SURAH-LUQMAN-PRODUCT-MANIFEST.md`](file:///mnt/AI/ag/Campaign/12_PRODUCTS/SURAH-LUQMAN-PRODUCT-MANIFEST.md)
+- **Episode 32 Full Master (16:9):** `10_VIDEO/renders/QURAN-COMEBACK-EP32-FULL-MASTER.mp4` (308.7s, 1280x720, 24fps, 63.3 MB)
+- **Episode 32 Vertical Short (9:16):** `10_VIDEO/renders/QURAN-COMEBACK-EP32-SHORT-001A.mp4` (61.3s, 720x1280, 24fps, 9.7 MB)
+- **Episode 32 Studio Audio:** `11_AUDIO/EP32_audio.mp3` & `11_AUDIO/EP32_audio_timings.json` (-14 LUFS, 48kHz, Zero Music)
+- **Episode 32 Audio Specification:** [`11_AUDIO/QURAN-COMEBACK-AUDIO-032.md`](file:///mnt/AI/ag/Campaign/11_AUDIO/QURAN-COMEBACK-AUDIO-032.md)
+- **Episode 32 Script:** [`08_SCRIPTS/QURAN-COMEBACK-SCRIPT-032.md`](file:///mnt/AI/ag/Campaign/08_SCRIPTS/QURAN-COMEBACK-SCRIPT-032.md)
+- **Episode 32 Storyboard:** [`10_VIDEO/QURAN-COMEBACK-VIDEO-032.md`](file:///mnt/AI/ag/Campaign/10_VIDEO/QURAN-COMEBACK-VIDEO-032.md)
+- **Episode 32 Product Manifest:** [`12_PRODUCTS/SURAH-AS-SAJDAH-PRODUCT-MANIFEST.md`](file:///mnt/AI/ag/Campaign/12_PRODUCTS/SURAH-AS-SAJDAH-PRODUCT-MANIFEST.md)
+- **Episode 33 Full Master (16:9):** `10_VIDEO/renders/QURAN-COMEBACK-EP33-FULL-MASTER.mp4` (319.1s, 1280x720, 24fps, 74.4 MB)
+- **Episode 33 Vertical Short (9:16):** `10_VIDEO/renders/QURAN-COMEBACK-EP33-SHORT-001A.mp4` (70.1s, 720x1280, 24fps, 15.6 MB)
+- **Episode 33 Studio Audio:** `11_AUDIO/EP33_audio.mp3` & `11_AUDIO/EP33_audio_timings.json` (-14 LUFS, 48kHz, Zero Music)
+- **Episode 33 Audio Specification:** [`11_AUDIO/QURAN-COMEBACK-AUDIO-033.md`](file:///mnt/AI/ag/Campaign/11_AUDIO/QURAN-COMEBACK-AUDIO-033.md)
+- **Episode 33 Script:** [`08_SCRIPTS/QURAN-COMEBACK-SCRIPT-033.md`](file:///mnt/AI/ag/Campaign/08_SCRIPTS/QURAN-COMEBACK-SCRIPT-033.md)
+- **Episode 33 Storyboard:** [`10_VIDEO/QURAN-COMEBACK-VIDEO-033.md`](file:///mnt/AI/ag/Campaign/10_VIDEO/QURAN-COMEBACK-VIDEO-033.md)
+- **Episode 33 Product Manifest:** [`12_PRODUCTS/SURAH-AL-AHZAB-PRODUCT-MANIFEST.md`](file:///mnt/AI/ag/Campaign/12_PRODUCTS/SURAH-AL-AHZAB-PRODUCT-MANIFEST.md)
+- **Episode 34 Full Master (16:9):** `10_VIDEO/renders/QURAN-COMEBACK-EP34-FULL-MASTER.mp4` (317.0s, 1280x720, 24fps, 65.7 MB)
+- **Episode 34 Vertical Short (9:16):** `10_VIDEO/renders/QURAN-COMEBACK-EP34-SHORT-001A.mp4` (64.4s, 720x1280, 24fps, 16.1 MB)
+- **Episode 34 Studio Audio:** `11_AUDIO/EP34_audio.mp3` & `11_AUDIO/EP34_audio_timings.json` (-14 LUFS, 48kHz, Zero Music)
+- **Episode 34 Audio Specification:** [`11_AUDIO/QURAN-COMEBACK-AUDIO-034.md`](file:///mnt/AI/ag/Campaign/11_AUDIO/QURAN-COMEBACK-AUDIO-034.md)
+- **Episode 34 Script:** [`08_SCRIPTS/QURAN-COMEBACK-SCRIPT-034.md`](file:///mnt/AI/ag/Campaign/08_SCRIPTS/QURAN-COMEBACK-SCRIPT-034.md)
+- **Episode 34 Storyboard:** [`10_VIDEO/QURAN-COMEBACK-VIDEO-034.md`](file:///mnt/AI/ag/Campaign/10_VIDEO/QURAN-COMEBACK-VIDEO-034.md)
+- **Episode 34 Product Manifest:** [`12_PRODUCTS/SURAH-SABA-PRODUCT-MANIFEST.md`](file:///mnt/AI/ag/Campaign/12_PRODUCTS/SURAH-SABA-PRODUCT-MANIFEST.md)
+- **Episode 35 Full Master (16:9):** `10_VIDEO/renders/QURAN-COMEBACK-EP35-FULL-MASTER.mp4` (369.4s, 1280x720, 24fps, 91.0 MB)
+- **Episode 35 Vertical Short (9:16):** `10_VIDEO/renders/QURAN-COMEBACK-EP35-SHORT-001A.mp4` (75.1s, 720x1280, 24fps, 9.7 MB)
+- **Episode 35 Studio Audio:** `11_AUDIO/EP35_audio.mp3` & `11_AUDIO/EP35_audio_timings.json` (-14 LUFS, 48kHz, Zero Music)
+- **Episode 35 Audio Specification:** [`11_AUDIO/QURAN-COMEBACK-AUDIO-035.md`](file:///mnt/AI/ag/Campaign/11_AUDIO/QURAN-COMEBACK-AUDIO-035.md)
+- **Episode 35 Script:** [`08_SCRIPTS/QURAN-COMEBACK-SCRIPT-035.md`](file:///mnt/AI/ag/Campaign/08_SCRIPTS/QURAN-COMEBACK-SCRIPT-035.md)
+- **Episode 35 Storyboard:** [`10_VIDEO/QURAN-COMEBACK-VIDEO-035.md`](file:///mnt/AI/ag/Campaign/10_VIDEO/QURAN-COMEBACK-VIDEO-035.md)
+- **Episode 35 Product Manifest:** [`12_PRODUCTS/SURAH-FATIR-PRODUCT-MANIFEST.md`](file:///mnt/AI/ag/Campaign/12_PRODUCTS/SURAH-FATIR-PRODUCT-MANIFEST.md)
