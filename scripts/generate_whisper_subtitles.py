@@ -62,12 +62,31 @@ def format_timestamp(seconds: float) -> str:
     s = seconds % 60
     return f"{h:02d}:{m:02d}:{s:06.3f}"
 
+DOMAIN_CORRECTIONS = [
+    (r'\bwhat all are revealed\b', 'what Allah revealed'),
+    (r'\bin the kern\b', "in the Qur'an"),
+    (r'\bkern\b', "Qur'an"),
+    (r'\bcall, say to them\b', "Qul: 'Say to them'"),
+    (r'\bFa,\s*in\s*kaw\b', "Fa-innī Qarīb"),
+    (r'\bFa,\s*in\s*cow\b', "Fa-innī Qarīb"),
+    (r'\bis he Fa,\b', "is He far,"),
+    (r'\bis he Fa\b', "is He far"),
+    (r'\brecorded by a marmot,\s*Tirmidhi\b', "recorded by Imam at-Tirmidhi"),
+    (r'\ba marmot,\s*Tirmidhi\b', "Imam at-Tirmidhi"),
+    (r'\bfeels hare,\b', "feels haya',"),
+    (r'\bfeels hare\b', "feels haya'"),
+    (r'\bSahih al,\s*Bukhari\b', "Sahih al-Bukhari"),
+    (r'\bSahih al,\s*Muslim\b', "Sahih Muslim"),
+]
+
 def clean_sub_text(text: str) -> str:
-    """Sanitize text: remove em dashes per Antislop R-02, fix hyphens, apostrophes, and normalize spaces."""
+    """Sanitize text: remove em dashes per Antislop R-02, fix hyphens, apostrophes, Islamic terms, and normalize spaces."""
     text = text.replace("—", " - ").replace("–", " - ")
     text = re.sub(r'(\w+)\s+-\s*(\w+)', r'\1-\2', text)
     text = re.sub(r"\s+'\s*", "'", text)
     text = re.sub(r'\s+([,.:;?!])', r'\1', text)
+    for pat, repl in DOMAIN_CORRECTIONS:
+        text = re.sub(pat, repl, text, flags=re.IGNORECASE)
     text = re.sub(r'\s+', ' ', text).strip()
     return text
 

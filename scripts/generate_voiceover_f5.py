@@ -29,7 +29,7 @@ import soundfile as sf
 
 ROOT_DIR = "/mnt/AI/ag/Campaign"
 DEFAULT_REF_AUDIO = os.path.join(ROOT_DIR, "11_AUDIO/reference_voices/huurs_narrator_ep02.wav")
-DEFAULT_REF_TEXT = "If you ask ten people on the street what the Qur'an is, you'll get ten different answers."
+DEFAULT_REF_TEXT = "What if the answer to that emptiness inside you isn't another ten-minute lecture?"
 
 def parse_script(script_path):
     """Parses a Huurs markdown script and extracts spoken dialogue paragraphs across all sections."""
