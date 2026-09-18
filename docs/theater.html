@@ -1176,7 +1176,7 @@
         <div class="video-stage-wrapper">
           <div id="videoViewport" class="video-viewport">
             <video id="theaterMainVideo" playsinline preload="metadata">
-              <!-- Subtitle track overlay disabled; curated auditory text is available directly below the video -->
+              <track id="theaterSubtitlesTrack" default kind="subtitles" src="" srclang="en" label="English (Deaf / Hard-of-Hearing)">
               Your browser does not support HTML5 video playback.
             </video>
 
@@ -1227,8 +1227,13 @@
               <option value="1.5">1.5x</option>
             </select>
 
+            <!-- Closed Captions Toggle -->
+            <button id="btnCcToggle" class="theater-btn-pill active" onclick="toggleClosedCaptions()" title="Toggle Subtitles / Closed Captions (C)" aria-label="Toggle Closed Captions">
+              <span>💬</span> CC ON
+            </button>
+
             <!-- Curated Auditory Text Navigation -->
-            <button id="btnTextJump" class="theater-btn-pill" onclick="scrollToTranscript()" title="Jump to Curated Auditory Text Below (C)" aria-label="Jump to Curated Auditory Text Below">
+            <button id="btnTextJump" class="theater-btn-pill" onclick="scrollToTranscript()" title="Jump to Curated Auditory Text Below" aria-label="Jump to Curated Auditory Text Below">
               <span>📜</span> Auditory Text
             </button>
 
@@ -1461,7 +1466,7 @@
         <span class="kbd-badge">T</span>
       </div>
       <div class="shortcut-row">
-        <span>Jump to Auditory Text Below</span>
+        <span>Toggle Subtitles / Captions</span>
         <span class="kbd-badge">C</span>
       </div>
       <div class="shortcut-row">
@@ -1518,6 +1523,7 @@
       const formatLabel = document.getElementById('formatLabel');
       const formatIndicator = document.getElementById('formatIndicator');
       
+      const btnCcToggle = document.getElementById('btnCcToggle');
       const btnTextJump = document.getElementById('btnTextJump');
       const btnAutoNext = document.getElementById('btnAutoNext');
       const speedSelect = document.getElementById('speedSelect');
@@ -1617,13 +1623,11 @@
         const videoSrc = isVerticalFormat ? ep.short_video_url : ep.master_video_url;
         videoEl.src = videoSrc;
         
-        // Subtitles overlay disabled; users view curated auditory text below
-        if (subtitlesTrack) {
-          subtitlesTrack.src = '';
-        }
-        if (videoEl.textTracks) {
-          for (let i = 0; i < videoEl.textTracks.length; i++) {
-            videoEl.textTracks[i].mode = 'disabled';
+        // Update Subtitles Track with speech-aligned captions
+        if (ep.captions_vtt_url && subtitlesTrack) {
+          subtitlesTrack.src = ep.captions_vtt_url;
+          if (videoEl.textTracks && videoEl.textTracks[0]) {
+            videoEl.textTracks[0].mode = (btnCcToggle && btnCcToggle.classList.contains('active')) ? 'showing' : 'hidden';
           }
         }
 
@@ -1942,9 +1946,12 @@
           videoEl.src = currentEpisode.master_video_url;
         }
 
-        // Subtitles overlay disabled for now
-        if (subtitlesTrack) {
-          subtitlesTrack.src = '';
+        // Restore subtitles track
+        if (currentEpisode.captions_vtt_url && subtitlesTrack) {
+          subtitlesTrack.src = currentEpisode.captions_vtt_url;
+          if (videoEl.textTracks && videoEl.textTracks[0]) {
+            videoEl.textTracks[0].mode = (btnCcToggle && btnCcToggle.classList.contains('active')) ? 'showing' : 'hidden';
+          }
         }
 
         // Restore playback position
@@ -1967,7 +1974,22 @@
       };
 
       window.toggleClosedCaptions = function() {
-        window.scrollToTranscript();
+        const isCurrentlyActive = btnCcToggle && btnCcToggle.classList.contains('active');
+        if (isCurrentlyActive) {
+          btnCcToggle.classList.remove('active');
+          btnCcToggle.innerHTML = `<span>💬</span> CC OFF`;
+          if (videoEl.textTracks && videoEl.textTracks[0]) {
+            videoEl.textTracks[0].mode = 'hidden';
+          }
+          showToast("Subtitles Disabled");
+        } else if (btnCcToggle) {
+          btnCcToggle.classList.add('active');
+          btnCcToggle.innerHTML = `<span>💬</span> CC ON`;
+          if (videoEl.textTracks && videoEl.textTracks[0]) {
+            videoEl.textTracks[0].mode = 'showing';
+          }
+          showToast("Subtitles Enabled (Audio-Synced)");
+        }
       };
 
       window.toggleAutoAdvance = function() {
