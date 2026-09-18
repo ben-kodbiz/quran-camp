@@ -22,9 +22,9 @@ def sync_paid_package():
         <button id="pwaInstallBtn" class="btn btn-portal btn-sm" style="display:none;" onclick="triggerPwaInstall()">
           <span>📲</span> Install App
         </button>
-        <button class="btn btn-outline btn-sm" style="border-color: rgba(56, 189, 248, 0.45); color: #38bdf8;" onclick="switchView('video')">
+        <a href="theater.html" class="btn btn-outline btn-sm" style="border-color: rgba(56, 189, 248, 0.45); color: #38bdf8;" title="Open Dedicated Cinematic Video Theater & Deaf Accessibility Suite">
           <span>🎬</span> Video Theater (40)
-        </button>
+        </a>
         <a href="12_PRODUCTS/SACRED_CONCEPTS_EXPLAINED.html" target="_blank" class="btn btn-outline btn-sm" style="border-color: rgba(16, 185, 129, 0.4); color: #34d399;">
           <span>🌿</span> Ayāt al-Kawn & Terms
         </a>
@@ -41,9 +41,9 @@ def sync_paid_package():
         <button id="pwaInstallBtn" class="btn btn-portal btn-sm" style="display:none;" onclick="triggerPwaInstall()">
           <span>📲</span> Install App
         </button>
-        <button class="btn btn-outline btn-sm" style="border-color: rgba(56, 189, 248, 0.45); color: #38bdf8;" onclick="switchView('video')">
+        <a href="theater.html" class="btn btn-outline btn-sm" style="border-color: rgba(56, 189, 248, 0.45); color: #38bdf8;" title="Open Dedicated Cinematic Video Theater & Deaf Accessibility Suite">
           <span>🎬</span> Video Theater (40)
-        </button>
+        </a>
         <a href="12_PRODUCTS/SACRED_CONCEPTS_EXPLAINED.html" target="_blank" class="btn btn-outline btn-sm" style="border-color: rgba(16, 185, 129, 0.4); color: #34d399;">
           <span>🌿</span> Ayāt al-Kawn & Terms
         </a>
@@ -214,6 +214,16 @@ def sync_paid_package():
         f.write(html)
     with open(PAID_START_PATH, "w", encoding="utf-8") as f:
         f.write(html)
+
+    # Sync theater.html to paid package
+    theater_src = os.path.join(ROOT_DIR, "theater.html")
+    theater_dest = os.path.join(PAID_DIR, "theater.html")
+    if os.path.exists(theater_src):
+        with open(theater_src, "r", encoding="utf-8") as tf:
+            theater_html = tf.read()
+        with open(theater_dest, "w", encoding="utf-8") as tf:
+            tf.write(theater_html)
+        print(f"✅ Successfully synced {theater_dest}")
 
     print(f"✅ Successfully synced {PAID_INDEX_PATH}")
     print(f"✅ Successfully synced {PAID_START_PATH}")

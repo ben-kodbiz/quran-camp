@@ -288,6 +288,11 @@ def build_all():
         # Generate WebVTT closed captions for deaf/HoH
         generate_vtt_subtitles(ep_num, sections, duration_sec, vtt_abs)
         
+        # Clean em dashes from titles and paragraphs (Antislop R-02 compliance)
+        title = title.replace("—", ": ").replace("–", "-")
+        if "  " in title:
+            title = " ".join(title.split())
+
         s_num, s_name = get_season_for_ep(ep_num)
         
         ep_entry = {
@@ -297,7 +302,7 @@ def build_all():
             "surah_number": ep_num,
             "surah_name": SURAH_NAMES.get(ep_num, f"Surah {ep_num}"),
             "title": title,
-            "surah_examined": surah_desc,
+            "surah_examined": surah_desc.replace("—", ": "),
             "duration_seconds": round(duration_sec, 2),
             "duration_display": f"{int(duration_sec // 60)}:{int(duration_sec % 60):02d}",
             "master_video_url": master_mp4_rel,
@@ -315,7 +320,7 @@ def build_all():
         print(f"  ✓ Ep {ep_num:02d} ({ep_entry['surah_name']}): {ep_entry['title'][:36]}... | {ep_entry['duration_display']} | {len(sections)} sections -> VTT generated")
 
     manifest = {
-        "title": "Huurs Studio — Complete Video Theater & Deaf Accessibility Data Contract",
+        "title": "Huurs Studio: Complete Video Theater & Deaf Accessibility Data Contract",
         "total_episodes": len(all_episodes),
         "seasons_count": len(SEASONS_META),
         "total_master_duration_sec": round(sum(e["duration_seconds"] for e in all_episodes), 1),

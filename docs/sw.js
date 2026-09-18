@@ -1,9 +1,10 @@
-// Huurs Studio — Quran Study Portal & Digital Vault Service Worker
-const CACHE_NAME = 'huurs-quran-vault-v2';
+// Huurs Studio: Quran Study Portal & Digital Vault Service Worker
+const CACHE_NAME = 'huurs-quran-vault-v3';
 const CORE_ASSETS = [
   './',
   './START_HERE.html',
   './index.html',
+  './theater.html',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png',

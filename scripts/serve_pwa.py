@@ -156,6 +156,13 @@ class PWARangeHTTPRequestHandler(SimpleHTTPRequestHandler):
                 f.close()
             raise
 
+    def copyfile(self, source, outputfile):
+        """Silently handle client disconnects (BrokenPipe / ConnectionReset) during media chunk streaming."""
+        try:
+            super().copyfile(source, outputfile)
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+
     def do_OPTIONS(self):
         self.send_response(HTTPStatus.NO_CONTENT)
         self.end_headers()
@@ -169,6 +176,7 @@ class PWARangeHTTPRequestHandler(SimpleHTTPRequestHandler):
 def run(port=8181, directory=ROOT_DIR):
     os.chdir(directory)
     server_address = ('0.0.0.0', port)
+    ThreadingHTTPServer.allow_reuse_address = True
     httpd = ThreadingHTTPServer(server_address, PWARangeHTTPRequestHandler)
     httpd.daemon_threads = True
     print("=" * 72)
@@ -179,6 +187,7 @@ def run(port=8181, directory=ROOT_DIR):
     print("-" * 72)
     print("REVIEW LINKS FOR BROWSER:")
     print(f"  ▶ Master Campaign PWA Portal    : http://localhost:{port}/")
+    print(f"  ▶ Dedicated Video Theater (40)  : http://localhost:{port}/theater.html")
     print(f"  ▶ Master PWA App Entrypoint     : http://localhost:{port}/START_HERE.html")
     print(f"  ▶ Paid All-Access Offline Vault : http://localhost:{port}/paid_userlocal_package/START_HERE.html")
     print(f"  ▶ 114 Surahs Master Reader      : http://localhost:{port}/12_PRODUCTS/reader.html")
