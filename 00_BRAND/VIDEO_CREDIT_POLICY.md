@@ -92,3 +92,28 @@ All agents, subagents, prompt pipelines, and rendering scripts operating within 
 * **Discreet Trademark Watermark:** Every assembled master video and short cut must carry the subtle, low-opacity `HUURS STUDIO` watermark (`white@0.22`, IBM Plex Serif, lower-right corner) to prevent viewer distraction while protecting brand ownership.
 
 ---
+
+## 5. Local Derivation of Vertical Video (Zero Cloud Credits)
+
+* **Zero-Burn Rule:** Never spend cloud generation credits on separate vertical (9:16) clips when a 16:9 master is generated.
+* **FFmpeg Pan-Scan / Centered Crop Standard:**
+  All vertical shorts, reels, and stories must be derived locally on premise using:
+  ```bash
+  ffmpeg -y -i input_16x9.mp4 -vf "crop=in_h*9/16:in_h:(in_w-in_h*9/16)/2:0,scale=720:1280:flags=lanczos" -c:v libx264 -preset slow -crf 20 -c:a copy output_9x16.mp4
+  ```
+* **Immediate Vault Derivation:** Whenever a new master B-roll asset is placed in the studio vault, its 9:16 counterpart must be generated locally and archived under `_VERTICAL_9x16.mp4`.
+
+---
+
+## 6. Video Render Directory Organization Mandate
+
+* **Folder Hierarchy:**
+  All renders must be placed strictly within:
+  - `10_VIDEO/renders/<CAMPAIGN_NAME>/EP<XX>/` for episode masters, shorts, scene cuts, subtitles, and audit frames.
+  - `10_VIDEO/renders/VAULT/` for shared raw generative clips and master stock.
+* **Permanent Prohibition on Root Dumping:**
+  No video files may be saved directly to the root of `10_VIDEO/renders/` without being assigned to an episode folder or the vault.
+* **Symlink Backward Compatibility:**
+  Symlinks at the root level are maintained solely for compatibility with existing scripts and manifests. All new rendering code must write directly to the structured episode folders.
+
+---
