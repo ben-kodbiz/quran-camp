@@ -1,1 +1,4410 @@
-window.HUURS_SEASONS_DATA = {"title": "Huurs Studio: Complete Video Theater & Deaf Accessibility Data Contract", "total_episodes": 40, "seasons_count": 6, "total_master_duration_sec": 9730.8, "total_master_storage_mb": 2485.4, "episodes": [{"episode_number": 1, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 1, "surah_name": "Al-Fatihah", "title": "You Don't Need Another Islamic Video : You Need the Qur'an", "surah_examined": "Surah Al-Fatihah", "duration_seconds": 38.5, "duration_display": "0:38", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP01-FULL-MASTER.mp4", "master_size_mb": 23.0, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP01-SHORT-001A.mp4", "short_size_mb": 18.2, "audio_url": "11_AUDIO/EP01_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP01_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-001.md", "sections_count": 2, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:30", "start_time_sec": 0.0, "end_time_sec": 30.0, "title": "THE HOOK", "visual": "Static shot of an unopened Qur'an on a high wooden shelf. Cool morning shadows. Cut to a close-up of a glowing smartphone screen scrolling endlessly in a dark room. The screen suddenly turns black. Complete silence.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["What if the answer to that emptiness inside you... isn't another ten-minute lecture?", "What if the reason you feel so tired, so spiritually scattered... isn't that you lack Islamic reminders, but that you've spent months listening to everyone talk *about* Allah, without ever sitting down to listen to Allah Himself?", "Take an honest look at your day. We scroll through hundreds of religious posts. We save motivational reels we never re-watch. But the Book of Allah... sits quietly on a shelf.", "Today, let's stop scrolling. Let's come back."], "full_text": "What if the answer to that emptiness inside you... isn't another ten-minute lecture?\n\nWhat if the reason you feel so tired, so spiritually scattered... isn't that you lack Islamic reminders, but that you've spent months listening to everyone talk *about* Allah, without ever sitting down to listen to Allah Himself?\n\nTake an honest look at your day. We scroll through hundreds of religious posts. We save motivational reels we never re-watch. But the Book of Allah... sits quietly on a shelf.\n\nToday, let's stop scrolling. Let's come back."}, {"timecode_display": "00:00 - 00:38", "start_time_sec": 30.0, "end_time_sec": 38.5, "title": "THE AYAH & TRANSLATION", "visual": "Slow macro camera gliding across the textured cover of the Mushaf. Gentle hands open the page. A shaft of golden morning light falls across the Arabic script. The text appears on screen with immense negative space.", "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).", "paragraphs": ["In Surah Muhammad, verse 24, Allah asks a question that cuts straight through our excuses:", "$$\\text{أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا}$$", "Listen to that question carefully. Allah does not ask, *'Have they not memorized the entire book?'* He does not ask, *'Are they scholars of grammar?'*", "He asks: *Do they not reflect?*", "The word used here is *tadabbur*. The classical scholars explain that *tadabbur* comes from a root meaning the end or outcome of an affair. It means: do you not look past the surface of the words into what they mean for your life, your choices, and your return to Allah?"], "full_text": "In Surah Muhammad, verse 24, Allah asks a question that cuts straight through our excuses:\n\n$$\\text{أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا}$$\n\nListen to that question carefully. Allah does not ask, *'Have they not memorized the entire book?'* He does not ask, *'Are they scholars of grammar?'*\n\nHe asks: *Do they not reflect?*\n\nThe word used here is *tadabbur*. The classical scholars explain that *tadabbur* comes from a root meaning the end or outcome of an affair. It means: do you not look past the surface of the words into what they mean for your life, your choices, and your return to Allah?"}]}, {"episode_number": 2, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 2, "surah_name": "Al-Baqarah", "title": "What Is the Qur'an Actually For?", "surah_examined": "Surah Al-Baqarah", "duration_seconds": 206.43, "duration_display": "3:26", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP02-FULL-MASTER.mp4", "master_size_mb": 42.2, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP02-SHORT-001A.mp4", "short_size_mb": 4.9, "audio_url": "11_AUDIO/EP02_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP02_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-002.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:30", "start_time_sec": 0.0, "end_time_sec": 30.91, "title": "THE HOOK", "visual": "A solitary traveler standing on an elevated ridge at dawn, looking across an immense desert horizon as gentle wind stirs the sand. Wide cinematic framing, spacious negative sky.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["If you ask ten people on the street what the Qur'an is, you'll get ten different answers.", "Some treat it like an ancient historical chronicle. Some treat it like a book of complex legal statutes. And some treat it like a decorative talisman—wrapped in velvet, placed on the highest shelf in the house, kissed when touched, but never actually read.", "Have you ever stopped to ask: What did Allah Himself say this Book was for?"], "full_text": "If you ask ten people on the street what the Qur'an is, you'll get ten different answers.\n\nSome treat it like an ancient historical chronicle. Some treat it like a book of complex legal statutes. And some treat it like a decorative talisman—wrapped in velvet, placed on the highest shelf in the house, kissed when touched, but never actually read.\n\nHave you ever stopped to ask: What did Allah Himself say this Book was for?"}, {"timecode_display": "00:30 – 01:12", "start_time_sec": 30.91, "end_time_sec": 72.57, "title": "THE AYAH & TRANSLATION", "visual": "Macro camera gliding over an open page of Surah Al-Baqarah. Morning window light illuminates the first verses. Text appears with clean, spacious typography.", "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).", "paragraphs": ["Right at the very opening of the Qur'an, in the second verse of Surah Al-Baqarah, Allah defines His Book in five unforgettable words:", "$$\\text{ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ}$$", "«Dhālikal-kitābu lā rayba fīh, hudan lil-muttaqīn.»", "Notice what Allah called it. He didn't call it an encyclopedia. He didn't call it an ornament for your shelf. He called it **Hudan**: *Guidance.*", "A guide is not something you display on a wall. A guide is a map you consult when you are lost in the dark and need to know which step to take next."], "full_text": "Right at the very opening of the Qur'an, in the second verse of Surah Al-Baqarah, Allah defines His Book in five unforgettable words:\n\n$$\\text{ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ}$$\n\n«Dhālikal-kitābu lā rayba fīh, hudan lil-muttaqīn.»\n\nNotice what Allah called it. He didn't call it an encyclopedia. He didn't call it an ornament for your shelf. He called it **Hudan**: *Guidance.*\n\nA guide is not something you display on a wall. A guide is a map you consult when you are lost in the dark and need to know which step to take next."}, {"timecode_display": "01:12 – 02:20", "start_time_sec": 72.57, "end_time_sec": 140.27, "title": "TAFSIR & THE THORNY PATH", "visual": "A stone pathway winding through a rugged landscape, morning mist hanging low. The camera moves forward at an unhurried, grounded pace.", "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.", "paragraphs": ["Ibn Kathir asks a penetrating question in his tafsir: The Qur'an was sent for all humanity, so why does Allah specify here that it is guidance *for those mindful of Allah—the Muttaqin*?", "Because only someone who admits they need direction will actually follow the map. If you open the Qur'an looking for intellectual debates, you will find arguments. But if you open it with humility, asking for direction, you will find light.", "What does it mean to be mindful? What is *Taqwa*?", "Centuries ago, Umar ibn al-Khattab asked his companion Ubayy ibn Ka'b to describe it. Ubayy asked him: *'Have you ever walked along a path covered in sharp thorns?'* Umar said: *'Yes.'* Ubayy asked: *'What did you do?'* Umar replied: *'I gathered my clothes close to my body, and I walked with extreme care.'* Ubayy said: *'That is Taqwa.'*", "Taqwa isn't hiding in a cave. Taqwa is living in this messy, chaotic world—with all its temptations, distractions, and moral traps—while walking carefully so your soul doesn't get torn."], "full_text": "Ibn Kathir asks a penetrating question in his tafsir: The Qur'an was sent for all humanity, so why does Allah specify here that it is guidance *for those mindful of Allah—the Muttaqin*?\n\nBecause only someone who admits they need direction will actually follow the map. If you open the Qur'an looking for intellectual debates, you will find arguments. But if you open it with humility, asking for direction, you will find light.\n\nWhat does it mean to be mindful? What is *Taqwa*?\n\nCenturies ago, Umar ibn al-Khattab asked his companion Ubayy ibn Ka'b to describe it. Ubayy asked him: *'Have you ever walked along a path covered in sharp thorns?'* Umar said: *'Yes.'* Ubayy asked: *'What did you do?'* Umar replied: *'I gathered my clothes close to my body, and I walked with extreme care.'* Ubayy said: *'That is Taqwa.'*\n\nTaqwa isn't hiding in a cave. Taqwa is living in this messy, chaotic world—with all its temptations, distractions, and moral traps—while walking carefully so your soul doesn't get torn."}, {"timecode_display": "02:20 – 02:57", "start_time_sec": 140.27, "end_time_sec": 177.25, "title": "TADABBUR — YOUR LIVING COMPASS", "visual": "A person sitting by a wooden table in quiet morning stillness, reading a verse slowly, writing a single reflection in a journal.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["When you feel overwhelmed by your career, confused about your family, or uncertain about who you are becoming... you don't need another generic self-help book.", "You need to consult your compass.", "The Qur'an was sent to guide your ordinary days. It teaches you how to speak when you are angry. It teaches you how to treat your parents when you are tired. It teaches you what to do when grief settles into your ribs. It teaches you how to stand back up when you have fallen into sin.", "It is guidance for the living."], "full_text": "When you feel overwhelmed by your career, confused about your family, or uncertain about who you are becoming... you don't need another generic self-help book.\n\nYou need to consult your compass.\n\nThe Qur'an was sent to guide your ordinary days. It teaches you how to speak when you are angry. It teaches you how to treat your parents when you are tired. It teaches you what to do when grief settles into your ribs. It teaches you how to stand back up when you have fallen into sin.\n\nIt is guidance for the living."}, {"timecode_display": "02:57 – 03:26", "start_time_sec": 177.25, "end_time_sec": 206.43, "title": "PRACTICAL ACTION & QUIET CTA", "visual": "Close-up of the open Mushaf. A hand gently turns to Surah Al-Baqarah. Fades to the calm Huurs brand end card.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["Today, change how you approach the Book of Allah.", "Don't open it as an obligation you have to check off. Open it as someone who is lost, asking the Creator for direction.", "Tonight, read just the first five verses of Surah Al-Baqarah. Pause at verse 2. And whisper from your heart: *'Ya Allah, guide me today. I am listening.'*", "Read it. Understand it. Live it. And come back tomorrow."], "full_text": "Today, change how you approach the Book of Allah.\n\nDon't open it as an obligation you have to check off. Open it as someone who is lost, asking the Creator for direction.\n\nTonight, read just the first five verses of Surah Al-Baqarah. Pause at verse 2. And whisper from your heart: *'Ya Allah, guide me today. I am listening.'*\n\nRead it. Understand it. Live it. And come back tomorrow."}]}, {"episode_number": 3, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 3, "surah_name": "Ali 'Imran", "title": "Allah Is Closer Than You Think", "surah_examined": "Surah Ali 'Imran", "duration_seconds": 230.51, "duration_display": "3:50", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP03-FULL-MASTER.mp4", "master_size_mb": 53.6, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP03-SHORT-001A.mp4", "short_size_mb": 4.6, "audio_url": "11_AUDIO/EP03_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP03_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-003.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:30", "start_time_sec": 0.0, "end_time_sec": 30.4, "title": "THE HOOK", "visual": "A wide shot of a calm sea at dawn. Gentle fog sits above the water. A person sits alone by the shore, looking at the distant horizon where sky and water merge. Immense negative space above.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever raised your hands in the middle of the night... and felt like your words were hitting the ceiling?", "You whisper your fears. You ask for help. But inside your chest, a quiet doubt whispers: *Does Allah even hear me? Am I too sinful for Him to care? Why does He feel so far away?*", "If you have ever felt that distance, you need to hear what Allah revealed in Surah Al-Baqarah."], "full_text": "Have you ever raised your hands in the middle of the night... and felt like your words were hitting the ceiling?\n\nYou whisper your fears. You ask for help. But inside your chest, a quiet doubt whispers: *Does Allah even hear me? Am I too sinful for Him to care? Why does He feel so far away?*\n\nIf you have ever felt that distance, you need to hear what Allah revealed in Surah Al-Baqarah."}, {"timecode_display": "00:30 – 01:32", "start_time_sec": 30.4, "end_time_sec": 92.64, "title": "THE AYAH & THE MISSING WORD", "visual": "Macro close-up of open Qur'an pages, sunlight tracing across the verse. Text appears in calm, legible serif typography.", "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).", "paragraphs": ["In Surah Al-Baqarah, verse 186, Allah reveals:", "$$\\text{وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ}$$", "Notice something extraordinary about this verse. Something scholars have pointed out for centuries.", "Every time the companions asked the Prophet ﷺ about something in the Qur'an, Allah answered with the word: *Qul*—'Say to them.' *They ask you about the crescent moons? Say to them...* *They ask you about spending? Say to them...*", "Except here.", "When they ask about Allah, Allah doesn't say, *'Tell them I am near.'* He drops the intermediary completely. He answers directly: **Fa-innī Qarīb:** *'I am near.'*", "Between your whisper and the Lord of the Throne, there is no barrier. No appointment. No waiting line. He is already there."], "full_text": "In Surah Al-Baqarah, verse 186, Allah reveals:\n\n$$\\text{وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ}$$\n\nNotice something extraordinary about this verse. Something scholars have pointed out for centuries.\n\nEvery time the companions asked the Prophet ﷺ about something in the Qur'an, Allah answered with the word: *Qul*—'Say to them.' *They ask you about the crescent moons? Say to them...* *They ask you about spending? Say to them...*\n\nExcept here.\n\nWhen they ask about Allah, Allah doesn't say, *'Tell them I am near.'* He drops the intermediary completely. He answers directly: **Fa-innī Qarīb:** *'I am near.'*\n\nBetween your whisper and the Lord of the Throne, there is no barrier. No appointment. No waiting line. He is already there."}, {"timecode_display": "01:32 – 02:25", "start_time_sec": 92.64, "end_time_sec": 145.6, "title": "TAFSIR & THE BEDOUIN'S QUESTION", "visual": "Atmospheric shot of desert sand dunes at sunset, long shadows stretching across the earth. The wind is completely still.", "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.", "paragraphs": ["Ibn Kathir records that a man once came to the Prophet ﷺ and asked: *'O Messenger of Allah, is our Lord near so that we should whisper to Him, or is He far so that we should shout to Him?'*", "And this verse descended as the answer.", "You do not need to shout. You do not need to construct elaborate, eloquent poetry. The Prophet ﷺ said in an authentic hadith recorded in Sahih al-Bukhari and Sahih Muslim: *'You are not calling upon one who is deaf or absent. You are calling upon One Who is All-Hearing, All-Near, and He is with you.'*", "He hears the prayer you are too exhausted to say out loud. He hears the tear that falls into your pillow before you even understand why you are crying."], "full_text": "Ibn Kathir records that a man once came to the Prophet ﷺ and asked: *'O Messenger of Allah, is our Lord near so that we should whisper to Him, or is He far so that we should shout to Him?'*\n\nAnd this verse descended as the answer.\n\nYou do not need to shout. You do not need to construct elaborate, eloquent poetry. The Prophet ﷺ said in an authentic hadith recorded in Sahih al-Bukhari and Sahih Muslim: *'You are not calling upon one who is deaf or absent. You are calling upon One Who is All-Hearing, All-Near, and He is with you.'*\n\nHe hears the prayer you are too exhausted to say out loud. He hears the tear that falls into your pillow before you even understand why you are crying."}, {"timecode_display": "02:25 – 03:15", "start_time_sec": 145.6, "end_time_sec": 195.11, "title": "TADABBUR — THE GENEROSITY OF ALLAH", "visual": "Close-up of hands raised gently in prayer in a quiet room, warm window light catching the silhouettes of the fingers.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["And look at how generous your Lord is.", "In an authentic narration recorded by Imam at-Tirmidhi, the Prophet ﷺ said: *'Indeed, your Lord is Shy and Generous. When His servant raises his hands to Him, He is shy to return them empty.'*", "Think about that. The Creator of the billions of galaxies feels *haya*—divine modesty and generosity—toward the servant who lifts empty hands to Him.", "When you raise your hands, Allah does not look at the stack of your past sins and say, *'You don't deserve an answer.'* He looks at your humility. He looks at your need. The distance you felt was never from His side. It was your distraction. He was near all along."], "full_text": "And look at how generous your Lord is.\n\nIn an authentic narration recorded by Imam at-Tirmidhi, the Prophet ﷺ said: *'Indeed, your Lord is Shy and Generous. When His servant raises his hands to Him, He is shy to return them empty.'*\n\nThink about that. The Creator of the billions of galaxies feels *haya*—divine modesty and generosity—toward the servant who lifts empty hands to Him.\n\nWhen you raise your hands, Allah does not look at the stack of your past sins and say, *'You don't deserve an answer.'* He looks at your humility. He looks at your need. The distance you felt was never from His side. It was your distraction. He was near all along."}, {"timecode_display": "03:15 – 03:50", "start_time_sec": 195.11, "end_time_sec": 230.52, "title": "PRACTICAL ACTION & QUIET CTA", "visual": "Hand gently closing the Qur'an, textured cloth ribbon resting on the page. Fades to the calm Huurs brand card.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["Tonight, test this verse.", "Don't wait until you feel spiritually holy. Tonight, before you go to sleep, sit in the quiet. Raise your hands. Do not recite a practiced speech. Talk to Allah like you would speak to the One who knows you better than you know yourself.", "Tell Him what hurts. Tell Him where you feel weak. And remember His promise: *I respond to the caller when he calls upon Me.*", "Read it. Understand it. Live it. And come back tomorrow."], "full_text": "Tonight, test this verse.\n\nDon't wait until you feel spiritually holy. Tonight, before you go to sleep, sit in the quiet. Raise your hands. Do not recite a practiced speech. Talk to Allah like you would speak to the One who knows you better than you know yourself.\n\nTell Him what hurts. Tell Him where you feel weak. And remember His promise: *I respond to the caller when he calls upon Me.*\n\nRead it. Understand it. Live it. And come back tomorrow."}]}, {"episode_number": 4, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 4, "surah_name": "An-Nisa", "title": "What If You've Been Away From Allah?", "surah_examined": "Surah An-Nisa", "duration_seconds": 203.04, "duration_display": "3:23", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP04-FULL-MASTER.mp4", "master_size_mb": 54.1, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP04-SHORT-001A.mp4", "short_size_mb": 19.3, "audio_url": "11_AUDIO/EP04_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP04_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-004.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:30", "start_time_sec": 0.0, "end_time_sec": 30.0, "title": "THE HOOK", "visual": "Rain falling steadily against an old glass window pane. Outside, a lush mountain forest breathes in mist. The camera stays inside the quiet room, watching single water droplets trace paths down the glass.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["One of the quietest lies we tell ourselves is: *'I'm too far gone. I haven't prayed in months. I've made too many mistakes. Who am I to open the Holy Qur'an?'*", "You see the Mushaf sitting on your desk. You want to touch it. But an overwhelming wave of guilt washes over you. You feel like a hypocrite.", "If you have ever felt that weight... I want you to hear how Allah speaks to you in Surah Az-Zumar."], "full_text": "One of the quietest lies we tell ourselves is: *'I'm too far gone. I haven't prayed in months. I've made too many mistakes. Who am I to open the Holy Qur'an?'*\n\nYou see the Mushaf sitting on your desk. You want to touch it. But an overwhelming wave of guilt washes over you. You feel like a hypocrite.\n\nIf you have ever felt that weight... I want you to hear how Allah speaks to you in Surah Az-Zumar."}, {"timecode_display": "00:30 – 01:30", "start_time_sec": 30.0, "end_time_sec": 90.0, "title": "THE AYAH & TRANSLATION", "visual": "Macro tracking shot of an open page in Surah Az-Zumar. Clean typography fades in over the gentle rain atmosphere.", "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).", "paragraphs": ["In verse 53, Allah commands His Messenger:", "$$\\text{قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ}$$", "Classical scholars call this the single most hopeful verse in the entire Qur'an.", "Listen to how Allah begins: He doesn't say, *'O you hypocrites.'* He doesn't say, *'O you disgraced sinners.'* He says: **Yā 'Ibādī**—*'O My servants.'* Even when you have squandered your time. Even when you have exceeded all bounds. He still claims you as His own."], "full_text": "In verse 53, Allah commands His Messenger:\n\n$$\\text{قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ}$$\n\nClassical scholars call this the single most hopeful verse in the entire Qur'an.\n\nListen to how Allah begins: He doesn't say, *'O you hypocrites.'* He doesn't say, *'O you disgraced sinners.'* He says: **Yā 'Ibādī**—*'O My servants.'* Even when you have squandered your time. Even when you have exceeded all bounds. He still claims you as His own."}, {"timecode_display": "01:30 – 02:45", "start_time_sec": 90.0, "end_time_sec": 165.0, "title": "TAFSIR & THE STORY OF THE REGRETFUL", "visual": "A stone mountain path slowly clearing as the rain softens into gentle sunlight breaking through grey clouds.", "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.", "paragraphs": ["Imam al-Bukhari records why this verse descended.", "A group of people in Makkah who had spent their entire lives in darkness—committing murder, practicing idolatry, indulging in every excess—came to the Prophet ﷺ with broken hearts. They said: *'What you teach is so beautiful. But is there any expiation for someone who has done what we have done?'*", "And Allah revealed this ayah in response.", "Mufti Muhammad Shafi explains that Shaytan plays a cruel game with believers: Before you sin, he tells you: *'Allah is forgiving, go ahead.'* And after you sin, he whispers: *'You are irredeemable. Allah doesn't want you back.'*", "This verse exists to crush that second whisper. Allah makes it a divine command: **Lā taqnatū**—*Do not despair.* Despair is not humility. Despair is doubting the ocean of Allah's mercy."], "full_text": "Imam al-Bukhari records why this verse descended.\n\nA group of people in Makkah who had spent their entire lives in darkness—committing murder, practicing idolatry, indulging in every excess—came to the Prophet ﷺ with broken hearts. They said: *'What you teach is so beautiful. But is there any expiation for someone who has done what we have done?'*\n\nAnd Allah revealed this ayah in response.\n\nMufti Muhammad Shafi explains that Shaytan plays a cruel game with believers: Before you sin, he tells you: *'Allah is forgiving, go ahead.'* And after you sin, he whispers: *'You are irredeemable. Allah doesn't want you back.'*\n\nThis verse exists to crush that second whisper. Allah makes it a divine command: **Lā taqnatū**—*Do not despair.* Despair is not humility. Despair is doubting the ocean of Allah's mercy."}, {"timecode_display": "02:45 – 04:00", "start_time_sec": 165.0, "end_time_sec": 240.0, "title": "TADABBUR — SINS REACHING THE CLOUDS", "visual": "Wide, vast shot of mountain ridges enveloped in rolling clouds at sunset. Luminous amber light breaking through the peaks.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["In an authentic Hadith Qudsi recorded by Imam at-Tirmidhi, Allah speaks directly to this fear:", "Look up at the sky. Imagine filling every inch of that atmosphere with your past mistakes, your missed prayers, your broken promises. Allah says: *If you come to Me asking for forgiveness, I will meet you with an earthful of pardon.*", "The Qur'an was not sent for people who never stumble. The Qur'an was sent as the medicine for those who are bleeding."], "full_text": "In an authentic Hadith Qudsi recorded by Imam at-Tirmidhi, Allah speaks directly to this fear:\n\nLook up at the sky. Imagine filling every inch of that atmosphere with your past mistakes, your missed prayers, your broken promises. Allah says: *If you come to Me asking for forgiveness, I will meet you with an earthful of pardon.*\n\nThe Qur'an was not sent for people who never stumble. The Qur'an was sent as the medicine for those who are bleeding."}, {"timecode_display": "04:00 – 05:00", "start_time_sec": 240.0, "end_time_sec": 300.0, "title": "PRACTICAL ACTION & QUIET CTA", "visual": "Hand gently opening the Qur'an to Surah Az-Zumar. The atmosphere is warm, quiet, and grounded.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["If you have been away from Allah for weeks, months, or years... today is your day of return.", "Do not wait until tomorrow. Do not wait until you feel worthy.", "Tonight, open Surah Az-Zumar, verse 53. Read it out loud. Let the words settle into your chest. Then raise your hands and whisper: *'Ya Allah, I have transgressed against my own soul. But I have returned to Your mercy.'*", "Read it. Understand it. Live it. And come back tomorrow."], "full_text": "If you have been away from Allah for weeks, months, or years... today is your day of return.\n\nDo not wait until tomorrow. Do not wait until you feel worthy.\n\nTonight, open Surah Az-Zumar, verse 53. Read it out loud. Let the words settle into your chest. Then raise your hands and whisper: *'Ya Allah, I have transgressed against my own soul. But I have returned to Your mercy.'*\n\nRead it. Understand it. Live it. And come back tomorrow."}]}, {"episode_number": 5, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 5, "surah_name": "Al-Ma'idah", "title": "When Life Becomes Heavy", "surah_examined": "Surah Al-Ma'idah", "duration_seconds": 211.13, "duration_display": "3:31", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP05-FULL-MASTER.mp4", "master_size_mb": 53.2, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP05-SHORT-001A.mp4", "short_size_mb": 29.0, "audio_url": "11_AUDIO/EP05_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP05_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-005.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:35", "start_time_sec": 0.0, "end_time_sec": 35.0, "title": "THE HOOK", "visual": "Slow cinematic pan across a rugged mountain ridge at first light. Mist clinging to dark pine needles. A single traveller’s breath visible in the cold morning air, footsteps steady on rough stone.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["There are days when life feels physically heavy. Not just tired—heavy. Your chest feels tight. Every email, every responsibility, every unresolved problem feels like an anvil pressed against your collarbone.", "You tell yourself: *'I just need to get through this week. Once this finishes, I will finally breathe.'*", "But then next week comes, and the pressure only shifts shape.", "Fourteen centuries ago, in the narrow valleys of Makkah, the Messenger of Allah ﷺ felt a constriction so profound that Allah described it as a burden breaking his back. And to heal that constriction, Allah revealed Surah Ash-Sharh."], "full_text": "There are days when life feels physically heavy. Not just tired—heavy. Your chest feels tight. Every email, every responsibility, every unresolved problem feels like an anvil pressed against your collarbone.\n\nYou tell yourself: *'I just need to get through this week. Once this finishes, I will finally breathe.'*\n\nBut then next week comes, and the pressure only shifts shape.\n\nFourteen centuries ago, in the narrow valleys of Makkah, the Messenger of Allah ﷺ felt a constriction so profound that Allah described it as a burden breaking his back. And to heal that constriction, Allah revealed Surah Ash-Sharh."}, {"timecode_display": "00:35 – 01:45", "start_time_sec": 35.0, "end_time_sec": 105.0, "title": "THE AYAH & THE ANATOMY OF RELIEF", "visual": "Camera tracks into an open Mushaf resting on a cedar stand beside an open archway. Early morning golden sunlight washes over the Arabic script of Surah Ash-Sharh.", "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).", "paragraphs": ["Listen to the very first question Allah asks:", "$$\\text{أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ (1) وَوَضَعْنَا عَنكَ وِزْرَكَ (2) الَّذِي أَنقَضَ ظَهْرَكَ (3)}$$", "The word Allah uses is **Nashrah**—from *Sharh*. It doesn't mean making the world easier outside. It means opening up your chest from the inside. It means giving the heart enough spiritual capacity, enough light, that what used to crush you can no longer suffocate you.", "When the mountain before you doesn't move, Allah expands your lungs so you can climb it."], "full_text": "Listen to the very first question Allah asks:\n\n$$\\text{أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ (1) وَوَضَعْنَا عَنكَ وِزْرَكَ (2) الَّذِي أَنقَضَ ظَهْرَكَ (3)}$$\n\nThe word Allah uses is **Nashrah**—from *Sharh*. It doesn't mean making the world easier outside. It means opening up your chest from the inside. It means giving the heart enough spiritual capacity, enough light, that what used to crush you can no longer suffocate you.\n\nWhen the mountain before you doesn't move, Allah expands your lungs so you can climb it."}, {"timecode_display": "01:45 – 02:50", "start_time_sec": 105.0, "end_time_sec": 170.0, "title": "THE LINGUISTIC MIRACLE — \"WITH\", NOT \"AFTER\"", "visual": "A crystal-clear mountain stream cutting through ancient granite boulders. Sunlight glinting through rushing water.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Then comes the verse we quote all the time, but so often misunderstand:", "$$\\text{فَإِنَّ مَعَ الْعُسْرِ يُسْرًا (5) إِنَّ مَعَ الْعُسْرِ يُسْرًا (6)}$$", "Look closely at the language. Allah did not say *Ba'da al-'usr*—He did not say ease comes *after* hardship. He said **Ma'a**—*WITH* hardship.", "Ease is not waiting for you at the finish line of your pain. Ease is planted inside the difficulty right now. The patience Allah gives you today is ease. The prayer you make on your knees at night is ease. The realization that this world is temporary is ease.", "And linguistically, as Ibn Abbas noted: The word *Al-'Usr* (hardship) is mentioned with the definite article *Al-*—it is one hardship. While *Yusrā* (ease) is indefinite and doubled. One hardship will never defeat two eases."], "full_text": "Then comes the verse we quote all the time, but so often misunderstand:\n\n$$\\text{فَإِنَّ مَعَ الْعُسْرِ يُسْرًا (5) إِنَّ مَعَ الْعُسْرِ يُسْرًا (6)}$$\n\nLook closely at the language. Allah did not say *Ba'da al-'usr*—He did not say ease comes *after* hardship. He said **Ma'a**—*WITH* hardship.\n\nEase is not waiting for you at the finish line of your pain. Ease is planted inside the difficulty right now. The patience Allah gives you today is ease. The prayer you make on your knees at night is ease. The realization that this world is temporary is ease.\n\nAnd linguistically, as Ibn Abbas noted: The word *Al-'Usr* (hardship) is mentioned with the definite article *Al-*—it is one hardship. While *Yusrā* (ease) is indefinite and doubled. One hardship will never defeat two eases."}, {"timecode_display": "02:50 – 04:00", "start_time_sec": 170.0, "end_time_sec": 240.0, "title": "TADABBUR — THE CURE FOR BURNOUT", "visual": "A warm, minimalist room. Gentle breeze rustles linen curtains. A cup of warm tea on a wooden desk next to a closed notebook and an open Qur'an.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["How does Allah tell us to respond when the burden is lifted? Look at verse 7 and 8:", "$$\\text{فَإِذَا فَرَغْتَ فَانصَبْ (7) وَإِلَىٰ رَبِّكَ فَارْغَب (8)}$$", "Modern culture teaches us to escape our burnout through distraction—scrolling for hours, numbing ourselves with entertainment. But the Qur'an teaches that you cannot cure exhaustion by becoming numb. You cure exhaustion by returning your soul to what it was made for.", "When you finish your work, don't run into digital noise. Turn your longing—*Farghab*—toward the One who holds your life."], "full_text": "How does Allah tell us to respond when the burden is lifted? Look at verse 7 and 8:\n\n$$\\text{فَإِذَا فَرَغْتَ فَانصَبْ (7) وَإِلَىٰ رَبِّكَ فَارْغَب (8)}$$\n\nModern culture teaches us to escape our burnout through distraction—scrolling for hours, numbing ourselves with entertainment. But the Qur'an teaches that you cannot cure exhaustion by becoming numb. You cure exhaustion by returning your soul to what it was made for.\n\nWhen you finish your work, don't run into digital noise. Turn your longing—*Farghab*—toward the One who holds your life."}, {"timecode_display": "04:00 – 05:00", "start_time_sec": 240.0, "end_time_sec": 300.0, "title": "PRACTICAL ACTION & QUIET CLOSING", "visual": "Wide shot of tranquil mountain valley bathed in calm dawn light. Negative space occupying the upper half for brand reflection.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["If your chest feels narrow right now:", "Do not look for ease in empty scrolling. Step away from your screen. Make fresh wudu. Sit on your prayer rug, open Surah 94, and read all eight verses slowly.", "Feel Allah addressing your tired heart directly: *Did We not expand for you your chest?*", "Say: *Alhamdulillah for the trial that brought me to my knees.* Say: *Ya Allah, grant my heart Your ease.*", "Read it. Understand it. Live it. And come back tomorrow."], "full_text": "If your chest feels narrow right now:\n\nDo not look for ease in empty scrolling. Step away from your screen. Make fresh wudu. Sit on your prayer rug, open Surah 94, and read all eight verses slowly.\n\nFeel Allah addressing your tired heart directly: *Did We not expand for you your chest?*\n\nSay: *Alhamdulillah for the trial that brought me to my knees.* Say: *Ya Allah, grant my heart Your ease.*\n\nRead it. Understand it. Live it. And come back tomorrow."}]}, {"episode_number": 6, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 6, "surah_name": "Al-An'am", "title": "The Most Important Dua You Say Every Day", "surah_examined": "Surah Al-An'am", "duration_seconds": 243.0, "duration_display": "4:03", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP06-FULL-MASTER.mp4", "master_size_mb": 72.4, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP06-SHORT-001A.mp4", "short_size_mb": 24.8, "audio_url": "11_AUDIO/EP06_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP06_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-006.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:35", "start_time_sec": 0.0, "end_time_sec": 35.0, "title": "THE HOOK", "visual": "A long, straight stone pathway cutting through a tranquil pine forest at dawn. The path extends toward the horizon where morning light pierces through morning mist. Footsteps walking quietly.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["If you pray your five daily prayers, you recite this exact prayer at least seventeen times every single day.", "Seventeen times: **Ihdināṣ-Ṣirāṭ al-Mustaqīm**—*'Guide us to the straight path.'*", "Have you ever stopped to wonder: *If I am already a Muslim... if I am already standing on the prayer rug facing the Ka'bah... why do I have to keep asking for guidance in every single unit of prayer?*", "Are we not already guided?", "When you understand why Allah made this specific request mandatory for every prayer, the way you pray will change forever."], "full_text": "If you pray your five daily prayers, you recite this exact prayer at least seventeen times every single day.\n\nSeventeen times: **Ihdināṣ-Ṣirāṭ al-Mustaqīm**—*'Guide us to the straight path.'*\n\nHave you ever stopped to wonder: *If I am already a Muslim... if I am already standing on the prayer rug facing the Ka'bah... why do I have to keep asking for guidance in every single unit of prayer?*\n\nAre we not already guided?\n\nWhen you understand why Allah made this specific request mandatory for every prayer, the way you pray will change forever."}, {"timecode_display": "00:35 – 01:45", "start_time_sec": 35.0, "end_time_sec": 105.0, "title": "GUIDANCE IS A CURRENT, NOT A STATUE", "visual": "Macro shot of water flowing in a clear river channel. A small wooden leaf floating forward against subtle eddies.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Imam Ibn Kathir and Ibn al-Qayyim explain that guidance is not a diploma you hang on your wall and keep forever. Guidance is like breathing. You don't say, *'I breathed ten minutes ago, so I don't need air right now.'*", "The moment you stop receiving oxygen, you suffocate. And the moment your heart stops receiving divine guidance, it begins to drift.", "Life does not stand still. Every day presents you with dozens of micro-decisions: How you respond to an angry email. What your eyes glance at when no one is watching. How you spend your money. How you speak to your spouse after an exhausting day.", "In every single one of those moments, there is a Straight Path, and there is a ditch on either side. When you say *Ihdinas-Sirat al-Mustaqim*, you are begging Allah: *'Ya Allah, guide my next step. Do not leave me to my own intellect for even the blink of an eye.'*"], "full_text": "Imam Ibn Kathir and Ibn al-Qayyim explain that guidance is not a diploma you hang on your wall and keep forever. Guidance is like breathing. You don't say, *'I breathed ten minutes ago, so I don't need air right now.'*\n\nThe moment you stop receiving oxygen, you suffocate. And the moment your heart stops receiving divine guidance, it begins to drift.\n\nLife does not stand still. Every day presents you with dozens of micro-decisions: How you respond to an angry email. What your eyes glance at when no one is watching. How you spend your money. How you speak to your spouse after an exhausting day.\n\nIn every single one of those moments, there is a Straight Path, and there is a ditch on either side. When you say *Ihdinas-Sirat al-Mustaqim*, you are begging Allah: *'Ya Allah, guide my next step. Do not leave me to my own intellect for even the blink of an eye.'*"}, {"timecode_display": "01:45 – 03:00", "start_time_sec": 105.0, "end_time_sec": 180.0, "title": "THE PROPHETIC PARABLE OF THE PATH", "visual": "Cinematic tracking shot along an ancient stone wall lined with hanging linen curtains. Soft amber lanterns illuminating the straight corridor.", "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.", "paragraphs": ["In an extraordinary authentic hadith recorded by Imam at-Tirmidhi, the Prophet ﷺ painted an unforgettable picture of this journey.", "He said: Imagine a straight, wide road. Along both sides of this road are two walls. In those walls are open doorways leading into dark rooms, and over each doorway hangs a light curtain.", "At the very entrance of the highway stands a caller shouting: *'O people! Enter the straight path together and do not branch off!'*", "And high above the highway stands another caller. Whenever a traveler is tempted to pull back one of those curtains and peek into an open room, the caller shouts: *'Woe to you! Do not open that curtain! If you open it, you will enter it!'*", "The Prophet ﷺ then explained: The road is Islam. The walls are the limits of Allah. The open doors behind the curtains are the things Allah has forbidden. The caller at the gate is the Holy Qur'an. And the caller shouting from above is the voice of conscience—the admonisher of Allah placed inside the heart of every believer."], "full_text": "In an extraordinary authentic hadith recorded by Imam at-Tirmidhi, the Prophet ﷺ painted an unforgettable picture of this journey.\n\nHe said: Imagine a straight, wide road. Along both sides of this road are two walls. In those walls are open doorways leading into dark rooms, and over each doorway hangs a light curtain.\n\nAt the very entrance of the highway stands a caller shouting: *'O people! Enter the straight path together and do not branch off!'*\n\nAnd high above the highway stands another caller. Whenever a traveler is tempted to pull back one of those curtains and peek into an open room, the caller shouts: *'Woe to you! Do not open that curtain! If you open it, you will enter it!'*\n\nThe Prophet ﷺ then explained: The road is Islam. The walls are the limits of Allah. The open doors behind the curtains are the things Allah has forbidden. The caller at the gate is the Holy Qur'an. And the caller shouting from above is the voice of conscience—the admonisher of Allah placed inside the heart of every believer."}, {"timecode_display": "03:00 – 04:00", "start_time_sec": 180.0, "end_time_sec": 240.0, "title": "TADABBUR — BETWEEN ANGER AND DRIFTING", "visual": "Focus on the open verses of Surah Al-Fatihah, illuminated by warm morning light.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["Look at how Surah Al-Fatihah concludes:", "$$\\text{صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ}$$", "The scholars point out that humans deviate in two distinct ways: 1. *Al-Maghdub 'alayhim:* Knowing the truth, but refusing to act upon it because of pride or greed. 2. *Ad-Dallin:* Having good intentions, but lacking authentic knowledge, drifting aimlessly in ignorance.", "The Straight Path is the razor-thin line of balance: Knowledge married to action. Sincerity married to truth."], "full_text": "Look at how Surah Al-Fatihah concludes:\n\n$$\\text{صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ}$$\n\nThe scholars point out that humans deviate in two distinct ways: 1. *Al-Maghdub 'alayhim:* Knowing the truth, but refusing to act upon it because of pride or greed. 2. *Ad-Dallin:* Having good intentions, but lacking authentic knowledge, drifting aimlessly in ignorance.\n\nThe Straight Path is the razor-thin line of balance: Knowledge married to action. Sincerity married to truth."}, {"timecode_display": "04:00 – 05:00", "start_time_sec": 240.0, "end_time_sec": 300.0, "title": "PRACTICAL ACTION & CALL TO PRAYER", "visual": "A traditional wooden dhow gliding calmly across deep ocean waters toward a sunlit dawn horizon, steady purposeful journey, unpopulated, zero humans.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["In a few hours, the call to prayer will echo for your next salah. You will stand up. You will raise your hands. You will recite Surah Al-Fatihah.", "When you reach verse 6, do not let your tongue rush past it out of habit. Pause. Feel your utter poverty before Allah. Feel the weight of the day ahead of you. And say it with your entire soul: **Ihdināṣ-Ṣirāṭ al-Mustaqīm.**", "Read it. Understand it. Live it. And come back tomorrow."], "full_text": "In a few hours, the call to prayer will echo for your next salah. You will stand up. You will raise your hands. You will recite Surah Al-Fatihah.\n\nWhen you reach verse 6, do not let your tongue rush past it out of habit. Pause. Feel your utter poverty before Allah. Feel the weight of the day ahead of you. And say it with your entire soul: **Ihdināṣ-Ṣirāṭ al-Mustaqīm.**\n\nRead it. Understand it. Live it. And come back tomorrow."}]}, {"episode_number": 7, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 7, "surah_name": "Al-A'raf", "title": "Why Does Allah Ask Us to Read Slowly?", "surah_examined": "Surah Al-A'raf", "duration_seconds": 216.52, "duration_display": "3:36", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP07-FULL-MASTER.mp4", "master_size_mb": 45.7, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP07-SHORT-001A.mp4", "short_size_mb": 24.7, "audio_url": "11_AUDIO/EP07_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP07_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-007.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:35", "start_time_sec": 0.0, "end_time_sec": 35.0, "title": "THE HOOK", "visual": "Close-up of an antique hourglass on a dark wooden desk. Fine pale grains of sand falling slowly, one by one. In the soft background, warm beeswax candlelight glows quietly in a still room at night.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["We live in a world obsessed with speed. We listen to podcasts at 1.5x speed. We skim articles in twenty seconds. We rush through emails, traffic, conversations, and even our meals.", "And without realizing it, we brought that frantic rush to the Holy Qur'an.", "We open the Mushaf and our eyes dart to the bottom of the page: *'How many pages left until the end of the juz? How fast can I finish this chapter?'*", "We turn the Book of Allah into a checklist. And then we wonder why we closed the Book feeling as empty as when we opened it."], "full_text": "We live in a world obsessed with speed. We listen to podcasts at 1.5x speed. We skim articles in twenty seconds. We rush through emails, traffic, conversations, and even our meals.\n\nAnd without realizing it, we brought that frantic rush to the Holy Qur'an.\n\nWe open the Mushaf and our eyes dart to the bottom of the page: *'How many pages left until the end of the juz? How fast can I finish this chapter?'*\n\nWe turn the Book of Allah into a checklist. And then we wonder why we closed the Book feeling as empty as when we opened it."}, {"timecode_display": "00:35 – 01:45", "start_time_sec": 35.0, "end_time_sec": 105.0, "title": "THE COMMAND IN THE NIGHT", "visual": "Luminous full moon suspended in deep midnight indigo sky filled with natural stars, casting soft silvery light across silent undulating desert sand dunes.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In the earliest days of revelation, when the Prophet Muhammad ﷺ was overwhelmed by the crushing burden of the message, Allah called him in the dead of night.", "Surah Al-Muzzammil, verse 4:", "$$\\text{أَوْ زِدْ عَلَيْهِ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا}$$", "Allah didn't say: *'Finish as many chapters as possible before dawn.'* He said: **Rattil**—read it with *Tartīl*.", "In classical Arabic, *Tartīl* doesn't just mean beautiful singing. It comes from the image of evenly spaced teeth, or pearls spaced carefully on a thread. It means unhurried speech. Pronouncing every letter. Pausing after every verse. Giving the silence between words as much respect as the words themselves."], "full_text": "In the earliest days of revelation, when the Prophet Muhammad ﷺ was overwhelmed by the crushing burden of the message, Allah called him in the dead of night.\n\nSurah Al-Muzzammil, verse 4:\n\n$$\\text{أَوْ زِدْ عَلَيْهِ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا}$$\n\nAllah didn't say: *'Finish as many chapters as possible before dawn.'* He said: **Rattil**—read it with *Tartīl*.\n\nIn classical Arabic, *Tartīl* doesn't just mean beautiful singing. It comes from the image of evenly spaced teeth, or pearls spaced carefully on a thread. It means unhurried speech. Pronouncing every letter. Pausing after every verse. Giving the silence between words as much respect as the words themselves."}, {"timecode_display": "01:45 – 02:55", "start_time_sec": 105.0, "end_time_sec": 175.0, "title": "THE WARNING OF IBN MAS'UD", "visual": "A magnificent noble dark Arabian horse grazing peacefully in a lush desert oasis meadow at early dawn, moving with calm, unhurried dignity.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["The great companion Abdullah ibn Mas'ud—one of the four men from whom the Prophet ﷺ commanded the companions to learn the Qur'an—saw people beginning to rush their recitation. He gave a warning that every single one of us needs to hear today:", "Read that last sentence again: *Let not your concern be to reach the end of the surah.*", "The goal of opening the Qur'an was never to reach the bottom of page twenty. The goal was to let even half a page reach the bottom of your heart."], "full_text": "The great companion Abdullah ibn Mas'ud—one of the four men from whom the Prophet ﷺ commanded the companions to learn the Qur'an—saw people beginning to rush their recitation. He gave a warning that every single one of us needs to hear today:\n\nRead that last sentence again: *Let not your concern be to reach the end of the surah.*\n\nThe goal of opening the Qur'an was never to reach the bottom of page twenty. The goal was to let even half a page reach the bottom of your heart."}, {"timecode_display": "02:55 – 04:00", "start_time_sec": 175.0, "end_time_sec": 240.0, "title": "TADABBUR — WHY SLOWNESS HEALS", "visual": "Tranquil tracking shot across calm, still lake water at twilight reflecting pine trees and evening stars. A single drop falls, creating slow, expanding ripples across the mirror surface.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["In Surah Al-Furqan, the polytheists asked: *'Why wasn't this Qur'an revealed all at once in a single book?'*", "And Allah answered: *'We revealed it in deliberate stages so that We may strengthen your heart with it.'*", "Fast information informs the intellect. Slow recitation transforms the soul.", "When you rush through twenty verses, your brain processes the grammar, but your heart remains untouched. When you take a single ayah—like *'Indeed, with hardship comes ease'*—and you repeat it three times... You breathe after each phrase... You ask yourself: *What does this mean for my worry right now?* That single verse becomes an anchor that holds you steady for an entire year.", "One drop of rain absorbed into the soil gives life to a garden. A flash flood simply washes the topsoil away."], "full_text": "In Surah Al-Furqan, the polytheists asked: *'Why wasn't this Qur'an revealed all at once in a single book?'*\n\nAnd Allah answered: *'We revealed it in deliberate stages so that We may strengthen your heart with it.'*\n\nFast information informs the intellect. Slow recitation transforms the soul.\n\nWhen you rush through twenty verses, your brain processes the grammar, but your heart remains untouched. When you take a single ayah—like *'Indeed, with hardship comes ease'*—and you repeat it three times... You breathe after each phrase... You ask yourself: *What does this mean for my worry right now?* That single verse becomes an anchor that holds you steady for an entire year.\n\nOne drop of rain absorbed into the soil gives life to a garden. A flash flood simply washes the topsoil away."}, {"timecode_display": "04:00 – 05:00", "start_time_sec": 240.0, "end_time_sec": 300.0, "title": "PRACTICAL ACTION & TONIGHT'S EXPERIMENT", "visual": "Majestic architectural telephoto shot of the white marble colonnade and umbrellas of Masjid an-Nabawi at quiet dawn, soft golden sunrise light sweeping across polished limestone courtyard flags.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["Tonight, I invite you to try a simple experiment.", "Put your phone in another room. Open the Qur'an. Do not aim for a juz. Do not even aim for a full page. Pick just two verses.", "Recite the first verse out loud, slowly. Then close your eyes for thirty seconds. Let the meaning settle into your chest. Recite the second verse. Notice what happens to your breathing. Notice how the internal noise in your mind begins to quiet down.", "Quality before quantity. Depth before distance.", "Read it. Understand it. Live it. And come back tomorrow."], "full_text": "Tonight, I invite you to try a simple experiment.\n\nPut your phone in another room. Open the Qur'an. Do not aim for a juz. Do not even aim for a full page. Pick just two verses.\n\nRecite the first verse out loud, slowly. Then close your eyes for thirty seconds. Let the meaning settle into your chest. Recite the second verse. Notice what happens to your breathing. Notice how the internal noise in your mind begins to quiet down.\n\nQuality before quantity. Depth before distance.\n\nRead it. Understand it. Live it. And come back tomorrow."}]}, {"episode_number": 8, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 8, "surah_name": "Al-Anfal", "title": "A Qur'an Routine for Someone Who Has No Time", "surah_examined": "Surah Al-Anfal", "duration_seconds": 235.25, "duration_display": "3:55", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP08-FULL-MASTER.mp4", "master_size_mb": 77.9, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP08-SHORT-001A.mp4", "short_size_mb": 33.1, "audio_url": "11_AUDIO/EP08_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP08_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-008.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:35", "start_time_sec": 0.0, "end_time_sec": 35.0, "title": "THE ALL-OR-NOTHING TRAP", "visual": "A magnificent peacock standing gracefully in a quiet sunlit courtyard garden, iridescent emerald and sapphire tail feathers catching the morning light as it moves with unhurried dignity.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Here is a cycle you might recognize:", "You feel spiritually depleted. You listen to a powerful reminder, and you say: *'Starting tomorrow, I am going to wake up an hour before Fajr and read a full juz of the Qur'an every single day.'*", "Day one goes well. Day two is harder. On day three, the baby cries all night, or you work a twelve-hour shift. You miss your goal. Guilt washes over you. You feel like a failure. And by day five, you don't even touch the Qur'an. Three months pass before you open it again.", "We call this the *all-or-nothing trap*. And it is destroying our relationship with the Book of Allah."], "full_text": "Here is a cycle you might recognize:\n\nYou feel spiritually depleted. You listen to a powerful reminder, and you say: *'Starting tomorrow, I am going to wake up an hour before Fajr and read a full juz of the Qur'an every single day.'*\n\nDay one goes well. Day two is harder. On day three, the baby cries all night, or you work a twelve-hour shift. You miss your goal. Guilt washes over you. You feel like a failure. And by day five, you don't even touch the Qur'an. Three months pass before you open it again.\n\nWe call this the *all-or-nothing trap*. And it is destroying our relationship with the Book of Allah."}, {"timecode_display": "00:35 – 01:45", "start_time_sec": 35.0, "end_time_sec": 105.0, "title": "THE QUR'AN WAS NOT SENT FOR DISTRESS", "visual": "Lush green terraced mountain ridges of Taif at sunrise, soft morning mist drifting through the valley as warm golden sunlight illuminates ancient stone terraces.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In Surah Ta-Ha, Allah opens the chapter with words that should soothe every exhausted heart:", "$$\\text{مَا أَنزَلْنَا عَلَيْكَ الْقُرْآنَ لِتَشْقَىٰ}$$", "And in Surah Al-Muzzammil, Allah acknowledges our reality: *He knows that some of you are sick, some of you are traveling seeking His bounty, some of you are exhausted... so recite whatever is easy for you.*", "Notice that: Allah didn't command you to burn yourself out. Allah doesn't measure your love by whether you can read for sixty uninterrupted minutes in a chaotic day.", "In an authentic hadith in Sahih al-Bukhari, the Prophet ﷺ was asked: *'Which deeds are most beloved to Allah?'* He answered: **Aḥabbu al-a'māli ilallāhi adwamuhā wa in qall.** *'The most beloved deeds to Allah are those that are most consistent, even if they are small.'*"], "full_text": "In Surah Ta-Ha, Allah opens the chapter with words that should soothe every exhausted heart:\n\n$$\\text{مَا أَنزَلْنَا عَلَيْكَ الْقُرْآنَ لِتَشْقَىٰ}$$\n\nAnd in Surah Al-Muzzammil, Allah acknowledges our reality: *He knows that some of you are sick, some of you are traveling seeking His bounty, some of you are exhausted... so recite whatever is easy for you.*\n\nNotice that: Allah didn't command you to burn yourself out. Allah doesn't measure your love by whether you can read for sixty uninterrupted minutes in a chaotic day.\n\nIn an authentic hadith in Sahih al-Bukhari, the Prophet ﷺ was asked: *'Which deeds are most beloved to Allah?'* He answered: **Aḥabbu al-a'māli ilallāhi adwamuhā wa in qall.** *'The most beloved deeds to Allah are those that are most consistent, even if they are small.'*"}, {"timecode_display": "01:45 – 03:15", "start_time_sec": 105.0, "end_time_sec": 195.0, "title": "THE 10-MINUTE DAILY METHOD", "visual": "Macro cinematic shot of golden honeybees moving methodically across natural honeycomb inside a hollow trunk in an oasis, amber drops of pure honey glistening in sunlight.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["If you have ten minutes, you have enough time to build an unbreakable relationship with Allah. Here is the exact framework we teach in our 7-Day Guide:", "Ten minutes. Not forty minutes. Not two hours. Ten unbroken minutes every single day."], "full_text": "If you have ten minutes, you have enough time to build an unbreakable relationship with Allah. Here is the exact framework we teach in our 7-Day Guide:\n\nTen minutes. Not forty minutes. Not two hours. Ten unbroken minutes every single day."}, {"timecode_display": "03:15 – 04:15", "start_time_sec": 195.0, "end_time_sec": 255.0, "title": "TADABBUR — THE DROP OF WATER ON STONE", "visual": "Macro tracking shot of a single water droplet falling steadily onto a dark ancient stone. Smooth circular indentations carved by centuries of patient droplets.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["Think about this: If you throw an entire bucket of water onto a boulder at once, the water splashes everywhere and evaporates in minutes. The rock remains unchanged.", "But if a single drop of water falls upon that same boulder, every single day, at the exact same spot... over time, that single drop carves straight through the solid stone.", "Ten minutes of Qur'an every single day will soften a heart that ten hours of sporadic reading can never penetrate.", "Do not let Shaytan convince you that ten minutes is too small. Ten minutes with Allah is infinite compared to zero."], "full_text": "Think about this: If you throw an entire bucket of water onto a boulder at once, the water splashes everywhere and evaporates in minutes. The rock remains unchanged.\n\nBut if a single drop of water falls upon that same boulder, every single day, at the exact same spot... over time, that single drop carves straight through the solid stone.\n\nTen minutes of Qur'an every single day will soften a heart that ten hours of sporadic reading can never penetrate.\n\nDo not let Shaytan convince you that ten minutes is too small. Ten minutes with Allah is infinite compared to zero."}, {"timecode_display": "04:15 – 05:00", "start_time_sec": 255.0, "end_time_sec": 300.0, "title": "PRACTICAL ACTION & TODAY'S COMMITMENT", "visual": "Panoramic telephoto shot of the ancient carved sandstone monumental facade of Hegra in Al-Ula standing timeless in the vast golden desert at sunset.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["Look at your schedule tomorrow morning. Find ten minutes. Before you check social media. Before you open your emails. Anchor those ten minutes right after your Fajr prayer, or during your lunch break.", "Commit to ten minutes for seven straight days. Protect it like an appointment with a king. Because it is an appointment with the King of Kings.", "Read it. Understand it. Live it. And come back tomorrow."], "full_text": "Look at your schedule tomorrow morning. Find ten minutes. Before you check social media. Before you open your emails. Anchor those ten minutes right after your Fajr prayer, or during your lunch break.\n\nCommit to ten minutes for seven straight days. Protect it like an appointment with a king. Because it is an appointment with the King of Kings.\n\nRead it. Understand it. Live it. And come back tomorrow."}]}, {"episode_number": 9, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 9, "surah_name": "At-Tawbah", "title": "The Surah That Explains Why You're Losing", "surah_examined": "Surah At-Tawbah", "duration_seconds": 227.04, "duration_display": "3:47", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP09-FULL-MASTER.mp4", "master_size_mb": 131.0, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP09-SHORT-001A.mp4", "short_size_mb": 28.5, "audio_url": "11_AUDIO/EP09_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP09_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-009.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:35", "start_time_sec": 0.0, "end_time_sec": 35.0, "title": "THE DISAPPEARING CLOCK", "visual": "A boundless cinematic view of an infinite spiral galaxy slowly rotating in deep space amidst glowing cosmic nebulae and crystalline star clusters.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you felt lately like time is moving unnaturally fast?", "You wake up on Monday morning, blink your eyes, and suddenly it is Friday night. You look back at the last six months, or the last five years, and a terrifying thought crosses your mind: *'Where did it all go? What did I actually build for my soul?'*", "We check our screens for hours. We hustle. We buy things. We accumulate credentials. And yet, in the quiet moments late at night, a lingering anxiety remains: *I am busy, but I am losing.*", "Fourteen hundred years ago, in just three short verses, Allah revealed the absolute reality of human loss."], "full_text": "Have you felt lately like time is moving unnaturally fast?\n\nYou wake up on Monday morning, blink your eyes, and suddenly it is Friday night. You look back at the last six months, or the last five years, and a terrifying thought crosses your mind: *'Where did it all go? What did I actually build for my soul?'*\n\nWe check our screens for hours. We hustle. We buy things. We accumulate credentials. And yet, in the quiet moments late at night, a lingering anxiety remains: *I am busy, but I am losing.*\n\nFourteen hundred years ago, in just three short verses, Allah revealed the absolute reality of human loss."}, {"timecode_display": "00:35 – 01:45", "start_time_sec": 35.0, "end_time_sec": 105.0, "title": "THE PARABLE OF THE MELTING CAPITAL", "visual": "Deep ocean underwater shot with brilliant sunbeams penetrating dark azure waters, a shimmering school of silver fish gliding gracefully through the deep blue current.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Listen to the oath:", "$$\\text{وَالْعَصْرِ (1) إِنَّ الْإِنسَانَ لَفِي خُسْرٍ (2)}$$", "Notice the Arabic: Allah does not say mankind *might* lose. He says: **Innal-insāna lafī khusr.** *'Indeed, mankind is submerged inside loss.'*", "Loss is the default state of every human being. The classical scholar Imam Fakhr al-Din ar-Razi once wrote: *'I never truly understood this ayah until I was walking through a scorching summer marketplace, and I heard an ice vendor desperately shouting to the crowds: \"Have mercy upon a man whose entire capital is melting away!\"'*", "Think about that. If the ice vendor sits there and does nothing, his ice melts into water. He goes bankrupt. Your time is that block of ice. Every heartbeat, every breath, every second that ticks by is a piece of your life dissolving. If you do not trade your seconds for eternity, you are guaranteed to end in ruin."], "full_text": "Listen to the oath:\n\n$$\\text{وَالْعَصْرِ (1) إِنَّ الْإِنسَانَ لَفِي خُسْرٍ (2)}$$\n\nNotice the Arabic: Allah does not say mankind *might* lose. He says: **Innal-insāna lafī khusr.** *'Indeed, mankind is submerged inside loss.'*\n\nLoss is the default state of every human being. The classical scholar Imam Fakhr al-Din ar-Razi once wrote: *'I never truly understood this ayah until I was walking through a scorching summer marketplace, and I heard an ice vendor desperately shouting to the crowds: \"Have mercy upon a man whose entire capital is melting away!\"'*\n\nThink about that. If the ice vendor sits there and does nothing, his ice melts into water. He goes bankrupt. Your time is that block of ice. Every heartbeat, every breath, every second that ticks by is a piece of your life dissolving. If you do not trade your seconds for eternity, you are guaranteed to end in ruin."}, {"timecode_display": "01:45 – 03:00", "start_time_sec": 105.0, "end_time_sec": 180.0, "title": "THE FOUR CONDITIONS OF SALVATION", "visual": "A vibrant, living underwater coral reef teeming with schools of yellow and turquoise tropical fish weaving through blooming coral branches in crystal clear water.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Then Allah gives the only exception in verse 3:", "$$\\text{إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ}$$", "Imam ash-Shafi'i famously said: *'If humanity reflected upon this single surah alone, it would be enough for them.'*", "Why? Because it outlines the four non-negotiable anchors: 1. **Iman:** You cannot live on blind autopilot; you must seek authentic knowledge. 2. **Righteous Action:** Knowledge without practice is hypocrisy. 3. **Advising to Truth:** You cannot be a private righteous person who ignores the world; you must stand for integrity and remind others. 4. **Advising to Patience:** Because standing for truth is exhausting, and you need endurance."], "full_text": "Then Allah gives the only exception in verse 3:\n\n$$\\text{إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ}$$\n\nImam ash-Shafi'i famously said: *'If humanity reflected upon this single surah alone, it would be enough for them.'*\n\nWhy? Because it outlines the four non-negotiable anchors: 1. **Iman:** You cannot live on blind autopilot; you must seek authentic knowledge. 2. **Righteous Action:** Knowledge without practice is hypocrisy. 3. **Advising to Truth:** You cannot be a private righteous person who ignores the world; you must stand for integrity and remind others. 4. **Advising to Patience:** Because standing for truth is exhausting, and you need endurance."}, {"timecode_display": "03:00 – 04:00", "start_time_sec": 180.0, "end_time_sec": 240.0, "title": "TADABBUR — WHAT COMPANIONS DID BEFORE SAYING GOODBYE", "visual": "An exquisite Bird of Paradise (Cenderawasih) perched in a lush, misty ancient rainforest canopy, slowly spreading its iridescent emerald and golden plumes in the morning light.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["In an authentic narration in At-Tabarani, Abu Madinah ad-Darimi tells us: Whenever two companions of the Prophet ﷺ met—even for a few minutes—they would never part ways until one of them recited Surah Al-Asr to the other. Then they would say *As-salamu alaykum* and walk away.", "Why? Because they knew how fragile the human mind is. They knew how easily conversations drift into gossip, worldly complaints, and empty boasting. Surah Al-Asr was their compass. It was their way of looking each other in the eye and saying: *'Remember: Our ice is melting. Don't waste your life.'*"], "full_text": "In an authentic narration in At-Tabarani, Abu Madinah ad-Darimi tells us: Whenever two companions of the Prophet ﷺ met—even for a few minutes—they would never part ways until one of them recited Surah Al-Asr to the other. Then they would say *As-salamu alaykum* and walk away.\n\nWhy? Because they knew how fragile the human mind is. They knew how easily conversations drift into gossip, worldly complaints, and empty boasting. Surah Al-Asr was their compass. It was their way of looking each other in the eye and saying: *'Remember: Our ice is melting. Don't waste your life.'*"}, {"timecode_display": "04:00 – 05:00", "start_time_sec": 240.0, "end_time_sec": 300.0, "title": "PRACTICAL ACTION & TODAY'S RESET", "visual": "Epic panoramic view of towering green mountain peaks draped in mist, with cascading waterfalls catching radiant golden sunset rays.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["Before this day closes:", "Look at your screen-time report. Look at how many hours went into scrolling through other people's lives. Then turn your heart back to the Words of your Creator.", "Stop the melting. Take five minutes right now. Read Surah Al-Asr slowly. And text a friend or family member one genuine word of encouragement or truth.", "Be the one who reminds others of patience. Because the clock is not waiting for anyone.", "Read it. Understand it. Live it. And come back tomorrow."], "full_text": "Before this day closes:\n\nLook at your screen-time report. Look at how many hours went into scrolling through other people's lives. Then turn your heart back to the Words of your Creator.\n\nStop the melting. Take five minutes right now. Read Surah Al-Asr slowly. And text a friend or family member one genuine word of encouragement or truth.\n\nBe the one who reminds others of patience. Because the clock is not waiting for anyone.\n\nRead it. Understand it. Live it. And come back tomorrow."}]}, {"episode_number": 10, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 10, "surah_name": "Yunus", "title": "30 Days From Now, You Could Be Different", "surah_examined": "Surah Yunus", "duration_seconds": 263.58, "duration_display": "4:23", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP10-FULL-MASTER.mp4", "master_size_mb": 72.0, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP10-SHORT-001A.mp4", "short_size_mb": 11.2, "audio_url": "11_AUDIO/EP10_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP10_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-010.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:45", "start_time_sec": 0.0, "end_time_sec": 45.0, "title": "LOOKING BACK AT THE JOURNEY", "visual": "A vast, tranquil ocean coastline at golden sunrise, gentle rhythmic pastel blue waves rolling onto clean natural shores, solitary white sea birds gliding effortlessly across an open pastel sky with generous negative space.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Ten episodes ago, we began with a simple, uncomfortable truth: *You don't need another Islamic video. You need the Qur'an.*", "We looked at why we feel distant from Allah. We saw how Allah answers our unspoken anxieties before we even make dua. We shattered the lie that you have to be perfect before opening His Book. We learned that with every single hardship, dual ease is already planted within it. We learned why we beg for guidance seventeen times a day. We remembered that life is like melting ice, and that even ten unhurried minutes a day can soften a stone heart.", "And now, you stand at the crossroads. You can close this tab, return to the endless digital scroll, and let this be just another video you watched. Or you can make today the day you actually returned."], "full_text": "Ten episodes ago, we began with a simple, uncomfortable truth: *You don't need another Islamic video. You need the Qur'an.*\n\nWe looked at why we feel distant from Allah. We saw how Allah answers our unspoken anxieties before we even make dua. We shattered the lie that you have to be perfect before opening His Book. We learned that with every single hardship, dual ease is already planted within it. We learned why we beg for guidance seventeen times a day. We remembered that life is like melting ice, and that even ten unhurried minutes a day can soften a stone heart.\n\nAnd now, you stand at the crossroads. You can close this tab, return to the endless digital scroll, and let this be just another video you watched. Or you can make today the day you actually returned."}, {"timecode_display": "00:45 – 01:55", "start_time_sec": 45.0, "end_time_sec": 115.0, "title": "THE DIVINE PROMISE OF CHANGE", "visual": "Cinematic macro shot of a vibrant green plant sprout emerging gracefully from rich dark earth, morning dew drops glistening on fresh unfurling leaves under warm golden sunbeams.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In Surah Ar-Ra'd, Allah makes an unconditional promise:", "$$\\text{إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ}$$", "We spend years waiting for our circumstances to change: *'When my schedule gets easier... when I get a better job... when my stress goes away... then I will focus on the Qur'an.'*", "Allah says: *The order is the other way around.* You change the state of your heart first. You decide to give Allah ten honest minutes a day. And Allah will re-order your entire universe around that sincerity.", "In an authentic Hadith Qudsi in Sahih al-Bukhari, Allah tells us what happens when you take that step: *'If My servant draws near to Me a hand's span, I draw near to him an arm's length. And if he comes to Me walking, I go to him running.'*", "Think about who is running toward you: The Creator of the galaxies. The Sustainer of the seven heavens. He is waiting for you to simply take the first step."], "full_text": "In Surah Ar-Ra'd, Allah makes an unconditional promise:\n\n$$\\text{إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ}$$\n\nWe spend years waiting for our circumstances to change: *'When my schedule gets easier... when I get a better job... when my stress goes away... then I will focus on the Qur'an.'*\n\nAllah says: *The order is the other way around.* You change the state of your heart first. You decide to give Allah ten honest minutes a day. And Allah will re-order your entire universe around that sincerity.\n\nIn an authentic Hadith Qudsi in Sahih al-Bukhari, Allah tells us what happens when you take that step: *'If My servant draws near to Me a hand's span, I draw near to him an arm's length. And if he comes to Me walking, I go to him running.'*\n\nThink about who is running toward you: The Creator of the galaxies. The Sustainer of the seven heavens. He is waiting for you to simply take the first step."}, {"timecode_display": "01:55 – 03:30", "start_time_sec": 115.0, "end_time_sec": 210.0, "title": "THE PARABLE OF THE GOOD TREE", "visual": "A monumental, ancient olive tree with massive deep roots gripping the earth on a lush green hilltop, vast vibrant green canopy spreading majestically toward an open clear blue sky, warm morning sunlight streaming through leaves.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In Surah Ibrahim, Allah gives the most beautiful metaphor in the entire Qur'an for what your life looks like when it is anchored in revelation:", "$$\\text{أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ (24) تُؤْتِي أُكُلَهَا كُلَّ حِينٍ بِإِذْنِ رَبِّهَا}$$", "Look at that tree. When the summer heat burns everything around it, its deep roots drink from unseen springs. When the autumn winds howl, its trunk does not sway because its foundation is immovable. When winter comes, it bears fruit season after season.", "That tree is the soul that reads the Qur'an with *tadabbur*. When worldly storms hit you—when illness strikes, when relationships crack, when anxiety surges—everyone else is swept away like dead leaves. But you stand firm. Because your roots are drinking from the eternal words of Allah."], "full_text": "In Surah Ibrahim, Allah gives the most beautiful metaphor in the entire Qur'an for what your life looks like when it is anchored in revelation:\n\n$$\\text{أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ (24) تُؤْتِي أُكُلَهَا كُلَّ حِينٍ بِإِذْنِ رَبِّهَا}$$\n\nLook at that tree. When the summer heat burns everything around it, its deep roots drink from unseen springs. When the autumn winds howl, its trunk does not sway because its foundation is immovable. When winter comes, it bears fruit season after season.\n\nThat tree is the soul that reads the Qur'an with *tadabbur*. When worldly storms hit you—when illness strikes, when relationships crack, when anxiety surges—everyone else is swept away like dead leaves. But you stand firm. Because your roots are drinking from the eternal words of Allah."}, {"timecode_display": "03:30 – 04:45", "start_time_sec": 210.0, "end_time_sec": 285.0, "title": "TADABBUR — 30 DAYS FROM NOW", "visual": "High-speed macro slow-motion shot of an iridescent jewel-toned hummingbird hovering gracefully mid-air beside vibrant wild forest flowers, delicate wings beating smoothly in soft morning mist.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["Imagine yourself thirty days from now.", "Thirty days of opening the Qur'an every single morning for ten minutes. Thirty days of reflecting on a single ayah before checking social media. Thirty days of pouring your heart out in sincere, unhurried dua.", "Your problems may not magically disappear. Bills will still need to be paid. Life will still have difficulties. But *you* will not be the same person facing them.", "Your chest will have expanded (*sharh*). Your tongue will be cleansed of backbiting and complaints. Your eyes will see divine wisdom where you once saw chaos. And for the first time in years, when you stand in prayer, your soul will be present."], "full_text": "Imagine yourself thirty days from now.\n\nThirty days of opening the Qur'an every single morning for ten minutes. Thirty days of reflecting on a single ayah before checking social media. Thirty days of pouring your heart out in sincere, unhurried dua.\n\nYour problems may not magically disappear. Bills will still need to be paid. Life will still have difficulties. But *you* will not be the same person facing them.\n\nYour chest will have expanded (*sharh*). Your tongue will be cleansed of backbiting and complaints. Your eyes will see divine wisdom where you once saw chaos. And for the first time in years, when you stand in prayer, your soul will be present."}, {"timecode_display": "04:45 – 06:00", "start_time_sec": 285.0, "end_time_sec": 360.0, "title": "THE COVENANT OF RETURN", "visual": "Ultra-wide panoramic cinematic aerial glide over majestic emerald-green mountain ridges at sunset, dramatic natural waterfalls plunging into crystal clear valley rivers, golden amber light illuminating mist rising from the peaks.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["This was never meant to be just a ten-episode series. This is your invitation to come home.", "If you haven't yet, download the free 7-Day Guide in the description below. Complete Day 1 today. If you want to walk through all 114 surahs with us, our comprehensive guided reflection book is waiting for you.", "Do not let today pass without touching the Book of Allah. Take the Mushaf into your hands. Open it. Read one verse.", "And remember the words that built this entire community: **READ. REFLECT. RETURN.**", "Assalamu alaykum wa rahmatullahi wa barakatuh."], "full_text": "This was never meant to be just a ten-episode series. This is your invitation to come home.\n\nIf you haven't yet, download the free 7-Day Guide in the description below. Complete Day 1 today. If you want to walk through all 114 surahs with us, our comprehensive guided reflection book is waiting for you.\n\nDo not let today pass without touching the Book of Allah. Take the Mushaf into your hands. Open it. Read one verse.\n\nAnd remember the words that built this entire community: **READ. REFLECT. RETURN.**\n\nAssalamu alaykum wa rahmatullahi wa barakatuh."}]}, {"episode_number": 11, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 11, "surah_name": "Hud", "title": "How to Stand Firm When Everything Around You Is Shaking", "surah_examined": "Surah Hud", "duration_seconds": 234.38, "duration_display": "3:54", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP11-FULL-MASTER.mp4", "master_size_mb": 48.1, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP11-SHORT-001A.mp4", "short_size_mb": 10.9, "audio_url": "11_AUDIO/EP11_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP11_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-011.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:45", "start_time_sec": 0.0, "end_time_sec": 45.0, "title": "THE WEIGHT OF HOLDING ON", "visual": "Panoramic cinematic sweep across the ancient green terraces of the Taif mountains in Saudi Arabia, shrouded in shifting morning mist. Sunlight gently penetrates low-hanging clouds over majestic rugged peaks with generous negative space.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever felt so spiritually exhausted that just holding on to your faith felt like holding a burning ember?", "You look around at the world, at the speed of modern life, at the constant noise and distractions pulling your attention in a thousand directions. And quietly, in the privacy of your own chest, you ask: How am I supposed to stay steadfast when everything around me feels like it's collapsing?", "We run from podcast to podcast, seeking a quick fix for the restlessness inside us. But we forget that the One who fashioned this heart sent down a specific anchor for its stability."], "full_text": "Have you ever felt so spiritually exhausted that just holding on to your faith felt like holding a burning ember?\n\nYou look around at the world, at the speed of modern life, at the constant noise and distractions pulling your attention in a thousand directions. And quietly, in the privacy of your own chest, you ask: How am I supposed to stay steadfast when everything around me feels like it's collapsing?\n\nWe run from podcast to podcast, seeking a quick fix for the restlessness inside us. But we forget that the One who fashioned this heart sent down a specific anchor for its stability."}, {"timecode_display": "00:45 – 01:50", "start_time_sec": 45.0, "end_time_sec": 110.0, "title": "THE COMMAND OF ISTIQAMAH", "visual": "Macro slow-motion of golden honeybees working rhythmically and harmoniously on a pristine honeycomb in warm golden sunlight. Deliberate, purposeful movement of living creation obeying divine instinct.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In Surah Hud, Allah reveals a verse that shook the greatest soul that ever walked the earth:", "'So remain on a right course as you have been commanded, you and those who have turned back with you to Allah, and do not transgress. Indeed, He is Seeing of what you do.'", "Listen to the precision of this command: 'Fa-staqim kama umirta' — stand firm as you were commanded, not as your emotions dictate, not according to the shifting trends of society.", "Look at the honeybee. It does not panic when the wind howls. It does not waver in its purpose. It follows the divine inspiration woven into its nature, building sweetness one quiet cell at a time. That is the essence of Istiqamah: quiet, daily constancy in the face of chaos."], "full_text": "In Surah Hud, Allah reveals a verse that shook the greatest soul that ever walked the earth:\n\n'So remain on a right course as you have been commanded, you and those who have turned back with you to Allah, and do not transgress. Indeed, He is Seeing of what you do.'\n\nListen to the precision of this command: 'Fa-staqim kama umirta' — stand firm as you were commanded, not as your emotions dictate, not according to the shifting trends of society.\n\nLook at the honeybee. It does not panic when the wind howls. It does not waver in its purpose. It follows the divine inspiration woven into its nature, building sweetness one quiet cell at a time. That is the essence of Istiqamah: quiet, daily constancy in the face of chaos."}, {"timecode_display": "01:50 – 03:15", "start_time_sec": 110.0, "end_time_sec": 195.0, "title": "WHAT CLASSICAL TAFSIR EXPLAINS", "visual": "A luminous full moon suspended in an infinite night sky filled with millions of sparkling stars, casting cool silver light over the gentle curves of sweeping desert dunes. Deep cosmic stillness and tranquil negative space.", "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.", "paragraphs": ["When the companions asked the Prophet Muhammad, peace be upon him, why grey hairs had appeared in his beard, he replied: 'Surah Hud and its sisters have made my hair grey.'", "Ibn Abbas explained that across the entire Qur'an, no single verse was heavier upon the Messenger of Allah than this command to stand firm. If the most beloved of creation felt the immense gravity of this ayah, how could any of us expect the spiritual path to be effortless?", "Yet immediately after this commanding weight, Allah reveals the gentlest divine relief in verse 114:", "'Indeed, good deeds wipe out evil deeds. That is a reminder for those who remember.'", "Istiqamah was never meant to mean perfection. It does not mean you will never slip, or feel tired, or stumble. It means every single time you fall, you turn back. It means you allow your small, consistent acts of good to wash away the stains of yesterday."], "full_text": "When the companions asked the Prophet Muhammad, peace be upon him, why grey hairs had appeared in his beard, he replied: 'Surah Hud and its sisters have made my hair grey.'\n\nIbn Abbas explained that across the entire Qur'an, no single verse was heavier upon the Messenger of Allah than this command to stand firm. If the most beloved of creation felt the immense gravity of this ayah, how could any of us expect the spiritual path to be effortless?\n\nYet immediately after this commanding weight, Allah reveals the gentlest divine relief in verse 114:\n\n'Indeed, good deeds wipe out evil deeds. That is a reminder for those who remember.'\n\nIstiqamah was never meant to mean perfection. It does not mean you will never slip, or feel tired, or stumble. It means every single time you fall, you turn back. It means you allow your small, consistent acts of good to wash away the stains of yesterday."}, {"timecode_display": "03:15 – 04:30", "start_time_sec": 195.0, "end_time_sec": 270.0, "title": "THE TADABBUR SHIFT & THE 3-DEEDS ANCHOR", "visual": "A magnificent jewel-toned peacock walking gracefully across a tranquil, sun-dappled courtyard garden. Its shimmering emerald and sapphire plumage catches the morning light with unhurried, regal poise.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["Take a slow, deep breath and reflect on your own reality today.", "What would happen if you stopped measuring your faith by impossible standards of perfection? What would change if you realized that Allah does not demand that you never feel weak, but simply that you never stop returning to Him?", "Here is your practical anchor for today: The Three-Good-Deeds Protocol.", "Whenever guilt paralyzes you, or you feel your discipline slipping, do not punish yourself by staying away from Allah. Instead, immediately perform three quiet micro-deeds: give a silent hidden charity, pray two quiet rak'ahs of prayer, or whisper sincere words of gratitude. Let the good actively dissolve the bad."], "full_text": "Take a slow, deep breath and reflect on your own reality today.\n\nWhat would happen if you stopped measuring your faith by impossible standards of perfection? What would change if you realized that Allah does not demand that you never feel weak, but simply that you never stop returning to Him?\n\nHere is your practical anchor for today: The Three-Good-Deeds Protocol.\n\nWhenever guilt paralyzes you, or you feel your discipline slipping, do not punish yourself by staying away from Allah. Instead, immediately perform three quiet micro-deeds: give a silent hidden charity, pray two quiet rak'ahs of prayer, or whisper sincere words of gratitude. Let the good actively dissolve the bad."}, {"timecode_display": "04:30 – 05:25", "start_time_sec": 270.0, "end_time_sec": 325.0, "title": "THE LIVING ACTION & CALL TO RETURN", "visual": "Golden morning light breaking over the sacred architectural skyline and open white marble grounds of Masjid an-Nabawi in Medina. Serene tranquility, gentle morning breeze, the ultimate sanctuary of peace.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["Steadfastness is not an emotional feeling that you wait for. It is a decision you make each morning when you open the Book of Allah.", "Do not let tonight pass without touching the Qur'an. Turn off your screen, sit in the quiet of your room, open Surah Hud, and listen to the voice of your Lord calling you back to steadfast ground.", "You don't need to fix your entire life in one day. You only need to take the next faithful step.", "Read it. Reflect upon it. Return to Him."], "full_text": "Steadfastness is not an emotional feeling that you wait for. It is a decision you make each morning when you open the Book of Allah.\n\nDo not let tonight pass without touching the Qur'an. Turn off your screen, sit in the quiet of your room, open Surah Hud, and listen to the voice of your Lord calling you back to steadfast ground.\n\nYou don't need to fix your entire life in one day. You only need to take the next faithful step.\n\nRead it. Reflect upon it. Return to Him."}]}, {"episode_number": 12, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 12, "surah_name": "Yusuf", "title": "When Allah's Plan Hurts Before It Heals", "surah_examined": "Surah Yusuf", "duration_seconds": 226.98, "duration_display": "3:46", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP12-FULL-MASTER.mp4", "master_size_mb": 84.1, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP12-SHORT-001A.mp4", "short_size_mb": 9.7, "audio_url": "11_AUDIO/EP12_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP12_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-012.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:34", "start_time_sec": 0.0, "end_time_sec": 34.4, "title": "THE DEPTH OF UNSEEN GRIEF", "visual": "Sunbeams penetrating deep azure waters as a shimmering, synchronized school of silver fish glides through the deep ocean current in tranquil unison. Vast oceanic depth and peaceful underwater negative space.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Why do the people closest to you sometimes cause the deepest wounds? And why does Allah allow righteous, sincere souls to endure seasons of profound silence and unseen heartbreak?", "We run from podcast to podcast, from conversation to conversation, searching for someone who truly understands the weight pressing against our chests. But we forget that the One who created this heart sent down a specific sanctuary for its healing.", "You were never meant to carry this loneliness alone."], "full_text": "Why do the people closest to you sometimes cause the deepest wounds? And why does Allah allow righteous, sincere souls to endure seasons of profound silence and unseen heartbreak?\n\nWe run from podcast to podcast, from conversation to conversation, searching for someone who truly understands the weight pressing against our chests. But we forget that the One who created this heart sent down a specific sanctuary for its healing.\n\nYou were never meant to carry this loneliness alone."}, {"timecode_display": "00:34 – 01:22", "start_time_sec": 34.4, "end_time_sec": 82.99, "title": "THE CRY OF YA'QUB", "visual": "Boundless expanse of deep cosmic space where a majestic spiral galaxy rotates smoothly amidst glowing violet and sapphire nebulae and crystalline star clusters. Humbling celestial scale and tranquil negative space.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In Surah Yusuf, when the prophet Ya'qub was consumed by years of grief for his lost son, his own family told him he would destroy himself with sorrow. But listen to his immortal reply in verse 86:", "'He said: I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.'", "Notice how intimate this refuge is. Ya'qub did not broadcast his pain to a heedless world. He did not become bitter or question the wisdom of his Creator. He redirected the entire ocean of his sorrow into a private conversation with Allah.", "He understood that human ears may grow weary of your tears, but the Lord of the heavens and earth draws closer every time you whisper His name."], "full_text": "In Surah Yusuf, when the prophet Ya'qub was consumed by years of grief for his lost son, his own family told him he would destroy himself with sorrow. But listen to his immortal reply in verse 86:\n\n'He said: I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.'\n\nNotice how intimate this refuge is. Ya'qub did not broadcast his pain to a heedless world. He did not become bitter or question the wisdom of his Creator. He redirected the entire ocean of his sorrow into a private conversation with Allah.\n\nHe understood that human ears may grow weary of your tears, but the Lord of the heavens and earth draws closer every time you whisper His name."}, {"timecode_display": "01:22 – 02:21", "start_time_sec": 82.99, "end_time_sec": 141.93, "title": "WHAT CLASSICAL TAFSIR EXPLAINS", "visual": "Macro tracking shot across a vibrant living coral reef, teeming with exotic yellow and turquoise reef fish weaving smoothly through colorful swaying anemones and branching corals under crystal-clear tropical sunlight.", "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.", "paragraphs": ["When the great scholar Ibn al-Qayyim examined the life of Yusuf, peace be upon him, he revealed a breathtaking principle of divine decree.", "Allah's name, Al-Latif—the Subtle, the Most Kind—means that His mercy often moves beneath the surface of apparent disaster.", "Had Yusuf not been thrown into the dark well by his own brothers, he would never have been carried to Egypt. Had he not been falsely accused and cast into prison, he would never have interpreted the king's dream. Every door that slammed shut in his face was not a rejection, but divine redirection guiding him to his ultimate purpose.", "As the Prophet Muhammad, peace be upon him, affirmed in authentic tradition: 'No fatigue, illness, sorrow, or sadness afflicts a Muslim, even the prick of a thorn, except that Allah expiates some of his sins thereby.'", "Nothing in your trial is wasted."], "full_text": "When the great scholar Ibn al-Qayyim examined the life of Yusuf, peace be upon him, he revealed a breathtaking principle of divine decree.\n\nAllah's name, Al-Latif—the Subtle, the Most Kind—means that His mercy often moves beneath the surface of apparent disaster.\n\nHad Yusuf not been thrown into the dark well by his own brothers, he would never have been carried to Egypt. Had he not been falsely accused and cast into prison, he would never have interpreted the king's dream. Every door that slammed shut in his face was not a rejection, but divine redirection guiding him to his ultimate purpose.\n\nAs the Prophet Muhammad, peace be upon him, affirmed in authentic tradition: 'No fatigue, illness, sorrow, or sadness afflicts a Muslim, even the prick of a thorn, except that Allah expiates some of his sins thereby.'\n\nNothing in your trial is wasted."}, {"timecode_display": "02:21 – 03:02", "start_time_sec": 141.93, "end_time_sec": 182.07, "title": "THE TADABBUR SHIFT & BEAUTIFUL PATIENCE", "visual": "An exquisite wild Bird of Paradise perched serenely on a moss-covered branch in a lush misty tropical canopy, displaying its iridescent emerald crest and flowing golden plumes in soft morning sunbeams.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["Take a slow, deep breath and look honestly at your own life today.", "What would change if you stopped measuring Allah's love by your immediate comfort? What would happen if you trusted that the very delay you are mourning is actually Allah protecting you from an outcome you cannot see?", "Ya'qub called his posture 'Sabrun Jamil'—a beautiful patience. It is a patience without resentment, a stillness of the heart that says: My Lord has never failed me before, and He will not abandon me now.", "Your story is not finished. The ink has not dried upon your sorrow."], "full_text": "Take a slow, deep breath and look honestly at your own life today.\n\nWhat would change if you stopped measuring Allah's love by your immediate comfort? What would happen if you trusted that the very delay you are mourning is actually Allah protecting you from an outcome you cannot see?\n\nYa'qub called his posture 'Sabrun Jamil'—a beautiful patience. It is a patience without resentment, a stillness of the heart that says: My Lord has never failed me before, and He will not abandon me now.\n\nYour story is not finished. The ink has not dried upon your sorrow."}, {"timecode_display": "03:02 – 03:46", "start_time_sec": 182.07, "end_time_sec": 226.98, "title": "THE LIVING ACTION & CALL TO RETURN", "visual": "Panoramic cinematic vista of towering emerald-green mountain peaks cloaked in soft morning clouds, with pristine natural waterfalls cascading down rugged rock terraces into a sunlit valley at golden dawn.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["Do not let this reminder pass as mere sentiment. Islam is knowledge accompanied by intentional action.", "Here is your practical anchor for today: The Private Grievance Protocol.", "Whatever betrayal, disappointment, or silent anxiety is keeping you awake at night, refuse to complain to human beings on social media or group chats. Turn off your screen, make wudu, sit in the quiet of your room, and whisper verse 86 of Surah Yusuf directly to Allah alone: 'I only complain of my suffering and my grief to Allah.'", "Open the Qur'an tonight. Sit for five unhurried minutes with Surah Yusuf.", "Read it. Reflect upon it. Return to Him."], "full_text": "Do not let this reminder pass as mere sentiment. Islam is knowledge accompanied by intentional action.\n\nHere is your practical anchor for today: The Private Grievance Protocol.\n\nWhatever betrayal, disappointment, or silent anxiety is keeping you awake at night, refuse to complain to human beings on social media or group chats. Turn off your screen, make wudu, sit in the quiet of your room, and whisper verse 86 of Surah Yusuf directly to Allah alone: 'I only complain of my suffering and my grief to Allah.'\n\nOpen the Qur'an tonight. Sit for five unhurried minutes with Surah Yusuf.\n\nRead it. Reflect upon it. Return to Him."}]}, {"episode_number": 13, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 13, "surah_name": "Ar-Ra'd", "title": "The Peace You Can't Buy with Money", "surah_examined": "Surah Ar-Ra'd", "duration_seconds": 211.6, "duration_display": "3:31", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP13-FULL-MASTER.mp4", "master_size_mb": 47.2, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP13-SHORT-001A.mp4", "short_size_mb": 4.6, "audio_url": "11_AUDIO/EP13_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP13_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-013.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:35", "start_time_sec": 0.0, "end_time_sec": 35.86, "title": "THE PARADOX OF MODERN COMFORT", "visual": "Macro cinematic shot of gentle raindrops trickling down a clear window pane, with a misty green mountain pine forest shrouded in calm overcast morning light. Still, tranquil negative space.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Why is it that our generation has the most comfortable beds, the safest neighborhoods, and yet the highest rates of unexplainable inner panic?", "We surround ourselves with noise, scrolling through endless feeds, trying to drown out the quiet restlessness in our chests. We buy experiences, upgrade our surroundings, and search for peace in human validation.", "Yet late at night, when the screens finally turn off, the ache remains. We forgot that the heart was never engineered to find rest in worldly things."], "full_text": "Why is it that our generation has the most comfortable beds, the safest neighborhoods, and yet the highest rates of unexplainable inner panic?\n\nWe surround ourselves with noise, scrolling through endless feeds, trying to drown out the quiet restlessness in our chests. We buy experiences, upgrade our surroundings, and search for peace in human validation.\n\nYet late at night, when the screens finally turn off, the ache remains. We forgot that the heart was never engineered to find rest in worldly things."}, {"timecode_display": "00:35 – 01:16", "start_time_sec": 35.86, "end_time_sec": 76.44, "title": "THE AYAH OF ITMI'NAN", "visual": "Crystalline mountain spring water rippling gently over smooth river stones and dark pebbles in soft morning daylight. Pure, continuous, unhurried flow of living water.", "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).", "paragraphs": ["In Surah Ar-Ra'd, Allah reveals the single design specification of the human soul:", "'Those who have believed and whose hearts find rest in the remembrance of Allah. Unquestionably, by the remembrance of Allah do hearts find rest.'", "Notice the absolute certainty in the divine word: 'Ala' — unquestionably. There is no alternative route, no secular substitute, no material purchase that can bypass this divine law.", "Just as a mountain stream naturally finds its peace flowing downhill to the sea, the human heart only settles when it remembers the One who created it."], "full_text": "In Surah Ar-Ra'd, Allah reveals the single design specification of the human soul:\n\n'Those who have believed and whose hearts find rest in the remembrance of Allah. Unquestionably, by the remembrance of Allah do hearts find rest.'\n\nNotice the absolute certainty in the divine word: 'Ala' — unquestionably. There is no alternative route, no secular substitute, no material purchase that can bypass this divine law.\n\nJust as a mountain stream naturally finds its peace flowing downhill to the sea, the human heart only settles when it remembers the One who created it."}, {"timecode_display": "01:16 – 02:06", "start_time_sec": 76.44, "end_time_sec": 126.21, "title": "WHAT CLASSICAL TAFSIR EXPLAINS", "visual": "Majestic aerial shot of the meeting of two seas, where emerald-turquoise waters meet deep indigo ocean currents with rolling swells under open skies. Deep, unshakeable equilibrium beneath surface waves.", "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.", "paragraphs": ["Classical scholars of exegesis explain that the word 'Itmi'nan' does not mean temporary relief or a passing feeling of happiness. It means profound, unshakable stability—like an anchor that holds firm no matter how violent the waves become on the surface.", "Ibn al-Qayyim wrote that in the human heart there is a tear that cannot be mended except by turning to Allah, and a loneliness that nothing can cure except companionship with Him.", "The Prophet Muhammad, peace be upon him, gave a striking comparison in authentic tradition: 'The likeness of the one who remembers his Lord and the one who does not is like that of the living and the dead.'", "Without Dhikr, the soul is suffocating—even while the body breathes."], "full_text": "Classical scholars of exegesis explain that the word 'Itmi'nan' does not mean temporary relief or a passing feeling of happiness. It means profound, unshakable stability—like an anchor that holds firm no matter how violent the waves become on the surface.\n\nIbn al-Qayyim wrote that in the human heart there is a tear that cannot be mended except by turning to Allah, and a loneliness that nothing can cure except companionship with Him.\n\nThe Prophet Muhammad, peace be upon him, gave a striking comparison in authentic tradition: 'The likeness of the one who remembers his Lord and the one who does not is like that of the living and the dead.'\n\nWithout Dhikr, the soul is suffocating—even while the body breathes."}, {"timecode_display": "02:06 – 02:50", "start_time_sec": 126.21, "end_time_sec": 170.03, "title": "THE TADABBUR SHIFT & INTERNAL TRANSFORMATION", "visual": "Noble dark Arabian horse grazing peacefully on dewy morning grass in a tranquil desert palm oasis at dawn. Warm morning mist, serene contentment, unhurried presence.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["Take a slow, deep breath and look at how you spend your quiet hours.", "In the same chapter, verse 11, Allah reminds us: 'Indeed, Allah will not change the condition of a people until they change what is in themselves.'", "You cannot expect inner tranquility while feeding your mind twenty-four hours of digital noise, outrage, and comparison. Peace is not an accident. It is the natural fruit of what you cultivate inside your own chest.", "Look at the noble creature in the field. It grazes in complete contentment, trusting the provision of its Maker. What would happen if you brought that same unhurried trust to your soul?"], "full_text": "Take a slow, deep breath and look at how you spend your quiet hours.\n\nIn the same chapter, verse 11, Allah reminds us: 'Indeed, Allah will not change the condition of a people until they change what is in themselves.'\n\nYou cannot expect inner tranquility while feeding your mind twenty-four hours of digital noise, outrage, and comparison. Peace is not an accident. It is the natural fruit of what you cultivate inside your own chest.\n\nLook at the noble creature in the field. It grazes in complete contentment, trusting the provision of its Maker. What would happen if you brought that same unhurried trust to your soul?"}, {"timecode_display": "02:50 – 03:31", "start_time_sec": 170.03, "end_time_sec": 211.59, "title": "THE LIVING ACTION & CALL TO RETURN", "visual": "Low-angle cinematic shot of majestic billowing white cumulus clouds drifting across a vast clear blue sky in morning sunlight. Profound sense of infinite elevation and open space.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["Do not let tonight pass in passive contemplation. Faith is knowledge accompanied by intentional practice.", "Here is your practical anchor for today: The One Hundred Tasbih Digital Detox.", "Tonight, thirty minutes before you sleep, put your phone in another room. Sit in the quiet, breathe deeply, and recite one hundred times: 'Subhan Allah wa bihamdihi' — Glory be to Allah, and His is the praise. Notice how the frantic pulse of the day dissolves into stillness.", "Open Surah Ar-Ra'd. Spend five unhurried minutes with your Lord.", "Read it. Reflect upon it. Return to Him."], "full_text": "Do not let tonight pass in passive contemplation. Faith is knowledge accompanied by intentional practice.\n\nHere is your practical anchor for today: The One Hundred Tasbih Digital Detox.\n\nTonight, thirty minutes before you sleep, put your phone in another room. Sit in the quiet, breathe deeply, and recite one hundred times: 'Subhan Allah wa bihamdihi' — Glory be to Allah, and His is the praise. Notice how the frantic pulse of the day dissolves into stillness.\n\nOpen Surah Ar-Ra'd. Spend five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."}]}, {"episode_number": 14, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 14, "surah_name": "Ibrahim", "title": "The Secret of Never Losing What You Have", "surah_examined": "Surah Ibrahim", "duration_seconds": 215.98, "duration_display": "3:35", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP14-FULL-MASTER.mp4", "master_size_mb": 50.9, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP14-SHORT-001A.mp4", "short_size_mb": 7.8, "audio_url": "11_AUDIO/EP14_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP14_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-014.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:36", "start_time_sec": 0.0, "end_time_sec": 36.36, "title": "THE ANXIETY OF SCARCITY", "visual": "Macro cinematic shot of an ancient gnarled olive tree trunk with massive roots deeply gripping the earth, silver-green leaves gently rustling in warm golden morning sunlight. Stability, endurance, grounded peace.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever looked at a blessing in your life—your health, your family, your livelihood—and felt a sudden, sharp knot of anxiety that one day it might be stripped away?", "We live in a culture driven by scarcity and fear. We hoard our energy, overthink our future, and desperately try to micromanage outcomes we cannot control.", "We search for security in bank accounts, insurance policies, and human promises. But we forget that the One who gave the gift established a specific spiritual fortress to protect it."], "full_text": "Have you ever looked at a blessing in your life—your health, your family, your livelihood—and felt a sudden, sharp knot of anxiety that one day it might be stripped away?\n\nWe live in a culture driven by scarcity and fear. We hoard our energy, overthink our future, and desperately try to micromanage outcomes we cannot control.\n\nWe search for security in bank accounts, insurance policies, and human promises. But we forget that the One who gave the gift established a specific spiritual fortress to protect it."}, {"timecode_display": "00:36 – 01:21", "start_time_sec": 36.36, "end_time_sec": 81.91, "title": "THE DIVINE GUARANTEE", "visual": "An exquisite jewel-toned hummingbird hovering with delicate precision at a vibrant mountain blossom, wings in gentle motion, drinking sweet morning nectar bathed in dawn sunbeams.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In Surah Ibrahim, Allah reveals the ultimate law of spiritual conservation:", "'And remember when your Lord proclaimed: If you are grateful, I will surely increase you in favor. But if you are ungrateful, indeed, My punishment is severe.'", "Look closely at the certainty in this decree: 'La-azīdannakum' — I will unconditionally increase you.", "Look at the hummingbird at the flower. It does not store years of nectar in terror of tomorrow. It arrives each dawn with empty wings, trusting that the blossom has already been prepared. Gratitude is not merely saying thank you; it is recognizing that every breath is an unearned gift from the King of kings."], "full_text": "In Surah Ibrahim, Allah reveals the ultimate law of spiritual conservation:\n\n'And remember when your Lord proclaimed: If you are grateful, I will surely increase you in favor. But if you are ungrateful, indeed, My punishment is severe.'\n\nLook closely at the certainty in this decree: 'La-azīdannakum' — I will unconditionally increase you.\n\nLook at the hummingbird at the flower. It does not store years of nectar in terror of tomorrow. It arrives each dawn with empty wings, trusting that the blossom has already been prepared. Gratitude is not merely saying thank you; it is recognizing that every breath is an unearned gift from the King of kings."}, {"timecode_display": "01:21 – 02:12", "start_time_sec": 81.91, "end_time_sec": 132.61, "title": "WHAT CLASSICAL TAFSIR EXPLAINS", "visual": "Macro slow-motion of golden honeybees systematically building and nurturing a pristine wild honeycomb inside a hollow tree trunk in warm morning light.", "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.", "paragraphs": ["The classical exegete Ibn Kathir recorded that the early scholars described Shukr as two things: the preserver of existing blessings, and the summoner of unseen additions.", "When you thank Allah for what you hold in your hands today, you lock that blessing against decay. And when you remain grateful during hardship, you unlock doors of relief you never knew existed.", "The Prophet Muhammad, peace be upon him, marveled at this inner state in authentic tradition: 'How wonderful is the affair of the believer! For all his affairs are good. If ease comes to him, he is grateful, and that is good for him. And if hardship strikes him, he is patient, and that is good for him.'", "For the grateful soul, there is no such thing as a total loss."], "full_text": "The classical exegete Ibn Kathir recorded that the early scholars described Shukr as two things: the preserver of existing blessings, and the summoner of unseen additions.\n\nWhen you thank Allah for what you hold in your hands today, you lock that blessing against decay. And when you remain grateful during hardship, you unlock doors of relief you never knew existed.\n\nThe Prophet Muhammad, peace be upon him, marveled at this inner state in authentic tradition: 'How wonderful is the affair of the believer! For all his affairs are good. If ease comes to him, he is grateful, and that is good for him. And if hardship strikes him, he is patient, and that is good for him.'\n\nFor the grateful soul, there is no such thing as a total loss."}, {"timecode_display": "02:12 – 02:53", "start_time_sec": 132.61, "end_time_sec": 173.63, "title": "THE TADABBUR SHIFT & THE GOOD TREE", "visual": "A flock of pure white birds soaring freely over a breathtaking turquoise mountain waterfall under a pastel morning sky. Expansive negative space and soaring freedom.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["In the same chapter, Allah gives the parable of the believer's heart:", "'A good word is like a good tree, its root firmly fixed and its branches high in the sky, producing its fruit at all times by permission of its Lord.'", "Take a slow, deep breath and reflect on your own roots.", "Are you anchoring your peace to fragile circumstances that blow away in the wind, or are you rooting your soul in daily recognition of your Lord? A tree with deep roots does not panic during winter. It knows the sap still runs within its trunk, and fruit will return when the appointed time arrives."], "full_text": "In the same chapter, Allah gives the parable of the believer's heart:\n\n'A good word is like a good tree, its root firmly fixed and its branches high in the sky, producing its fruit at all times by permission of its Lord.'\n\nTake a slow, deep breath and reflect on your own roots.\n\nAre you anchoring your peace to fragile circumstances that blow away in the wind, or are you rooting your soul in daily recognition of your Lord? A tree with deep roots does not panic during winter. It knows the sap still runs within its trunk, and fruit will return when the appointed time arrives."}, {"timecode_display": "02:53 – 03:35", "start_time_sec": 173.63, "end_time_sec": 215.98, "title": "THE LIVING ACTION & CALL TO RETURN", "visual": "Sunlight breaking over the white marble colonnades and sacred courtyard arches of Masjid an-Nabawi in Medina. Serene dawn tranquility, golden rays on polished stone.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["Do not let this reminder remain mere sentiment. Faith is knowledge accompanied by deliberate action.", "Here is your practical anchor for today: The Uncounted Blessing Audit.", "Tonight, write down five blessings you currently enjoy that you never once thought to ask for: the rhythm of your beating heart, the clarity of your sight, the quiet air in your lungs, or the unseen harms diverted from your path today. Say 'Alhamdulillah' for each one with conscious presence.", "Open Surah Ibrahim tonight. Sit for five unhurried minutes with your Lord.", "Read it. Reflect upon it. Return to Him."], "full_text": "Do not let this reminder remain mere sentiment. Faith is knowledge accompanied by deliberate action.\n\nHere is your practical anchor for today: The Uncounted Blessing Audit.\n\nTonight, write down five blessings you currently enjoy that you never once thought to ask for: the rhythm of your beating heart, the clarity of your sight, the quiet air in your lungs, or the unseen harms diverted from your path today. Say 'Alhamdulillah' for each one with conscious presence.\n\nOpen Surah Ibrahim tonight. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."}]}, {"episode_number": 15, "season_number": 1, "season_name": "Season 1: Foundation & Prophetic Origins", "surah_number": 15, "surah_name": "Al-Hijr", "title": "What to Do When Words Wound Your Soul", "surah_examined": "Surah Al-Hijr", "duration_seconds": 221.82, "duration_display": "3:41", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP15-FULL-MASTER.mp4", "master_size_mb": 45.9, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP15-SHORT-001A.mp4", "short_size_mb": 6.3, "audio_url": "11_AUDIO/EP15_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP15_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-015.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:39", "start_time_sec": 0.0, "end_time_sec": 39.92, "title": "THE WOUND OF SHARP WORDS", "visual": "Cinematic wide shot of an ocean dawn with cool sea mist rolling gently over calm wild waters in early morning light. Solitary atmosphere, emotional weight, expansive negative space.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever had someone say something so cruel, so dismissive, or so deeply unfair that you felt your entire chest tighten, as if the air was physically being pressed out of your lungs?", "We try to brush it off. We tell ourselves that other people's opinions don't matter, or we fire back with defensive arguments on messaging apps. But inside, the sting lingers for days, replaying in our minds late into the night.", "We search for ways to protect our fragile egos. But we forget that the One who created human speech gave us the exact divine protocol for an aching chest."], "full_text": "Have you ever had someone say something so cruel, so dismissive, or so deeply unfair that you felt your entire chest tighten, as if the air was physically being pressed out of your lungs?\n\nWe try to brush it off. We tell ourselves that other people's opinions don't matter, or we fire back with defensive arguments on messaging apps. But inside, the sting lingers for days, replaying in our minds late into the night.\n\nWe search for ways to protect our fragile egos. But we forget that the One who created human speech gave us the exact divine protocol for an aching chest."}, {"timecode_display": "00:39 – 01:24", "start_time_sec": 39.92, "end_time_sec": 84.04, "title": "THE DIVINE VALIDATION", "visual": "A luminous full moon suspended over pristine, wind-rippled desert sand dunes beneath millions of crystalline stars. Deep cosmic stillness, cool silver luminescence, and peaceful negative space.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In Surah Al-Hijr, Allah speaks directly to the most noble soul that ever lived, acknowledging his silent pain:", "'And We already know that your chest is constrained by what they say. So glorify with praise of your Lord and be of those who prostrate. And worship your Lord until there comes unto you the certainty.'", "Listen to the tenderness of this opening: 'Wa laqad na'lam' — We already know. Allah did not scold the Prophet for feeling hurt. He did not tell him to suppress his emotions or pretend the insults did not wound him.", "He validated the tightness in his chest, and then immediately handed him the celestial cure."], "full_text": "In Surah Al-Hijr, Allah speaks directly to the most noble soul that ever lived, acknowledging his silent pain:\n\n'And We already know that your chest is constrained by what they say. So glorify with praise of your Lord and be of those who prostrate. And worship your Lord until there comes unto you the certainty.'\n\nListen to the tenderness of this opening: 'Wa laqad na'lam' — We already know. Allah did not scold the Prophet for feeling hurt. He did not tell him to suppress his emotions or pretend the insults did not wound him.\n\nHe validated the tightness in his chest, and then immediately handed him the celestial cure."}, {"timecode_display": "01:24 – 02:12", "start_time_sec": 84.04, "end_time_sec": 132.17, "title": "WHAT CLASSICAL TAFSIR EXPLAINS", "visual": "Panoramic cinematic sweep across the resilient stone agricultural terraces of the Taif mountains in Saudi Arabia, shrouded in morning mist. Green foliage rooted firmly against rugged mountain peaks.", "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.", "paragraphs": ["Classical scholars of tafsir noted that when Allah diagnosed the constriction of the chest, He prescribed two specific remedies: Tasbeeh and Sujood.", "Ibn Kathir explains that when human beings insult or betray you, your instinct is to fixate on the creation. Tasbeeh breaks this trap. Saying 'Subhan Allah' elevates your mind above the petty flaws, deceit, and cruelty of people, lifting your gaze to the flawless perfection of your Creator.", "The companion Hudhayfah reported in an authentic tradition: 'Whenever a matter distressed the Prophet Muhammad, peace be upon him, he would immediately hasten to prayer.'", "Prayer was not his duty after the crisis; it was his sanctuary during the storm."], "full_text": "Classical scholars of tafsir noted that when Allah diagnosed the constriction of the chest, He prescribed two specific remedies: Tasbeeh and Sujood.\n\nIbn Kathir explains that when human beings insult or betray you, your instinct is to fixate on the creation. Tasbeeh breaks this trap. Saying 'Subhan Allah' elevates your mind above the petty flaws, deceit, and cruelty of people, lifting your gaze to the flawless perfection of your Creator.\n\nThe companion Hudhayfah reported in an authentic tradition: 'Whenever a matter distressed the Prophet Muhammad, peace be upon him, he would immediately hasten to prayer.'\n\nPrayer was not his duty after the crisis; it was his sanctuary during the storm."}, {"timecode_display": "02:12 – 02:59", "start_time_sec": 132.17, "end_time_sec": 179.42, "title": "THE TADABBUR SHIFT & HEALING IN PROSTRATION", "visual": "A magnificent peacock walking gracefully across sunlit stone flagstones in a quiet garden, trailing its shimmering emerald and sapphire tail feathers in soft morning light.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["Take a slow, deep breath and look at what Sujood truly offers you today.", "When you prostrate, you place the highest part of your physical body—the head that holds your pride, your anxieties, your intellectual overthinking—directly onto the lowest earth. You are physically declaring: I am powerless, but my Lord is Supreme.", "Look at the peacock in the garden. It steps calmly, carrying its breathtaking beauty without self-doubt, unconcerned with the noise around it.", "When you lay your forehead on the carpet in secret, the ground absorbs the weight you were never designed to carry. In Sujood, you whisper your pain into the dust, and it is heard above the seven heavens."], "full_text": "Take a slow, deep breath and look at what Sujood truly offers you today.\n\nWhen you prostrate, you place the highest part of your physical body—the head that holds your pride, your anxieties, your intellectual overthinking—directly onto the lowest earth. You are physically declaring: I am powerless, but my Lord is Supreme.\n\nLook at the peacock in the garden. It steps calmly, carrying its breathtaking beauty without self-doubt, unconcerned with the noise around it.\n\nWhen you lay your forehead on the carpet in secret, the ground absorbs the weight you were never designed to carry. In Sujood, you whisper your pain into the dust, and it is heard above the seven heavens."}, {"timecode_display": "02:59 – 03:41", "start_time_sec": 179.42, "end_time_sec": 221.83, "title": "THE LIVING ACTION & CALL TO RETURN", "visual": "Golden morning sunlight breaking over an expansive ocean coastline, gentle waves rolling smoothly onto natural sand beneath warm pastel skies. Horizon opening up into boundless peace.", "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.", "paragraphs": ["Do not allow the toxicity of other people's words to poison your relationship with Allah.", "Here is your practical anchor for today: The Sajdah of Relief.", "If someone made you feel hurt, insulted, or unappreciated this week, refuse to send an angry message. Instead, perform two quiet rak'ahs of prayer tonight. When you drop into Sujood, stay there for three full minutes. Tell Allah exactly what was said, how it felt, and ask Him to expand your chest with His peace.", "Open Surah Al-Hijr tonight. Sit for five unhurried minutes with your Lord.", "Read it. Reflect upon it. Return to Him."], "full_text": "Do not allow the toxicity of other people's words to poison your relationship with Allah.\n\nHere is your practical anchor for today: The Sajdah of Relief.\n\nIf someone made you feel hurt, insulted, or unappreciated this week, refuse to send an angry message. Instead, perform two quiet rak'ahs of prayer tonight. When you drop into Sujood, stay there for three full minutes. Tell Allah exactly what was said, how it felt, and ask Him to expand your chest with His peace.\n\nOpen Surah Al-Hijr tonight. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."}]}, {"episode_number": 16, "season_number": 2, "season_name": "Season 2: Honeybees, Night Journey & Sinai", "surah_number": 16, "surah_name": "An-Nahl", "title": "Countless Gifts You Stopped Noticing", "surah_examined": "Surah An-Nahl", "duration_seconds": 216.27, "duration_display": "3:36", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP16-FULL-MASTER.mp4", "master_size_mb": 64.6, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP16-SHORT-001A.mp4", "short_size_mb": 11.5, "audio_url": "11_AUDIO/EP16_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP16_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-016.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:47", "start_time_sec": 0.0, "end_time_sec": 47.88, "title": "THE BLINDNESS OF ROUTINE", "visual": "Cinematic tracking shot looking up through a towering mountain forest canopy. Golden morning sunbeams pierce through emerald pine needles and vibrant green leaves, illuminating drifting microscopic mist particles. Deep negative space, tranquil and breathing.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["We complain about the two things that didn't go our way today, while completely ignoring the ten thousand biological miracles that kept us alive since sunrise.", "We obsess over a delayed email, a canceled plan, or a minor financial friction. Yet while we fretted, our heart beat one hundred thousand times without our permission, our lungs absorbed gallons of invisible oxygen, and our optic nerves decoded millions of colors without a single glitch.", "Why is the human mind wired to magnify the missing pebble while walking blind through a palace of gold?", "We search endlessly for gratitude journals and mindfulness apps. But the Qur'an solved this cognitive blindness fourteen centuries ago."], "full_text": "We complain about the two things that didn't go our way today, while completely ignoring the ten thousand biological miracles that kept us alive since sunrise.\n\nWe obsess over a delayed email, a canceled plan, or a minor financial friction. Yet while we fretted, our heart beat one hundred thousand times without our permission, our lungs absorbed gallons of invisible oxygen, and our optic nerves decoded millions of colors without a single glitch.\n\nWhy is the human mind wired to magnify the missing pebble while walking blind through a palace of gold?\n\nWe search endlessly for gratitude journals and mindfulness apps. But the Qur'an solved this cognitive blindness fourteen centuries ago."}, {"timecode_display": "00:47 – 01:30", "start_time_sec": 47.88, "end_time_sec": 90.77, "title": "THE SURAH OF BLESSINGS", "visual": "Cinematic wide underwater shot of a vibrant, pristine living coral reef. Thousands of delicate aquatic creatures move in silent harmony with ocean currents under shimmering shafts of turquoise surface light. Deep tranquility, biological abundance, infinite variety.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In Surah An-Nahl, Allah lays out the ultimate arithmetic of human existence:", "'And if you were to count the blessings of Allah, you could never enumerate them. Indeed, Allah is Forgiving and Merciful.'", "Notice how this verse concludes. You would expect Allah to say: 'You could never count them, therefore you are ungrateful.' But instead, He concludes: 'Indeed, Allah is Forgiving and Merciful.'", "The scholars explain that Allah pardons our inevitable inability to comprehend His favors. He does not expect us to pay back an infinite debt; He simply asks us to stop pretending that we are self-sufficient."], "full_text": "In Surah An-Nahl, Allah lays out the ultimate arithmetic of human existence:\n\n'And if you were to count the blessings of Allah, you could never enumerate them. Indeed, Allah is Forgiving and Merciful.'\n\nNotice how this verse concludes. You would expect Allah to say: 'You could never count them, therefore you are ungrateful.' But instead, He concludes: 'Indeed, Allah is Forgiving and Merciful.'\n\nThe scholars explain that Allah pardons our inevitable inability to comprehend His favors. He does not expect us to pay back an infinite debt; He simply asks us to stop pretending that we are self-sufficient."}, {"timecode_display": "01:30 – 02:18", "start_time_sec": 90.77, "end_time_sec": 138.94, "title": "THE ARCHITECTURE OF THE BEE", "visual": "Cinematic macro close-up of a living community of golden honeybees systematically nurturing honeycomb within hollow tree wood. Golden sunlight illuminates natural beeswax chambers, glowing raw honey, and rhythmic communal movement.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Classical scholars called this entire chapter Surat an-Ni'am—the Surah of Blessings. And at the center of this chapter, Allah commands us to observe the honeybee.", "He inspired the bee to carve dwelling places in mountains, trees, and human structures; to eat from all blossoms; and to produce a liquid of varied colors wherein is healing for people.", "Consider the bee: it takes what is pure, it produces what is sweet, and when it perches upon a slender branch, it never breaks it.", "When you lose gratitude, your soul becomes heavy, breaking everything it touches with resentment. But when you remember divine gifts, your presence becomes like honey—a healing balm to everyone around you."], "full_text": "Classical scholars called this entire chapter Surat an-Ni'am—the Surah of Blessings. And at the center of this chapter, Allah commands us to observe the honeybee.\n\nHe inspired the bee to carve dwelling places in mountains, trees, and human structures; to eat from all blossoms; and to produce a liquid of varied colors wherein is healing for people.\n\nConsider the bee: it takes what is pure, it produces what is sweet, and when it perches upon a slender branch, it never breaks it.\n\nWhen you lose gratitude, your soul becomes heavy, breaking everything it touches with resentment. But when you remember divine gifts, your presence becomes like honey—a healing balm to everyone around you."}, {"timecode_display": "02:18 – 02:58", "start_time_sec": 138.94, "end_time_sec": 178.35, "title": "THE UNCOUNTABLE CURRENCY", "visual": "Close-up cinematic shot of clear mountain spring water rippling gently over smooth river stones and dark pebbles in soft morning daylight. Pure organic movement, crystalline clarity, serene continuous motion.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["The Prophet Muhammad ﷺ gave us the true formula for wealth in a single authentic sentence:", "'Whoever among you wakes up secure in his dwelling, healthy in his body, and possessing his sustenance for the day—it is as though the entire world was gathered for him.'", "Look at your life without the filter of comparison. Do you have bread for today? Is your roof intact? Are you safe from bombs and famine?", "You are not poor. You are living inside answers to prayers that millions of human beings are crying out for at this very second."], "full_text": "The Prophet Muhammad ﷺ gave us the true formula for wealth in a single authentic sentence:\n\n'Whoever among you wakes up secure in his dwelling, healthy in his body, and possessing his sustenance for the day—it is as though the entire world was gathered for him.'\n\nLook at your life without the filter of comparison. Do you have bread for today? Is your roof intact? Are you safe from bombs and famine?\n\nYou are not poor. You are living inside answers to prayers that millions of human beings are crying out for at this very second."}, {"timecode_display": "02:58 – 03:36", "start_time_sec": 178.35, "end_time_sec": 216.26, "title": "THE NATURAL SIGHT WALK", "visual": "Golden dawn illuminating the sacred courtyard colonnades and soaring marble arches of the holy sanctuary, bathed in ethereal morning mist with open skies above. Infinite majesty, grounded presence, boundless spiritual peace.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Here is your practical anchor for today: The Natural Sight Walk.", "Step outside today for just ten minutes without your phone and without headphones. Look at the leaves absorbing light. Feel the cool air entering your nostrils. Touch the bark of a tree or the stone under your feet.", "Speak this truth aloud: 'O Allah, I see Your gifts. Forgive me for being blind to them.'", "Turn off the noise tonight. Open Surah An-Nahl. Sit for five unhurried minutes with your Lord.", "Read it. Reflect upon it. Return to Him."], "full_text": "Here is your practical anchor for today: The Natural Sight Walk.\n\nStep outside today for just ten minutes without your phone and without headphones. Look at the leaves absorbing light. Feel the cool air entering your nostrils. Touch the bark of a tree or the stone under your feet.\n\nSpeak this truth aloud: 'O Allah, I see Your gifts. Forgive me for being blind to them.'\n\nTurn off the noise tonight. Open Surah An-Nahl. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."}]}, {"episode_number": 17, "season_number": 2, "season_name": "Season 2: Honeybees, Night Journey & Sinai", "surah_number": 17, "surah_name": "Al-Isra", "title": "The Two People Who Deserve Your Gentle Voice", "surah_examined": "Surah Al-Isra", "duration_seconds": 212.15, "duration_display": "3:32", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP17-FULL-MASTER.mp4", "master_size_mb": 52.4, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP17-SHORT-001A.mp4", "short_size_mb": 8.5, "audio_url": "11_AUDIO/EP17_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP17_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-017.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:39", "start_time_sec": 0.0, "end_time_sec": 39.79, "title": "THE SHARP TONGUE AT HOME", "visual": "Cinematic wide shot of a calm, solitary mountain lake at twilight reflecting crystalline stars and pre-dawn morning mist. Solitary atmosphere, emotional stillness, expansive negative space.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Why is it that we can speak with infinite patience to colleagues, strangers, and clients on the phone, yet unleash our shortest tempers on the aging parents who raised us?", "When an outsider asks for our time, we smile politely. But when a mother asks a simple question for the third time, our tone sharpens. When an aging father struggles with technology, an audible sigh slips from our lips.", "We convince ourselves that we are just tired or stressed. But inside, that sharp tone leaves a hollow ache—a quiet guilt that sits in the chest long after the door has closed."], "full_text": "Why is it that we can speak with infinite patience to colleagues, strangers, and clients on the phone, yet unleash our shortest tempers on the aging parents who raised us?\n\nWhen an outsider asks for our time, we smile politely. But when a mother asks a simple question for the third time, our tone sharpens. When an aging father struggles with technology, an audible sigh slips from our lips.\n\nWe convince ourselves that we are just tired or stressed. But inside, that sharp tone leaves a hollow ache—a quiet guilt that sits in the chest long after the door has closed."}, {"timecode_display": "00:39 – 01:24", "start_time_sec": 39.79, "end_time_sec": 84.72, "title": "THE SACRED CHARTER OF PARENTS", "visual": "Cinematic wide view of an infinite spiral galaxy slowly rotating in deep cosmic space beneath billions of brilliant stars. Vast cosmic order, timeless perspective, profound humility.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In Surah Al-Isra, Allah places kindness to parents directly beside the highest commandment of monotheism:", "'And your Lord has decreed that you worship none but Him, and to parents, excellence in treatment. Whether one or both of them reach old age with you, say not to them so much as uff, and do not repel them, but speak to them a noble word.'", "Look at the divine pairing. Worship Allah alone, and treat parents with Ihsan.", "Allah did not say: treat them well if they were perfect. He said: treat them with excellence when they reach old age—at the very moment they are most frail, most repetitive, and most vulnerable to your neglect."], "full_text": "In Surah Al-Isra, Allah places kindness to parents directly beside the highest commandment of monotheism:\n\n'And your Lord has decreed that you worship none but Him, and to parents, excellence in treatment. Whether one or both of them reach old age with you, say not to them so much as uff, and do not repel them, but speak to them a noble word.'\n\nLook at the divine pairing. Worship Allah alone, and treat parents with Ihsan.\n\nAllah did not say: treat them well if they were perfect. He said: treat them with excellence when they reach old age—at the very moment they are most frail, most repetitive, and most vulnerable to your neglect."}, {"timecode_display": "01:24 – 02:09", "start_time_sec": 84.72, "end_time_sec": 129.33, "title": "THE PROHIBITION OF A SIGH", "visual": "Dark noble Arabian horse resting peacefully in a dewy palm grove oasis in early pre-dawn light. Dewdrops glisten on grass blades; absolute calmness, strength, and quiet dignity.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Classical scholars noticed something startling about this verse. Allah prohibited the smallest word in the human language: *Uff*—an exasperated sigh.", "If Allah forbade the sound of air escaping your lungs in frustration, what does that say about raising your voice, rolling your eyes, or ignoring their messages for days?", "The Prophet Muhammad ﷺ warned us with utmost clarity: your paradise lies beneath her feet, and the father is the middle gate of Jannah.", "You can accumulate degrees, build businesses, and amass wealth. But if you break the heart of the mother who carried you, you are holding ashes in your hands."], "full_text": "Classical scholars noticed something startling about this verse. Allah prohibited the smallest word in the human language: *Uff*—an exasperated sigh.\n\nIf Allah forbade the sound of air escaping your lungs in frustration, what does that say about raising your voice, rolling your eyes, or ignoring their messages for days?\n\nThe Prophet Muhammad ﷺ warned us with utmost clarity: your paradise lies beneath her feet, and the father is the middle gate of Jannah.\n\nYou can accumulate degrees, build businesses, and amass wealth. But if you break the heart of the mother who carried you, you are holding ashes in your hands."}, {"timecode_display": "02:09 – 02:48", "start_time_sec": 129.33, "end_time_sec": 168.61, "title": "THE SANCTUARY OF TAHAJJUD & SHIFA'", "visual": "A rare Bird of Paradise (Cenderawasih) perched gracefully on an emerald rainforest branch in early dawn light. Its exquisite iridescent plumage gleams softly, untroubled by the world.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Later in this same surah, Allah gives the remedy for a burdened soul:", "'And from the night, arise from sleep for prayer as an additional devotion for you; perhaps your Lord will resurrect you to a praised station.'", "And He reminds us: 'And We send down of the Qur'an that which is healing and mercy for the believers.'", "When the house goes quiet and everyone is asleep, stand before Allah in the darkness of Tahajjud. In that solitary hour, ask Allah to soften your tongue, to heal old family wounds, and to grant your parents His boundless mercy."], "full_text": "Later in this same surah, Allah gives the remedy for a burdened soul:\n\n'And from the night, arise from sleep for prayer as an additional devotion for you; perhaps your Lord will resurrect you to a praised station.'\n\nAnd He reminds us: 'And We send down of the Qur'an that which is healing and mercy for the believers.'\n\nWhen the house goes quiet and everyone is asleep, stand before Allah in the darkness of Tahajjud. In that solitary hour, ask Allah to soften your tongue, to heal old family wounds, and to grant your parents His boundless mercy."}, {"timecode_display": "02:48 – 03:32", "start_time_sec": 168.61, "end_time_sec": 212.16, "title": "THE LOWERED WING CALL", "visual": "Golden dawn light illuminating the soaring marble colonnades and sacred courtyard arches of the Prophet's sanctuary in Medina. Peaceful morning sky, pure architectural serenity, timeless tranquility.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Here is your practical anchor for today: The Lowered Wing Call.", "If your parents are alive, call them today with zero agenda. Do not ask for favors. Just ask how their morning was. Lower the wing of humility to them in your cadence. Speak gently, listen patiently, and let them talk.", "And if they have already returned to Allah, perform two quiet rak'ahs tonight and make this Qur'anic du'a: 'My Lord, have mercy upon them as they brought me up when I was small.'", "Turn off the noise tonight. Open Surah Al-Isra. Sit for five unhurried minutes with your Lord.", "Read it. Reflect upon it. Return to Him."], "full_text": "Here is your practical anchor for today: The Lowered Wing Call.\n\nIf your parents are alive, call them today with zero agenda. Do not ask for favors. Just ask how their morning was. Lower the wing of humility to them in your cadence. Speak gently, listen patiently, and let them talk.\n\nAnd if they have already returned to Allah, perform two quiet rak'ahs tonight and make this Qur'anic du'a: 'My Lord, have mercy upon them as they brought me up when I was small.'\n\nTurn off the noise tonight. Open Surah Al-Isra. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."}]}, {"episode_number": 18, "season_number": 2, "season_name": "Season 2: Honeybees, Night Journey & Sinai", "surah_number": 18, "surah_name": "Al-Kahf", "title": "When You Feel Out of Place in the Modern World", "surah_examined": "Surah Al-Kahf", "duration_seconds": 205.75, "duration_display": "3:25", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP18-FULL-MASTER.mp4", "master_size_mb": 46.8, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP18-SHORT-001A.mp4", "short_size_mb": 9.0, "audio_url": "11_AUDIO/EP18_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP18_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-018.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:37", "start_time_sec": 0.0, "end_time_sec": 37.54, "title": "THE MODERN EXILE", "visual": "Cinematic tracking shot through an ancient, mist-laden pine forest. Soft sunbeams filter through towering dark trunks and evergreen canopy, illuminating drifting woodland fog. Quiet solitude, deep stillness, sanctuary.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Do you ever look at modern culture—with its relentless digital noise, its worship of materialism, and its endless pressure to compromise your values—and feel like a complete stranger?", "You sit in conversations where gossip and superficiality are celebrated. You scroll through social feeds where worldly status is the only metric of success. And deep in your chest, a quiet voice whispers: I do not belong here.", "If you feel this loneliness, you are not broken. You are walking in the exact footsteps of the Young Men of the Cave."], "full_text": "Do you ever look at modern culture—with its relentless digital noise, its worship of materialism, and its endless pressure to compromise your values—and feel like a complete stranger?\n\nYou sit in conversations where gossip and superficiality are celebrated. You scroll through social feeds where worldly status is the only metric of success. And deep in your chest, a quiet voice whispers: I do not belong here.\n\nIf you feel this loneliness, you are not broken. You are walking in the exact footsteps of the Young Men of the Cave."}, {"timecode_display": "00:37 – 01:22", "start_time_sec": 37.54, "end_time_sec": 82.71, "title": "THE SANCTUARY OF MERCY", "visual": "Aerial cinematic view of towering snow-capped mountain peaks piercing through a massive sea of rolling white cloud inversion under a crystal blue sky. Majestic height, untouchable purity, cosmic sanctuary.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Fourteen centuries before modern burnout, Allah preserved the story of young people who retreated from a corrupt society to preserve their faith:", "'When the youths retreated to the cave and said: Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance.'", "Notice what they asked for first. They did not ask for victory, wealth, or revenge against the tyrant. Their very first plea was *Rahmah*—divine mercy.", "When the outside world feels toxic and overwhelming, you do not need to fight every cultural current. You need to seek the cave of Allah's presence, where His mercy wraps around your soul like a shield."], "full_text": "Fourteen centuries before modern burnout, Allah preserved the story of young people who retreated from a corrupt society to preserve their faith:\n\n'When the youths retreated to the cave and said: Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance.'\n\nNotice what they asked for first. They did not ask for victory, wealth, or revenge against the tyrant. Their very first plea was *Rahmah*—divine mercy.\n\nWhen the outside world feels toxic and overwhelming, you do not need to fight every cultural current. You need to seek the cave of Allah's presence, where His mercy wraps around your soul like a shield."}, {"timecode_display": "01:22 – 02:03", "start_time_sec": 82.71, "end_time_sec": 123.28, "title": "THE TRANSIENCE OF GLITTER", "visual": "Cinematic medium tracking shot of an ancient gnarled olive tree. Massive roots cling deeply to the earth while silver-green leaves gently rustle in golden morning light. Timeless grounded stability.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In this same surah, Allah shatters the illusions that consume human ambition:", "'Wealth and children are but an adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for hope.'", "Look around you. The towers we build will crumble. The cars we desire will rust. The accounts we stress over will be divided among heirs who forget our names.", "Classical scholars taught that this world is like a shadow: if you chase it, you will never catch it; but if you turn your back to it and walk toward Allah, the shadow follows you."], "full_text": "In this same surah, Allah shatters the illusions that consume human ambition:\n\n'Wealth and children are but an adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for hope.'\n\nLook around you. The towers we build will crumble. The cars we desire will rust. The accounts we stress over will be divided among heirs who forget our names.\n\nClassical scholars taught that this world is like a shadow: if you chase it, you will never catch it; but if you turn your back to it and walk toward Allah, the shadow follows you."}, {"timecode_display": "02:03 – 02:43", "start_time_sec": 123.28, "end_time_sec": 163.26, "title": "THE UNBURDENED FLIGHT", "visual": "A flock of pure white birds soaring freely and effortlessly over a majestic turquoise mountain waterfall beneath open twilight skies. Absolute liberation, effortless trust, soaring spiritual elevation.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look at the white birds gliding above the waterfall. They do not store grain for forty years. They do not burn out from anxiety over next year's weather. They take flight with empty wings, trusting the air and the currents provided by their Lord.", "When you withdraw into the spiritual cave—whether in solitary prayer, in the pages of the Qur'an, or in quiet Dhikr—you release the exhausting weight of trying to impress a world that will never be satisfied with you.", "In the cave of faith, your worth is not defined by what you produce. It is defined by Whom you worship."], "full_text": "Look at the white birds gliding above the waterfall. They do not store grain for forty years. They do not burn out from anxiety over next year's weather. They take flight with empty wings, trusting the air and the currents provided by their Lord.\n\nWhen you withdraw into the spiritual cave—whether in solitary prayer, in the pages of the Qur'an, or in quiet Dhikr—you release the exhausting weight of trying to impress a world that will never be satisfied with you.\n\nIn the cave of faith, your worth is not defined by what you produce. It is defined by Whom you worship."}, {"timecode_display": "02:43 – 03:25", "start_time_sec": 163.26, "end_time_sec": 205.76, "title": "THE FRIDAY ANCHOR", "visual": "The green dome and towering minarets of the Prophet's sanctuary in Medina silhouetted softly against a rich violet and twilight sky. Lanterns glow peacefully; pure sanctuary and timeless tranquility.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Here is your practical anchor for today: The Friday Cave Reflection.", "The Prophet Muhammad ﷺ said that whoever recites Surah Al-Kahf on Friday will have a divine light illuminating him between the two Fridays.", "Do not merely rush through the verses for speed. When you read of the cave, the gardens, and the ship of Khidr, remember: what looks like a setback in your life is often Allah's mercy shielding you from an unseen storm.", "Turn off the noise tonight. Open Surah Al-Kahf. Sit for five unhurried minutes with your Lord.", "Read it. Reflect upon it. Return to Him."], "full_text": "Here is your practical anchor for today: The Friday Cave Reflection.\n\nThe Prophet Muhammad ﷺ said that whoever recites Surah Al-Kahf on Friday will have a divine light illuminating him between the two Fridays.\n\nDo not merely rush through the verses for speed. When you read of the cave, the gardens, and the ship of Khidr, remember: what looks like a setback in your life is often Allah's mercy shielding you from an unseen storm.\n\nTurn off the noise tonight. Open Surah Al-Kahf. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."}]}, {"episode_number": 19, "season_number": 2, "season_name": "Season 2: Honeybees, Night Journey & Sinai", "surah_number": 19, "surah_name": "Maryam", "title": "The Miracles Born from Broken Places", "surah_examined": "Surah Maryam", "duration_seconds": 203.84, "duration_display": "3:23", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP19-FULL-MASTER.mp4", "master_size_mb": 47.2, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP19-SHORT-001A.mp4", "short_size_mb": 5.8, "audio_url": "11_AUDIO/EP19_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP19_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-019.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:38", "start_time_sec": 0.0, "end_time_sec": 38.31, "title": "THE MATHEMATICAL DEAD END", "visual": "Cinematic wide shot of an ocean dawn with cool, dense sea mist drifting softly over calm wild waters. Solitary atmosphere, vast negative space, emotional weight, deep quietude.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever arrived at a place in your life where the math simply does not add up?", "A diagnosis that offers no medical path forward. A financial debt that your salary can never cover. A broken relationship where every bridge has been burned. Or a dream that biology and age insist is permanently out of reach.", "When logic and probability shut every door, the human heart begins to suffocate in despair.", "We search for legal loopholes and worldly favors. But we forget that the One who created natural laws is never bound by them."], "full_text": "Have you ever arrived at a place in your life where the math simply does not add up?\n\nA diagnosis that offers no medical path forward. A financial debt that your salary can never cover. A broken relationship where every bridge has been burned. Or a dream that biology and age insist is permanently out of reach.\n\nWhen logic and probability shut every door, the human heart begins to suffocate in despair.\n\nWe search for legal loopholes and worldly favors. But we forget that the One who created natural laws is never bound by them."}, {"timecode_display": "00:38 – 01:27", "start_time_sec": 38.31, "end_time_sec": 87.37, "title": "THE SECRET WHISPER", "visual": "Cinematic tracking shot across towering desert canyon rock formations beneath an expansive blue sky. Rugged stone carved by timeless wind, enduring stillness, raw natural majesty.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In Surah Maryam, Allah opens the curtain on an elderly prophet whose hair was white and whose bones were frail:", "'When he called upon his Lord a private, secret supplication. He said: My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been, in my supplication to You, my Lord, unblessed.'", "Zakariya did not scream his grief. He whispered it in the sanctuary (*Nida'an Khafiyya*) so no cynic could mock his impossible hope.", "And when the angel announced that a child would be born, Zakariya asked in astonishment how it could be. And Allah answered with four words that shatter all human calculations:", "'He said: Thus your Lord says, It is easy for Me.'"], "full_text": "In Surah Maryam, Allah opens the curtain on an elderly prophet whose hair was white and whose bones were frail:\n\n'When he called upon his Lord a private, secret supplication. He said: My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been, in my supplication to You, my Lord, unblessed.'\n\nZakariya did not scream his grief. He whispered it in the sanctuary (*Nida'an Khafiyya*) so no cynic could mock his impossible hope.\n\nAnd when the angel announced that a child would be born, Zakariya asked in astonishment how it could be. And Allah answered with four words that shatter all human calculations:\n\n'He said: Thus your Lord says, It is easy for Me.'"}, {"timecode_display": "01:27 – 02:13", "start_time_sec": 87.37, "end_time_sec": 133.5, "title": "THE WITHERED PALM TRUNK", "visual": "Cinematic close-up of golden wheat and tall wild grasses swaying gently in morning wind under soft sunlight. Subtle natural motion, dewy golden tones, quiet resilience.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["A few verses later, we find Maryam, alone in the desert, experiencing the agony of childbirth. In the depths of physical pain and social dread, she cries out:", "'Oh, I wish I had died before this and was in oblivion, forgotten!'", "Look at the vulnerability of this righteous woman. The Qur'an does not sanitize human grief.", "And what does Allah tell her? 'And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates.'", "A woman in labor cannot shake a massive date palm. Allah did not need her physical strength; He merely wanted her to take one tiny, humble action so His divine provision could shower down upon her."], "full_text": "A few verses later, we find Maryam, alone in the desert, experiencing the agony of childbirth. In the depths of physical pain and social dread, she cries out:\n\n'Oh, I wish I had died before this and was in oblivion, forgotten!'\n\nLook at the vulnerability of this righteous woman. The Qur'an does not sanitize human grief.\n\nAnd what does Allah tell her? 'And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates.'\n\nA woman in labor cannot shake a massive date palm. Allah did not need her physical strength; He merely wanted her to take one tiny, humble action so His divine provision could shower down upon her."}, {"timecode_display": "02:13 – 02:46", "start_time_sec": 133.5, "end_time_sec": 166.98, "title": "UNSEEN PROVISION IN THE DEEP", "visual": "Cinematic wide underwater shot of deep ocean waters. A vast shimmering school of silver fish glides through turquoise blue currents in silent, perfect unison. Weightless grace, effortless sustenance.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look at the schools of fish in the deep ocean. Millions of living beings moving through dark depths, neither planting crops nor storing reserves, yet every single one is nourished daily by the Sustainer.", "When you feel that your situation is hopeless, remember: Allah does not consult your circumstances before He decrees a blessing.", "He does not need a medical explanation to heal. He does not need a logical sequence to provide. He merely commands: 'Be'—and it is."], "full_text": "Look at the schools of fish in the deep ocean. Millions of living beings moving through dark depths, neither planting crops nor storing reserves, yet every single one is nourished daily by the Sustainer.\n\nWhen you feel that your situation is hopeless, remember: Allah does not consult your circumstances before He decrees a blessing.\n\nHe does not need a medical explanation to heal. He does not need a logical sequence to provide. He merely commands: 'Be'—and it is."}, {"timecode_display": "02:46 – 03:23", "start_time_sec": 166.98, "end_time_sec": 203.84, "title": "THE IMPOSSIBLE DUA", "visual": "Golden sunrise breaking over an ocean shoreline with gentle waves rolling onto the sand and a coastal mosque silhouetted against pastel dawn skies. Sea birds gliding peacefully in open air.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Here is your practical anchor for today: The Secret Whisper.", "Tonight, wake up ten minutes before Fajr. Stand in solitary prayer and bring to Allah the one issue you have given up on because human logic labeled it impossible.", "Recite His divine promise: *Huwa 'alayya hayyin*—'It is easy for Me.'", "Whisper your ache directly into the dust.", "Turn off the noise tonight. Open Surah Maryam. Sit for five unhurried minutes with your Lord.", "Read it. Reflect upon it. Return to Him."], "full_text": "Here is your practical anchor for today: The Secret Whisper.\n\nTonight, wake up ten minutes before Fajr. Stand in solitary prayer and bring to Allah the one issue you have given up on because human logic labeled it impossible.\n\nRecite His divine promise: *Huwa 'alayya hayyin*—'It is easy for Me.'\n\nWhisper your ache directly into the dust.\n\nTurn off the noise tonight. Open Surah Maryam. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."}]}, {"episode_number": 20, "season_number": 2, "season_name": "Season 2: Honeybees, Night Journey & Sinai", "surah_number": 20, "surah_name": "Ta-Ha", "title": "The Qur'an Was Not Sent to Break You", "surah_examined": "Surah Ta-Ha", "duration_seconds": 189.37, "duration_display": "3:09", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP20-FULL-MASTER.mp4", "master_size_mb": 32.1, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP20-SHORT-001A.mp4", "short_size_mb": 4.7, "audio_url": "11_AUDIO/EP20_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP20_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-020.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:38", "start_time_sec": 0.0, "end_time_sec": 38.31, "title": "THE CRIPPLING WEIGHT OF RELIGIOUS BURNOUT", "visual": "Cinematic macro shot of rain trickling down a clear glass pane overlooking a misty pine forest at twilight. Calm rain audio, cool organic gray-green light, spacious negative space, peaceful breathing room.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Why do so many sincere believers carry an invisible weight of spiritual guilt, feeling as if religion is an impossible list of rules designed to break their spirits?", "You try your best, but you fall short. You miss a prayer, your heart feels numb during recitation, and a toxic inner voice whispers: You are a hypocrite; Allah does not want you.", "So you avoid the Qur'an entirely, because opening it feels like facing your own failures.", "If this is how you feel, listen closely to the very first opening declaration of Surah Ta-Ha."], "full_text": "Why do so many sincere believers carry an invisible weight of spiritual guilt, feeling as if religion is an impossible list of rules designed to break their spirits?\n\nYou try your best, but you fall short. You miss a prayer, your heart feels numb during recitation, and a toxic inner voice whispers: You are a hypocrite; Allah does not want you.\n\nSo you avoid the Qur'an entirely, because opening it feels like facing your own failures.\n\nIf this is how you feel, listen closely to the very first opening declaration of Surah Ta-Ha."}, {"timecode_display": "00:38 – 01:18", "start_time_sec": 38.31, "end_time_sec": 78.86, "title": "NOT SENT TO CAUSE DISTRESS", "visual": "A luminous full moon suspended over pristine, wind-rippled desert dunes beneath millions of crystalline stars. Deep cosmic stillness, cool silver luminescence, and peaceful negative space.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Allah speaks directly to the Prophet Muhammad ﷺ and to every weary soul:", "'Ta-Ha. We have not sent down the Qur'an upon you that you should be distressed, but only as a reminder for those who revere.'", "Look at the word Allah chose: *Li-tashqa*—that you should suffer, burn out, or be crushed by misery.", "The Qur'an was not sent as an emotional prison. It was sent as an oxygen tank for a drowning soul.", "It does not demand that you be angelic; it demands that when you stumble in the mud, you turn around and walk back toward the light."], "full_text": "Allah speaks directly to the Prophet Muhammad ﷺ and to every weary soul:\n\n'Ta-Ha. We have not sent down the Qur'an upon you that you should be distressed, but only as a reminder for those who revere.'\n\nLook at the word Allah chose: *Li-tashqa*—that you should suffer, burn out, or be crushed by misery.\n\nThe Qur'an was not sent as an emotional prison. It was sent as an oxygen tank for a drowning soul.\n\nIt does not demand that you be angelic; it demands that when you stumble in the mud, you turn around and walk back toward the light."}, {"timecode_display": "01:18 – 01:58", "start_time_sec": 78.86, "end_time_sec": 118.5, "title": "MUSA'S CHEST EXPANSION", "visual": "Ultra-slow-motion cinematic capture of an emerald and jewel-toned hummingbird hovering weightlessly beside vibrant mountain blossoms in soft morning sunlight. Effortless flight, lightness, ease, and expansive breath.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["When Allah commanded Prophet Musa to face Pharaoh—the most brutal tyrant on earth—Musa did not ask for an army, a shield, or weapons of iron.", "He made a single, desperate plea for his inner state:", "'My Lord, expand for me my chest, and ease for me my task, and untie the knot from my tongue, that they may understand my speech.'", "Musa knew that if the chest is constricted with anxiety and dread, even the smallest obstacle feels insurmountable. But when Allah expands your chest (*Sharh as-Sadr*), even the confrontation with an empire becomes light."], "full_text": "When Allah commanded Prophet Musa to face Pharaoh—the most brutal tyrant on earth—Musa did not ask for an army, a shield, or weapons of iron.\n\nHe made a single, desperate plea for his inner state:\n\n'My Lord, expand for me my chest, and ease for me my task, and untie the knot from my tongue, that they may understand my speech.'\n\nMusa knew that if the chest is constricted with anxiety and dread, even the smallest obstacle feels insurmountable. But when Allah expands your chest (*Sharh as-Sadr*), even the confrontation with an empire becomes light."}, {"timecode_display": "01:58 – 02:33", "start_time_sec": 118.5, "end_time_sec": 153.24, "title": "GENTLE STRENGTH & DIGNITY", "visual": "Magnificent peacock stepping calmly across stone courtyard flags, displaying its iridescent emerald and sapphire plumage in soft morning daylight. Dignified, unhurried, untroubled by external noise.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["And what was Allah's instruction to Musa and Harun when facing this tyrant?", "'And speak to him with gentle speech, that perhaps he may be reminded or fear.'", "Look at the peacock stepping gracefully through the garden. It does not screech to prove its existence. Its beauty and calm presence command reverence without anger.", "Gentleness is not weakness; it is the ultimate proof of inner mastery. When your heart is rooted in Allah, you no longer need to scream to be heard."], "full_text": "And what was Allah's instruction to Musa and Harun when facing this tyrant?\n\n'And speak to him with gentle speech, that perhaps he may be reminded or fear.'\n\nLook at the peacock stepping gracefully through the garden. It does not screech to prove its existence. Its beauty and calm presence command reverence without anger.\n\nGentleness is not weakness; it is the ultimate proof of inner mastery. When your heart is rooted in Allah, you no longer need to scream to be heard."}, {"timecode_display": "02:33 – 03:09", "start_time_sec": 153.24, "end_time_sec": 189.37, "title": "THE LIVING COVENANT OF RETURN", "visual": "Dramatic aerial shot of the meeting of two seas (Majma' al-Bahrayn), where turquoise shallows meet deep indigo ocean currents with rolling swells beneath a vast open sky. Boundary of peace, infinite expanse.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["This completes the second season of our journey: Come Back to the Qur'an.", "From Surah Hud to Surah Ta-Ha, the message has been one: your Creator never designed you to carry the weight of this world on your own shoulders.", "Here is your permanent anchor: Whenever your chest tightens, recite Musa's prayer: *Rabbi-shrah li sadri, wa yassir li amri*.", "Do not leave the Qur'an closed on a high shelf. It is your breathing room. It is your home.", "Read it. Reflect upon it. Return to Him."], "full_text": "This completes the second season of our journey: Come Back to the Qur'an.\n\nFrom Surah Hud to Surah Ta-Ha, the message has been one: your Creator never designed you to carry the weight of this world on your own shoulders.\n\nHere is your permanent anchor: Whenever your chest tightens, recite Musa's prayer: *Rabbi-shrah li sadri, wa yassir li amri*.\n\nDo not leave the Qur'an closed on a high shelf. It is your breathing room. It is your home.\n\nRead it. Reflect upon it. Return to Him."}]}, {"episode_number": 21, "season_number": 3, "season_name": "Season 3: Prophetic Trials, Light & Criterion", "surah_number": 21, "surah_name": "Al-Anbiya", "title": "Light in the Deepest Dark", "surah_examined": "Surah Al-Anbiya", "duration_seconds": 167.29, "duration_display": "2:47", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP21-FULL-MASTER.mp4", "master_size_mb": 43.8, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP21-SHORT-001A.mp4", "short_size_mb": 9.2, "audio_url": "11_AUDIO/EP21_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP21_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-021.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:41", "start_time_sec": 0.0, "end_time_sec": 41.18, "title": "THE WEIGHT OF THE TRIPLE DARKNESS", "visual": "Submerged camera skimming 2 meters beneath dark midnight ocean swells. Deep indigo shadows, solitary pale moonlight shaft penetrating downward into the abyss. Represents Yunus trapped in the triple darkness of night, ocean, and whale (21:87). Pure contemplative silence.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever felt trapped in a situation so suffocating that no amount of human advice could reach you?", "A mistake you made that unravelled your life. A grief so heavy that waking up in the morning feels like drowning. A quiet realization that you are utterly alone with your pain.", "Thousands of years ago, a Prophet of Allah found himself in what classical scholars call the 'Triple Darkness': the darkness of a raging night, the darkness of the stormy sea, and the darkness of the belly of a whale.", "He had no phone, no escape, no human leverage. He had only a single prayer."], "full_text": "Have you ever felt trapped in a situation so suffocating that no amount of human advice could reach you?\n\nA mistake you made that unravelled your life. A grief so heavy that waking up in the morning feels like drowning. A quiet realization that you are utterly alone with your pain.\n\nThousands of years ago, a Prophet of Allah found himself in what classical scholars call the 'Triple Darkness': the darkness of a raging night, the darkness of the stormy sea, and the darkness of the belly of a whale.\n\nHe had no phone, no escape, no human leverage. He had only a single prayer."}, {"timecode_display": "00:41 – 01:24", "start_time_sec": 41.18, "end_time_sec": 84.03, "title": "THE CRY OF DHUN-NUN", "visual": "Expansive starry cosmic panorama, transitioning down through parting clouds to ancient rugged mountains as gentle, heavy rain begins falling on dry stone.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["From the depths of that abyss, Prophet Yunus cried out:", "'There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.'", "Notice what he did not do. He did not bargain. He did not blame circumstance. He stripped away all ego, acknowledged his human weakness, and placed his entire trust in the absolute majesty of his Creator.", "And what did Allah declare in response?"], "full_text": "From the depths of that abyss, Prophet Yunus cried out:\n\n'There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.'\n\nNotice what he did not do. He did not bargain. He did not blame circumstance. He stripped away all ego, acknowledged his human weakness, and placed his entire trust in the absolute majesty of his Creator.\n\nAnd what did Allah declare in response?"}, {"timecode_display": "01:24 – 02:01", "start_time_sec": 84.03, "end_time_sec": 121.77, "title": "THE PROMISE FOR EVERY BELIEVER", "visual": "Macro close-up of an ancient granite cliff face. In a razor-thin fissure of the dark stone, a tiny vibrant green seedling sprouts, damp with morning dew.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["If the story ended there, it would simply be an ancient miracle of a bygone Prophet.", "But Allah immediately added a divine guarantee that echoes down to this very hour:", "This was not a private privilege reserved only for Prophets. It is an unbreakable divine precedent.", "When your heart feels swallowed whole by grief, anxiety, or regret—the confession of Yunus is your lifeline. No darkness is too deep for Allah's hearing."], "full_text": "If the story ended there, it would simply be an ancient miracle of a bygone Prophet.\n\nBut Allah immediately added a divine guarantee that echoes down to this very hour:\n\nThis was not a private privilege reserved only for Prophets. It is an unbreakable divine precedent.\n\nWhen your heart feels swallowed whole by grief, anxiety, or regret—the confession of Yunus is your lifeline. No darkness is too deep for Allah's hearing."}, {"timecode_display": "02:01 – 02:29", "start_time_sec": 121.77, "end_time_sec": 149.79, "title": "THE WATER OF LIFE", "visual": "Slow-motion footage of pure mountain spring water cascading over smooth dark river pebbles, sunlight filtering through green foliage creating dancing golden caustics.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In this same Surah, Allah reminds us: *«Wa ja'alnā mina al-mā'i kulla shay'in ḥayy»*—'And We made from water every living thing.'", "Just as dead dry earth is commanded to burst with fresh springs, your soul was engineered to be revived by revelation.", "You were never meant to carry your burdens alone. Lay them down in humility, and watch how life returns to what felt dead."], "full_text": "In this same Surah, Allah reminds us: *«Wa ja'alnā mina al-mā'i kulla shay'in ḥayy»*—'And We made from water every living thing.'\n\nJust as dead dry earth is commanded to burst with fresh springs, your soul was engineered to be revived by revelation.\n\nYou were never meant to carry your burdens alone. Lay them down in humility, and watch how life returns to what felt dead."}, {"timecode_display": "02:29 – 02:47", "start_time_sec": 149.79, "end_time_sec": 167.28, "title": "THE LIVING RETURN", "visual": "A hand-carved walnut rihal holding an open Qur'an in an ancient stone arched alcove. Golden morning dawn washes over misty hills outside. A cool breeze turns a single page.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Do not let the darkness convince you that you are forgotten.", "Open the Book today. Read with an honest heart. Let the words of your Lord wash away the suffocating noise of this world.", "Read. Reflect. Return."], "full_text": "Do not let the darkness convince you that you are forgotten.\n\nOpen the Book today. Read with an honest heart. Let the words of your Lord wash away the suffocating noise of this world.\n\nRead. Reflect. Return."}]}, {"episode_number": 22, "season_number": 3, "season_name": "Season 3: Prophetic Trials, Light & Criterion", "surah_number": 22, "surah_name": "Al-Hajj", "title": "Reviving What Was Dead", "surah_examined": "Surah Al-Hajj", "duration_seconds": 163.06, "duration_display": "2:43", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP22-FULL-MASTER.mp4", "master_size_mb": 38.5, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP22-SHORT-001A.mp4", "short_size_mb": 7.3, "audio_url": "11_AUDIO/EP22_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP22_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-022.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:35", "start_time_sec": 0.0, "end_time_sec": 35.43, "title": "THE CRACKED SOIL OF THE HEART", "visual": "Low-angle macro shot of sun-baked cracked clay soil in an arid desert. Shimmering heat haze, dry dust motes, total stillness and desolation.", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["There are seasons in life where your heart feels completely dry.", "You hear an ayah that used to make you weep, but now you feel nothing. You stand in prayer, but your mind is thousands of miles away. You look inward, and where there was once vibrant faith, there seems to be only cracked, exhausted soil.", "You begin to wonder: Can a dead heart ever truly come back to life?", "Surah Al-Hajj gives you the answer not through abstract philosophy, but through the ground beneath your feet."], "full_text": "There are seasons in life where your heart feels completely dry.\n\nYou hear an ayah that used to make you weep, but now you feel nothing. You stand in prayer, but your mind is thousands of miles away. You look inward, and where there was once vibrant faith, there seems to be only cracked, exhausted soil.\n\nYou begin to wonder: Can a dead heart ever truly come back to life?\n\nSurah Al-Hajj gives you the answer not through abstract philosophy, but through the ground beneath your feet."}, {"timecode_display": "00:35 – 01:23", "start_time_sec": 35.43, "end_time_sec": 83.13, "title": "THE QUIVERING EARTH", "visual": "Ultra slow-motion close-up of heavy rain drops impacting cracked earth. Moisture blooming into rich dark soil, dormant seeds beginning to stir.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look at how Allah describes the miracle of creation:", "'And you see the earth barren, but when We send down upon it rain, it quivers and swells and sprouts every kind of joyous growth.'", "Notice the word *ihtazzat*—it quivers, it trembles with excitement.", "The earth did not create the water. It simply stayed in place, opened its cracks, and received the mercy descending from the sky.", "Your heart is no different. You do not have to generate the faith yourself—you only have to place your heart beneath the rain of the Qur'an."], "full_text": "Look at how Allah describes the miracle of creation:\n\n'And you see the earth barren, but when We send down upon it rain, it quivers and swells and sprouts every kind of joyous growth.'\n\nNotice the word *ihtazzat*—it quivers, it trembles with excitement.\n\nThe earth did not create the water. It simply stayed in place, opened its cracks, and received the mercy descending from the sky.\n\nYour heart is no different. You do not have to generate the faith yourself—you only have to place your heart beneath the rain of the Qur'an."}, {"timecode_display": "01:23 – 02:04", "start_time_sec": 83.13, "end_time_sec": 124.1, "title": "THE CALL ACROSS THE MOUNTAINS", "visual": "Wide cinematic aerial shot of ancient winding stone caravan trail passing through vast sandstone canyons and mountain gorges at sunrise.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Thousands of years ago, in an empty, unpopulated valley of Makkah, Prophet Ibrahim was commanded:", "He asked: 'O Lord, how can my voice reach them when these mountains are so high and the valley is empty?'", "Allah replied: 'Yours is the call; Ours is the delivery.'", "Today, millions journey from every corner of the earth in answer to that ancient whisper.", "When Allah decrees that something shall live, neither distance nor stone nor centuries can prevent it."], "full_text": "Thousands of years ago, in an empty, unpopulated valley of Makkah, Prophet Ibrahim was commanded:\n\nHe asked: 'O Lord, how can my voice reach them when these mountains are so high and the valley is empty?'\n\nAllah replied: 'Yours is the call; Ours is the delivery.'\n\nToday, millions journey from every corner of the earth in answer to that ancient whisper.\n\nWhen Allah decrees that something shall live, neither distance nor stone nor centuries can prevent it."}, {"timecode_display": "02:04 – 02:26", "start_time_sec": 124.1, "end_time_sec": 146.68, "title": "THE MEADOW OF RETURN", "visual": "Smooth tracking shot skimming over a lush green meadow of wild clover and grass swaying in a fresh morning wind, dew droplets glistening in golden light.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["The same Sovereign Lord who clothes the barren desert in emerald flowers overnight is watching you right now.", "Your numbness is not permanent. Your spiritual winter is simply the soil resting before the spring.", "Do not despair of the One who resurrects whole landscapes with a single cloud."], "full_text": "The same Sovereign Lord who clothes the barren desert in emerald flowers overnight is watching you right now.\n\nYour numbness is not permanent. Your spiritual winter is simply the soil resting before the spring.\n\nDo not despair of the One who resurrects whole landscapes with a single cloud."}, {"timecode_display": "02:26 – 02:43", "start_time_sec": 146.68, "end_time_sec": 163.07, "title": "THE LIVING RETURN", "visual": "A quiet stone fountain basin overflowing gently with clear water, reflecting a peach and gold sunrise sky in an empty tranquil courtyard.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Bring your cracked, tired heart to the Qur'an today.", "Do not wait until you feel perfect. Sit in silence. Listen to the verses. Let the descending mercy do its work.", "Read. Reflect. Return."], "full_text": "Bring your cracked, tired heart to the Qur'an today.\n\nDo not wait until you feel perfect. Sit in silence. Listen to the verses. Let the descending mercy do its work.\n\nRead. Reflect. Return."}]}, {"episode_number": 23, "season_number": 3, "season_name": "Season 3: Prophetic Trials, Light & Criterion", "surah_number": 23, "surah_name": "Al-Mu'minun", "title": "The Architecture of a Quiet Heart", "surah_examined": "Surah Al-Mu'minun", "duration_seconds": 171.76, "duration_display": "2:51", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP23-FULL-MASTER.mp4", "master_size_mb": 42.0, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP23-SHORT-001A.mp4", "short_size_mb": 9.4, "audio_url": "11_AUDIO/EP23_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP23_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-023.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:42", "start_time_sec": 0.0, "end_time_sec": 42.14, "title": "THE EPIDEMIC OF THE SCATTERED MIND", "visual": "Autumn wind violently scattering dried brown leaves across a dark slate stone pathway. Rapid, chaotic motion, moody natural lighting, raw elemental tension.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["We live in the loudest, most fragmented century in human history.", "From the second your alarm rings, your attention is hijacked by notifications, deadlines, financial worries, and endless digital noise. Your mind is like dry leaves caught in an erratic gale—pulled in twenty directions at once.", "Even when you finally stand on the prayer mat, your body is still, but your mind is sprinting.", "You ask yourself: What does real peace look like? How do I stop this storm inside my chest?", "Listen to the foundational architecture revealed in the opening words of Surah Al-Mu'minun."], "full_text": "We live in the loudest, most fragmented century in human history.\n\nFrom the second your alarm rings, your attention is hijacked by notifications, deadlines, financial worries, and endless digital noise. Your mind is like dry leaves caught in an erratic gale—pulled in twenty directions at once.\n\nEven when you finally stand on the prayer mat, your body is still, but your mind is sprinting.\n\nYou ask yourself: What does real peace look like? How do I stop this storm inside my chest?\n\nListen to the foundational architecture revealed in the opening words of Surah Al-Mu'minun."}, {"timecode_display": "00:42 – 01:24", "start_time_sec": 42.14, "end_time_sec": 84.6, "title": "THE ANCHOR OF KHUSHU'", "visual": "Sudden shift to deep silence. A majestic, ancient gnarled olive tree rooted deep into fractured mountain stone, heavy with green fruit under a calm, peaceful blue sky.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Allah opens the Surah with a past-tense declaration of absolute certainty:", "'Already successful are the believers: those who are humble in their prayers.'", "In Arabic, *khushū'* is not merely closing your eyes or lowering your head. Linguistically, it refers to land that is still, solemn, and unmoving.", "It is the inner anchor that prevents you from swaying when the worldly storm blows. It is the realization that in front of the King of the Universe, all your earthly deadlines and panics are microscopic."], "full_text": "Allah opens the Surah with a past-tense declaration of absolute certainty:\n\n'Already successful are the believers: those who are humble in their prayers.'\n\nIn Arabic, *khushū'* is not merely closing your eyes or lowering your head. Linguistically, it refers to land that is still, solemn, and unmoving.\n\nIt is the inner anchor that prevents you from swaying when the worldly storm blows. It is the realization that in front of the King of the Universe, all your earthly deadlines and panics are microscopic."}, {"timecode_display": "01:24 – 02:08", "start_time_sec": 84.6, "end_time_sec": 128.76, "title": "THE BLESSED TREE OF SINAI", "visual": "Macro shot of pure, luminous green-gold virgin olive oil pouring smoothly from a clay spout into a stone dish, viscous and unbroken in warm daylight.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Later in the Surah, Allah draws our attention to a physical sign of this inner stability:", "'And a tree producing oil that grows on Mount Sinai, providing oil and condiment for those who eat.'", "The olive tree does not rush. It takes decades to sink its roots into solid rock, but once anchored, it survives droughts, frosts, and scorching summers, yielding pure golden fuel for generations.", "A believer anchored in Salah is like the olive tree: quiet, rooted, producing enduring fruit no matter how violent the season."], "full_text": "Later in the Surah, Allah draws our attention to a physical sign of this inner stability:\n\n'And a tree producing oil that grows on Mount Sinai, providing oil and condiment for those who eat.'\n\nThe olive tree does not rush. It takes decades to sink its roots into solid rock, but once anchored, it survives droughts, frosts, and scorching summers, yielding pure golden fuel for generations.\n\nA believer anchored in Salah is like the olive tree: quiet, rooted, producing enduring fruit no matter how violent the season."}, {"timecode_display": "02:08 – 02:34", "start_time_sec": 128.76, "end_time_sec": 154.46, "title": "THE STILL WATERS", "visual": "Slow-motion footage of a crystal-clear, mirror-like forest pool. A single green olive leaf falls softly and rests upon the water surface without a splash.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["When water is agitated by wind, it reflects only distorted shadows. But when the water becomes still, it reflects the sky with crystal perfection.", "Your heart cannot reflect the beauty of Allah when it is constantly agitated by anxiety.", "You need the daily pause. You need to step away from the noise and stand before your Lord in stillness."], "full_text": "When water is agitated by wind, it reflects only distorted shadows. But when the water becomes still, it reflects the sky with crystal perfection.\n\nYour heart cannot reflect the beauty of Allah when it is constantly agitated by anxiety.\n\nYou need the daily pause. You need to step away from the noise and stand before your Lord in stillness."}, {"timecode_display": "02:34 – 02:51", "start_time_sec": 154.46, "end_time_sec": 171.76, "title": "THE LIVING RETURN", "visual": "A simple natural woven palm prayer mat unrolled upon cool stone flagstones of an open veranda, overlooking a serene dawn horizon filled with golden morning mist.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Do not rush through your prayer today as if it is an chore to check off.", "Treat it as your shelter. Step onto the mat, breathe slowly, and leave the weight of the world behind you.", "Read. Reflect. Return."], "full_text": "Do not rush through your prayer today as if it is an chore to check off.\n\nTreat it as your shelter. Step onto the mat, breathe slowly, and leave the weight of the world behind you.\n\nRead. Reflect. Return."}]}, {"episode_number": 24, "season_number": 3, "season_name": "Season 3: Prophetic Trials, Light & Criterion", "surah_number": 24, "surah_name": "An-Nur", "title": "The Niche of Divine Light", "surah_examined": "Surah An-Nur", "duration_seconds": 197.75, "duration_display": "3:17", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP24-FULL-MASTER.mp4", "master_size_mb": 45.4, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP24-SHORT-001A.mp4", "short_size_mb": 11.3, "audio_url": "11_AUDIO/EP24_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP24_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-024.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:54", "start_time_sec": 0.0, "end_time_sec": 54.68, "title": "THE BLINDNESS OF THE VOID", "visual": "Dark turbulent ocean waves at midnight in a heavy storm. Deep black water swells crashing over deep layers, cold monochrome navy shadows, absolute visceral darkness.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever walked through life feeling as though a thick fog has settled over your eyes?", "You have a career, a routine, a home, perhaps a degree—yet inwardly, you feel completely in the dark. Decisions paralyze you. Questions of purpose keep you awake at two in the morning. You wonder: Why does everything around me feel so meaningless?", "Surah An-Nur describes this precise existential numbness:", "'Or like layers of darkness in a deep sea, covered by a wave upon which is another wave, over which is a cloud—darkness piled upon darkness.'", "When humanity cuts itself off from divine revelation, even the sharpest intellect wanders in pitch-black water."], "full_text": "Have you ever walked through life feeling as though a thick fog has settled over your eyes?\n\nYou have a career, a routine, a home, perhaps a degree—yet inwardly, you feel completely in the dark. Decisions paralyze you. Questions of purpose keep you awake at two in the morning. You wonder: Why does everything around me feel so meaningless?\n\nSurah An-Nur describes this precise existential numbness:\n\n'Or like layers of darkness in a deep sea, covered by a wave upon which is another wave, over which is a cloud—darkness piled upon darkness.'\n\nWhen humanity cuts itself off from divine revelation, even the sharpest intellect wanders in pitch-black water."}, {"timecode_display": "00:54 – 01:40", "start_time_sec": 54.68, "end_time_sec": 100.27, "title": "THE PARABLE OF LIGHT", "visual": "Sudden transition into an ancient stone sanctuary. A carved limestone wall niche holding a clear glass lamp glowing with radiant golden amber warmth like a sparkling planet.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["And then, right in the center of the Surah, Allah reveals the most breathtaking parable in the entire Qur'an:", "'Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp; the lamp is within a glass; the glass is as if it were a brilliant star.'", "Classical scholars of tafsir explain: The niche is your chest. The glass is your pure, transparent heart. And the lamp is the light of revelation placed within you by your Creator."], "full_text": "And then, right in the center of the Surah, Allah reveals the most breathtaking parable in the entire Qur'an:\n\n'Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp; the lamp is within a glass; the glass is as if it were a brilliant star.'\n\nClassical scholars of tafsir explain: The niche is your chest. The glass is your pure, transparent heart. And the lamp is the light of revelation placed within you by your Creator."}, {"timecode_display": "01:40 – 02:30", "start_time_sec": 100.27, "end_time_sec": 150.42, "title": "THE OIL THAT ALMOST GLOWS", "visual": "Volumetric morning sunbeams streaming through a high stone geometric mashrabiya, casting sharp tessellations of light and shadow across a cool white marble floor.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look at how Allah describes the fuel of that lamp:", "'Kindled from a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire.'", "Your primordial nature—the *Fitrah*—is already primed for truth. It is like pure fuel waiting for a spark.", "When the revelation of the Qur'an touches the purity of your soul, the result is:", "Everything suddenly makes sense. The fog lifts. You know who you are, where you came from, and where you are going."], "full_text": "Look at how Allah describes the fuel of that lamp:\n\n'Kindled from a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire.'\n\nYour primordial nature—the *Fitrah*—is already primed for truth. It is like pure fuel waiting for a spark.\n\nWhen the revelation of the Qur'an touches the purity of your soul, the result is:\n\nEverything suddenly makes sense. The fog lifts. You know who you are, where you came from, and where you are going."}, {"timecode_display": "02:30 – 03:01", "start_time_sec": 150.42, "end_time_sec": 181.99, "title": "THE PRAISE OF THE BIRDS", "visual": "Slow-motion footage of a flock of pure white doves gliding gracefully across a pristine morning sky above ancient stone arches, wings catching golden rim light.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In the very next passage, Allah directs our eyes upward:", "'Do you not see that Allah is glorified by all who are in the heavens and the earth, and the birds with wings outspread?'", "Every single creature knows its prayer and its praise. Creation is not silent; it is an orchestra of worship waiting for you to join."], "full_text": "In the very next passage, Allah directs our eyes upward:\n\n'Do you not see that Allah is glorified by all who are in the heavens and the earth, and the birds with wings outspread?'\n\nEvery single creature knows its prayer and its praise. Creation is not silent; it is an orchestra of worship waiting for you to join."}, {"timecode_display": "03:01 – 03:18", "start_time_sec": 181.99, "end_time_sec": 198.5, "title": "THE LIVING RETURN", "visual": "Atmospheric wide shot of the stone alcove, flooded with warm golden dawn sunlight that dissolves all shadows. A serene, quiet peace fills the space.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Do not remain in the dark when the Light of the heavens and the earth has been revealed for you.", "Open the Qur'an today. Let its illumination settle inside your chest.", "Read. Reflect. Return."], "full_text": "Do not remain in the dark when the Light of the heavens and the earth has been revealed for you.\n\nOpen the Qur'an today. Let its illumination settle inside your chest.\n\nRead. Reflect. Return."}]}, {"episode_number": 25, "season_number": 3, "season_name": "Season 3: Prophetic Trials, Light & Criterion", "surah_number": 25, "surah_name": "Al-Furqan", "title": "Walking Gently on the Earth", "surah_examined": "Surah Al-Furqan", "duration_seconds": 178.62, "duration_display": "2:58", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP25-FULL-MASTER.mp4", "master_size_mb": 41.6, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP25-SHORT-001A.mp4", "short_size_mb": 9.7, "audio_url": "11_AUDIO/EP25_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP25_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-025.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:40", "start_time_sec": 0.0, "end_time_sec": 40.91, "title": "THE CULTURE OF HARSHNESS", "visual": "Powerful stormy ocean breakers smashing violently against dark jagged sea cliffs at twilight. Exploding white spray in cold air, turbulent, abrasive natural force.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Modern culture rewards aggression.", "Online, the loudest, harshest voices win the algorithm. In daily life, we are pressured to be defensive, cynical, and quick to assert our egos. We shout to be heard, we posture to feel important, and we treat gentleness as weakness.", "Yet, deep down, this constant friction exhausts the soul. You end your day with a clenched jaw and a tired spirit.", "Is there another way to live? What does true human strength look like in the sight of the Creator?", "Surah Al-Furqan gives us the portrait of those whom Allah calls His own."], "full_text": "Modern culture rewards aggression.\n\nOnline, the loudest, harshest voices win the algorithm. In daily life, we are pressured to be defensive, cynical, and quick to assert our egos. We shout to be heard, we posture to feel important, and we treat gentleness as weakness.\n\nYet, deep down, this constant friction exhausts the soul. You end your day with a clenched jaw and a tired spirit.\n\nIs there another way to live? What does true human strength look like in the sight of the Creator?\n\nSurah Al-Furqan gives us the portrait of those whom Allah calls His own."}, {"timecode_display": "00:40 – 01:28", "start_time_sec": 40.91, "end_time_sec": 88.87, "title": "THE CONFLUENCE OF TWO SEAS", "visual": "High aerial drone shot looking straight down where a crystal-clear turquoise freshwater river empties into the deep navy ocean, separated by a pristine, visible boundary line.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["First, Allah points our eyes to the natural world:", "'And it is He who has merged the two seas: this one sweet and fresh, and this one salty and bitter; and He set between them an unseen barrier and a forbidding partition.'", "Notice how these two vast bodies of water touch, yet each maintains its essential nature without violence. The sweet water does not corrupt the salt; the bitter sea does not overwhelm the river.", "A true believer possesses that same inner boundary: firm in principle, but entirely gentle in contact."], "full_text": "First, Allah points our eyes to the natural world:\n\n'And it is He who has merged the two seas: this one sweet and fresh, and this one salty and bitter; and He set between them an unseen barrier and a forbidding partition.'\n\nNotice how these two vast bodies of water touch, yet each maintains its essential nature without violence. The sweet water does not corrupt the salt; the bitter sea does not overwhelm the river.\n\nA true believer possesses that same inner boundary: firm in principle, but entirely gentle in contact."}, {"timecode_display": "01:28 – 02:12", "start_time_sec": 88.87, "end_time_sec": 132.14, "title": "WALKING WITH HUMILITY", "visual": "Smooth low tracking shot gliding along a peaceful stone path winding through a misty pine forest at sunrise. Dewdrops undisturbed on mossy rocks beside the trail.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["And then Allah describes the elite of humanity—*'Ibād ar-Raḥmān*—the Servants of the Most Merciful:", "'And the servants of the Most Merciful are those who walk upon the earth gently, and when the ignorant address them harshly, they say words of peace.'", "They do not stomp across the earth with arrogance. They do not need to prove themselves in every petty argument. Their dignity comes from who they belong to, so when insults are hurled at them, their only response is peace."], "full_text": "And then Allah describes the elite of humanity—*'Ibād ar-Raḥmān*—the Servants of the Most Merciful:\n\n'And the servants of the Most Merciful are those who walk upon the earth gently, and when the ignorant address them harshly, they say words of peace.'\n\nThey do not stomp across the earth with arrogance. They do not need to prove themselves in every petty argument. Their dignity comes from who they belong to, so when insults are hurled at them, their only response is peace."}, {"timecode_display": "02:12 – 02:43", "start_time_sec": 132.14, "end_time_sec": 163.33, "title": "THE LESSON OF THE SHADOWS", "visual": "Time-lapse of golden hour on rolling hills. The long, elegant shadows of ancient cypress trees stretch slowly and peacefully across the amber fields as evening settles.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look at how Allah describes the setting of the day:", "Even the shadow submits to its Creator without resistance, elongating peacefully as the sun commands it.", "When you surrender your ego to Allah, you stop fighting life. You walk through this world with grace, leaving peace wherever your footsteps fall."], "full_text": "Look at how Allah describes the setting of the day:\n\nEven the shadow submits to its Creator without resistance, elongating peacefully as the sun commands it.\n\nWhen you surrender your ego to Allah, you stop fighting life. You walk through this world with grace, leaving peace wherever your footsteps fall."}, {"timecode_display": "02:43 – 02:59", "start_time_sec": 163.33, "end_time_sec": 179.24, "title": "THE LIVING RETURN", "visual": "An open Qur'an on a carved wooden rihal beside an arched stone window overlooking the sea at sunset. A calm evening breeze turns a single page into the twilight.", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["You do not need to shout to be significant.", "Step onto the path of the Qur'an today. Let its wisdom soften your tone, quiet your pride, and guide your steps.", "Read. Reflect. Return."], "full_text": "You do not need to shout to be significant.\n\nStep onto the path of the Qur'an today. Let its wisdom soften your tone, quiet your pride, and guide your steps.\n\nRead. Reflect. Return."}]}, {"episode_number": 26, "season_number": 4, "season_name": "Season 4: Poets, Ants & Cosmic Victory", "surah_number": 26, "surah_name": "Ash-Shu'ara", "title": "The Sound Heart", "surah_examined": "Surah Ash-Shu'ara", "duration_seconds": 212.33, "duration_display": "3:32", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP26-FULL-MASTER.mp4", "master_size_mb": 51.2, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP26-SHORT-001A.mp4", "short_size_mb": 8.0, "audio_url": "11_AUDIO/EP26_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP26_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-026.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:51", "start_time_sec": 0.0, "end_time_sec": 51.61, "title": "STANDING BEFORE THE IMPASSIBLE SEA", "visual": "File: `10_VIDEO/renders/EP02_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["There are moments in every life where all earthly exits close.", "Behind you is the pressure of your past, your anxieties, or circumstances you cannot outrun. Before you lies a vast, impossible sea with no bridge and no boat.", "When the followers of Musa stood trapped between Pharaoh's army and the Red Sea, they cried out in sheer panic: «Inna la-mudrakūn»—'We are surely overtaken!'", "Musa looked at the roaring water and uttered the words of ultimate certainty:", "«Kallā! Inna ma'iya rabbī sa-yahdīn.»", "'Never! Indeed, with me is my Lord; He will guide me.'", "True faith is not the absence of the storm. True faith is knowing that the One who created the sea can part it with a single command."], "full_text": "There are moments in every life where all earthly exits close.\n\nBehind you is the pressure of your past, your anxieties, or circumstances you cannot outrun. Before you lies a vast, impossible sea with no bridge and no boat.\n\nWhen the followers of Musa stood trapped between Pharaoh's army and the Red Sea, they cried out in sheer panic: «Inna la-mudrakūn»—'We are surely overtaken!'\n\nMusa looked at the roaring water and uttered the words of ultimate certainty:\n\n«Kallā! Inna ma'iya rabbī sa-yahdīn.»\n\n'Never! Indeed, with me is my Lord; He will guide me.'\n\nTrue faith is not the absence of the storm. True faith is knowing that the One who created the sea can part it with a single command."}, {"timecode_display": "00:51 – 01:31", "start_time_sec": 51.61, "end_time_sec": 91.55, "title": "THE REBIRTH OF THE PARCHED EARTH", "visual": "File: `10_VIDEO/renders/EP02_SCENE03.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Notice how Allah calls us to observe the soil beneath our feet:", "«A-wa-lam yaraw ilā al-arḍi kam anbatnā fīhā min kulli zawjin karīm.»", "'Have they not looked at the earth—how much We have produced therein of every noble kind?'", "Even the dryest, most forgotten dirt holds dormant seeds waiting for mercy. A single downpour of rain breaks through the crust, bringing forth lush green life in perfect balance.", "If Allah can revive a dead, barren landscape without human effort, He can revive any withered heart that turns back to Him."], "full_text": "Notice how Allah calls us to observe the soil beneath our feet:\n\n«A-wa-lam yaraw ilā al-arḍi kam anbatnā fīhā min kulli zawjin karīm.»\n\n'Have they not looked at the earth—how much We have produced therein of every noble kind?'\n\nEven the dryest, most forgotten dirt holds dormant seeds waiting for mercy. A single downpour of rain breaks through the crust, bringing forth lush green life in perfect balance.\n\nIf Allah can revive a dead, barren landscape without human effort, He can revive any withered heart that turns back to Him."}, {"timecode_display": "01:31 – 02:14", "start_time_sec": 91.55, "end_time_sec": 134.39, "title": "THE INTIMATE LITANY OF HEALING", "visual": "File: `10_VIDEO/renders/EP05_SCENE03.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look at how Ibrahim spoke to his Creator when surrounded by idols of stone and bronze:", "«Alladhī khalaqanī fa-huwa yahdīn. Walladhī huwa yuṭ'imunī wa yasqīn. Wa idhā mariḍtu fa-huwa yashfīn.»", "'It is He who created me, and He guides me. And it is He who feeds me and gives me drink. And when I am ill, it is He who heals me.'", "Observe his manners with Allah: he did not say 'when He makes me sick.' He said, 'when I become ill, He alone is the Healer.'", "Every meal, every breath, every recovery from grief or pain is an intimate gift from the One who sustains your existence."], "full_text": "Look at how Ibrahim spoke to his Creator when surrounded by idols of stone and bronze:\n\n«Alladhī khalaqanī fa-huwa yahdīn. Walladhī huwa yuṭ'imunī wa yasqīn. Wa idhā mariḍtu fa-huwa yashfīn.»\n\n'It is He who created me, and He guides me. And it is He who feeds me and gives me drink. And when I am ill, it is He who heals me.'\n\nObserve his manners with Allah: he did not say 'when He makes me sick.' He said, 'when I become ill, He alone is the Healer.'\n\nEvery meal, every breath, every recovery from grief or pain is an intimate gift from the One who sustains your existence."}, {"timecode_display": "02:14 – 03:00", "start_time_sec": 134.39, "end_time_sec": 180.81, "title": "THE SOUND HEART (QALB SALIM)", "visual": "File: `10_VIDEO/renders/ep24_scene03.mp4`", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["And then Ibrahim unveils the ultimate standard of human valuation:", "«Yawma lā yanfa'u mālun wa lā banūn, illā man atā Allāha bi-qalbin salīm.»", "'The Day when neither wealth nor children will benefit, except one who comes to Allah with a sound heart.'", "What is a sound heart?", "It is a heart that is not poisoned by envy, not hardened by arrogance, and not hollowed out by resentment. It is a heart that holds no malice toward creation, because it is filled with reliance upon the Creator.", "On that final Day, bank accounts and social status evaporate. The only currency that counts is the purity of what you carried inside."], "full_text": "And then Ibrahim unveils the ultimate standard of human valuation:\n\n«Yawma lā yanfa'u mālun wa lā banūn, illā man atā Allāha bi-qalbin salīm.»\n\n'The Day when neither wealth nor children will benefit, except one who comes to Allah with a sound heart.'\n\nWhat is a sound heart?\n\nIt is a heart that is not poisoned by envy, not hardened by arrogance, and not hollowed out by resentment. It is a heart that holds no malice toward creation, because it is filled with reliance upon the Creator.\n\nOn that final Day, bank accounts and social status evaporate. The only currency that counts is the purity of what you carried inside."}, {"timecode_display": "03:00 – 03:33", "start_time_sec": 180.81, "end_time_sec": 213.14, "title": "THE RETURN TO AL-'AZEEZ AR-RAHEEM", "visual": "File: `10_VIDEO/renders/EP02_SCENE01.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Eight times throughout Surah Ash-Shu'ara, Allah repeats a single consoling rhythm:", "«Wa inna rabbaka la-huwa al-'Azīzu ar-Raḥīm.»", "'And indeed, your Lord—He is the Almighty, the Entirely Merciful.'", "He is mighty enough to part oceans and shatter tyrants, yet merciful enough to mend a broken spirit in the dark.", "Put down your grudges today. Let the sea part before you.", "Read. Reflect. Return."], "full_text": "Eight times throughout Surah Ash-Shu'ara, Allah repeats a single consoling rhythm:\n\n«Wa inna rabbaka la-huwa al-'Azīzu ar-Raḥīm.»\n\n'And indeed, your Lord—He is the Almighty, the Entirely Merciful.'\n\nHe is mighty enough to part oceans and shatter tyrants, yet merciful enough to mend a broken spirit in the dark.\n\nPut down your grudges today. Let the sea part before you.\n\nRead. Reflect. Return."}]}, {"episode_number": 27, "season_number": 4, "season_name": "Season 4: Poets, Ants & Cosmic Victory", "surah_number": 27, "surah_name": "An-Naml", "title": "The Praise of All Creation", "surah_examined": "Surah An-Naml", "duration_seconds": 231.12, "duration_display": "3:51", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP27-FULL-MASTER.mp4", "master_size_mb": 62.9, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP27-SHORT-001A.mp4", "short_size_mb": 14.1, "audio_url": "11_AUDIO/EP27_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP27_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-027.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:57", "start_time_sec": 0.0, "end_time_sec": 57.2, "title": "THE LISTENING KING & THE SPEECH OF CREATION", "visual": "File: `10_VIDEO/renders/EP09_SCENE04.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["We imagine that human beings are the only conscious creatures upon this earth.", "Yet the Qur'an reveals a living, communicative cosmos where every bird, ant, and cloud is engaged in continuous divine glorification.", "When Prophet Sulayman was given dominion over kings and armies, his greatest gift was not military might. It was the sensitivity to pause and listen to the speech of creation:", "«Rabbi awzi'nī an ashkura ni'mataka allatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu...»", "'My Lord, inspire and restrain me, that I may be grateful for Your favor which You have bestowed upon me and upon my parents, and that I may do righteous deeds that please You.'", "Notice the word: *Awzi'nī*. Gather my scattered thoughts. Restrain my arrogance. Make gratitude my default state."], "full_text": "We imagine that human beings are the only conscious creatures upon this earth.\n\nYet the Qur'an reveals a living, communicative cosmos where every bird, ant, and cloud is engaged in continuous divine glorification.\n\nWhen Prophet Sulayman was given dominion over kings and armies, his greatest gift was not military might. It was the sensitivity to pause and listen to the speech of creation:\n\n«Rabbi awzi'nī an ashkura ni'mataka allatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu...»\n\n'My Lord, inspire and restrain me, that I may be grateful for Your favor which You have bestowed upon me and upon my parents, and that I may do righteous deeds that please You.'\n\nNotice the word: *Awzi'nī*. Gather my scattered thoughts. Restrain my arrogance. Make gratitude my default state."}, {"timecode_display": "00:57 – 01:39", "start_time_sec": 57.2, "end_time_sec": 99.04, "title": "GARDENS OF DELIGHT & LIVING MERCY", "visual": "File: `10_VIDEO/renders/EP04_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look around at the sustaining earth:", "«Am-man khalaqa as-samāwāti wal-arḍa wa anzala lakum minas-samā'i mā'an fa-anbatnā bihī ḥadā'iqa dhāta bahjah...»", "'Is He not best who created the heavens and the earth, and sent down for you rain from the sky, causing to grow thereby beautiful gardens of delight?'", "You could never grow a single tree from the dust on your own. You cannot order a cloud to gather or command a seed to crack open into a blossom.", "Every fruit you taste, every garden that cools your eyes, is a direct provision from the Lord of the Throne."], "full_text": "Look around at the sustaining earth:\n\n«Am-man khalaqa as-samāwāti wal-arḍa wa anzala lakum minas-samā'i mā'an fa-anbatnā bihī ḥadā'iqa dhāta bahjah...»\n\n'Is He not best who created the heavens and the earth, and sent down for you rain from the sky, causing to grow thereby beautiful gardens of delight?'\n\nYou could never grow a single tree from the dust on your own. You cannot order a cloud to gather or command a seed to crack open into a blossom.\n\nEvery fruit you taste, every garden that cools your eyes, is a direct provision from the Lord of the Throne."}, {"timecode_display": "01:39 – 02:29", "start_time_sec": 99.04, "end_time_sec": 149.89, "title": "THE PLANETARY BALLET — MOUNTAINS LIKE CLOUDS", "visual": "File: `10_VIDEO/renders/EP09_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Then Allah draws our attention to the immense geological foundations of the earth:", "«Wa tara al-jibāla taḥsabuhā jām неприятatan wa hiya tamurru marra as-saḥāb, ṣun'a Allāhi alladhī atqana kulla shay'.»", "'And you see the mountains, thinking them solid and still, while they pass by like the passing of clouds. It is the craftsmanship of Allah, who perfected all things.'", "Centuries before modern geology discovered plate tectonics and planetary rotation, the Qur'an described the solid bedrock of the earth moving with the fluid grace of vapor.", "The One who moves mountains with such effortless perfection has not lost control of your life. What feels immovable in your path can shift in an instant."], "full_text": "Then Allah draws our attention to the immense geological foundations of the earth:\n\n«Wa tara al-jibāla taḥsabuhā jām неприятatan wa hiya tamurru marra as-saḥāb, ṣun'a Allāhi alladhī atqana kulla shay'.»\n\n'And you see the mountains, thinking them solid and still, while they pass by like the passing of clouds. It is the craftsmanship of Allah, who perfected all things.'\n\nCenturies before modern geology discovered plate tectonics and planetary rotation, the Qur'an described the solid bedrock of the earth moving with the fluid grace of vapor.\n\nThe One who moves mountains with such effortless perfection has not lost control of your life. What feels immovable in your path can shift in an instant."}, {"timecode_display": "02:29 – 03:20", "start_time_sec": 149.89, "end_time_sec": 200.06, "title": "THE LIFELINE OF THE DESPERATE", "visual": "File: `10_VIDEO/renders/Mountain_stream_flowing_over_stones_202609080917.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["And when your personal strength fails completely, Allah asks the ultimate question:", "«Am-man yujību al-muḍṭarra idhā da'āhu wa yakshifu as-sū'... A-ilāhun ma'allāh?»", "'Who is it that answers the desperate soul when he cries out to Him, and removes his distress? Is there any deity alongside Allah?'", "The *muḍṭarr* is the one who has reached absolute rock bottom. Every door is locked, every friend has moved on, and all worldly strategies have collapsed.", "In that very moment of total helplessness, your du'a is pure. You are no longer relying on your bank account, your connections, or your intellect. You are holding solely onto the rope of Allah—and He never turns away the desperate heart."], "full_text": "And when your personal strength fails completely, Allah asks the ultimate question:\n\n«Am-man yujību al-muḍṭarra idhā da'āhu wa yakshifu as-sū'... A-ilāhun ma'allāh?»\n\n'Who is it that answers the desperate soul when he cries out to Him, and removes his distress? Is there any deity alongside Allah?'\n\nThe *muḍṭarr* is the one who has reached absolute rock bottom. Every door is locked, every friend has moved on, and all worldly strategies have collapsed.\n\nIn that very moment of total helplessness, your du'a is pure. You are no longer relying on your bank account, your connections, or your intellect. You are holding solely onto the rope of Allah—and He never turns away the desperate heart."}, {"timecode_display": "03:20 – 03:51", "start_time_sec": 200.06, "end_time_sec": 231.97, "title": "SIGNS ON THE HORIZON", "visual": "File: `10_VIDEO/renders/Sunrise_over_ocean_coastline_20260910203049.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Surah An-Naml concludes with a solemn promise:", "«Wa quli al-ḥamdu lillāhi sayurīkum āyātihī fata'rifūnahā.»", "'And say: Praise belongs to Allah. He will show you His signs, and you will recognize them.'", "Look closely at your day. The signs are not hidden; our attention is simply scattered.", "Listen to the birds. Soften your step. Return to the One who answers.", "Read. Reflect. Return."], "full_text": "Surah An-Naml concludes with a solemn promise:\n\n«Wa quli al-ḥamdu lillāhi sayurīkum āyātihī fata'rifūnahā.»\n\n'And say: Praise belongs to Allah. He will show you His signs, and you will recognize them.'\n\nLook closely at your day. The signs are not hidden; our attention is simply scattered.\n\nListen to the birds. Soften your step. Return to the One who answers.\n\nRead. Reflect. Return."}]}, {"episode_number": 28, "season_number": 4, "season_name": "Season 4: Poets, Ants & Cosmic Victory", "surah_number": 28, "surah_name": "Al-Qasas", "title": "The Well of Madyan", "surah_examined": "Surah Al-Qasas", "duration_seconds": 269.79, "duration_display": "4:29", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP28-FULL-MASTER.mp4", "master_size_mb": 78.8, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP28-SHORT-001A.mp4", "short_size_mb": 12.7, "audio_url": "11_AUDIO/EP28_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP28_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-028.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:03", "start_time_sec": 0.0, "end_time_sec": 63.21, "title": "THE CRADLE ON THE WATER & THE EMPTIED HEART", "visual": "File: `10_VIDEO/renders/Rain_falling_on_stone_basin_20260910203041.mp4`", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["There are seasons in life where holding on causes far more damage than letting go.", "When the soldiers of Pharaoh searched house by house for newborn boys, Allah gave the mother of Musa an instruction that defied all human maternal instinct:", "«Wa awḥaynā ilā ummi Mūsā an arḍi'īh, fa-idhā khifti 'alayhi fa-alqīhi fī al-yammi wa lā takhāfī wa lā taḥzanī...»", "'And We inspired the mother of Musa: Suckle him; but when you fear for him, cast him into the river and do not fear, nor grieve.'", "How could placing an infant in a wooden box upon a rushing river protect him from death?", "Because the river has no power to drown unless the Lord of the river commands it. And the enemy's palace cannot kill what Allah has decreed to preserve.", "When your heart feels completely emptied by grief or panic, remember: the One who guarded the cradle upon the Nile is watching over you."], "full_text": "There are seasons in life where holding on causes far more damage than letting go.\n\nWhen the soldiers of Pharaoh searched house by house for newborn boys, Allah gave the mother of Musa an instruction that defied all human maternal instinct:\n\n«Wa awḥaynā ilā ummi Mūsā an arḍi'īh, fa-idhā khifti 'alayhi fa-alqīhi fī al-yammi wa lā takhāfī wa lā taḥzanī...»\n\n'And We inspired the mother of Musa: Suckle him; but when you fear for him, cast him into the river and do not fear, nor grieve.'\n\nHow could placing an infant in a wooden box upon a rushing river protect him from death?\n\nBecause the river has no power to drown unless the Lord of the river commands it. And the enemy's palace cannot kill what Allah has decreed to preserve.\n\nWhen your heart feels completely emptied by grief or panic, remember: the One who guarded the cradle upon the Nile is watching over you."}, {"timecode_display": "01:03 – 02:08", "start_time_sec": 63.21, "end_time_sec": 128.69, "title": "THE SHADE OF MADYAN & THE PRAYER OF THE DESTITUTE", "visual": "File: `10_VIDEO/renders/EP04_SCENE03.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Years later, Musa found himself in total exile.", "Once a royal prince, he was now a fleeing fugitive: penniless, homeless, starving, with blistered feet after walking eight days across the desert into the land of Madyan.", "He arrived at a well and saw two young women waiting patiently while aggressive shepherds pushed their way forward. Despite his overwhelming exhaustion, Musa stepped forward, drew the water for their flock, and expected nothing in return.", "He walked into the shade of a tree, sat down in the dust, and whispered:", "«Rabbi innī limā anzalta ilayya min khayrin faqīr.»", "'My Lord, indeed I am in absolute need of whatever good You send down upon me.'", "He did not demand a palace or specify his desires. He declared himself a complete beggar before the Almighty, open to whatever grace Allah chose to send.", "And within hours, Allah provided him with shelter, food, honest work, and a family."], "full_text": "Years later, Musa found himself in total exile.\n\nOnce a royal prince, he was now a fleeing fugitive: penniless, homeless, starving, with blistered feet after walking eight days across the desert into the land of Madyan.\n\nHe arrived at a well and saw two young women waiting patiently while aggressive shepherds pushed their way forward. Despite his overwhelming exhaustion, Musa stepped forward, drew the water for their flock, and expected nothing in return.\n\nHe walked into the shade of a tree, sat down in the dust, and whispered:\n\n«Rabbi innī limā anzalta ilayya min khayrin faqīr.»\n\n'My Lord, indeed I am in absolute need of whatever good You send down upon me.'\n\nHe did not demand a palace or specify his desires. He declared himself a complete beggar before the Almighty, open to whatever grace Allah chose to send.\n\nAnd within hours, Allah provided him with shelter, food, honest work, and a family."}, {"timecode_display": "02:08 – 03:00", "start_time_sec": 128.69, "end_time_sec": 180.82, "title": "THE BLESSED VALLEY & THE SACRED VOICE", "visual": "File: `10_VIDEO/renders/Stone_pathway_through_olive_grove_202609080940.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["After ten years of quiet shepherd life in the wilderness, Musa traveled through the cold desert night with his family and saw a fire on the mountain:", "«Falammā atāhā nūdiya min shāṭi'i al-wādi al-aymani fī al-buq'ati al-mubārakati mina ash-shajarati an yā Mūsā innī anā Allāh...»", "'And when he reached it, he was called from the right side of the valley in the blessed spot from the tree: O Musa, indeed I am Allah, the Lord of the worlds.'", "Notice the divine orchestration: the river, the exile, the well, and the sheep were not accidents. They were the crucible that prepared his soul to hear the speech of the Creator.", "The wilderness you are walking through right now is not your punishment; it is your training ground."], "full_text": "After ten years of quiet shepherd life in the wilderness, Musa traveled through the cold desert night with his family and saw a fire on the mountain:\n\n«Falammā atāhā nūdiya min shāṭi'i al-wādi al-aymani fī al-buq'ati al-mubārakati mina ash-shajarati an yā Mūsā innī anā Allāh...»\n\n'And when he reached it, he was called from the right side of the valley in the blessed spot from the tree: O Musa, indeed I am Allah, the Lord of the worlds.'\n\nNotice the divine orchestration: the river, the exile, the well, and the sheep were not accidents. They were the crucible that prepared his soul to hear the speech of the Creator.\n\nThe wilderness you are walking through right now is not your punishment; it is your training ground."}, {"timecode_display": "03:00 – 03:47", "start_time_sec": 180.82, "end_time_sec": 227.85, "title": "THE DELUSION OF QARUN & THE COLLAPSE OF PRIDE", "visual": "File: `10_VIDEO/renders/EP05_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In contrast to Musa's humble beggary, Surah Al-Qasas presents the tragedy of Qarun—a man whose wealth was so vast that a band of strong men could barely lift the keys to his vaults.", "When the righteous reminded him to use his riches for the Hereafter, his arrogant response was:", "«Qāla innamā ūtītuhu 'alā 'ilmin 'indī...»", "'He said: I was only given this because of the knowledge I possess!'", "The myth of the self-made man. The delusion that your talent, your hustle, and your intelligence belong to you rather than being unearned divine trust.", "And in a single moment, the earth opened beneath him and swallowed his palaces whole."], "full_text": "In contrast to Musa's humble beggary, Surah Al-Qasas presents the tragedy of Qarun—a man whose wealth was so vast that a band of strong men could barely lift the keys to his vaults.\n\nWhen the righteous reminded him to use his riches for the Hereafter, his arrogant response was:\n\n«Qāla innamā ūtītuhu 'alā 'ilmin 'indī...»\n\n'He said: I was only given this because of the knowledge I possess!'\n\nThe myth of the self-made man. The delusion that your talent, your hustle, and your intelligence belong to you rather than being unearned divine trust.\n\nAnd in a single moment, the earth opened beneath him and swallowed his palaces whole."}, {"timecode_display": "03:47 – 04:30", "start_time_sec": 227.85, "end_time_sec": 270.9, "title": "THE FACE THAT REMAINS", "visual": "File: `10_VIDEO/renders/EP04_SCENE02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Surah Al-Qasas ends by stripping away all worldly illusions:", "«Wa lā tad'u ma'allāhi ilāhan ākhar, lā ilāha illā huwa, kullu shay'in hālikun illā wajhah...»", "'And do not call with Allah any other deity. There is no deity except Him. Everything will perish except His Face. To Him belongs all judgment, and to Him you will be returned.'", "Every empire, every fortune, every heartbreak will dissolve like dust. The only thing that endures is what was done for the Eternal.", "Put your basket in the water. Sit in the shade. Say the prayer of Musa.", "Read. Reflect. Return."], "full_text": "Surah Al-Qasas ends by stripping away all worldly illusions:\n\n«Wa lā tad'u ma'allāhi ilāhan ākhar, lā ilāha illā huwa, kullu shay'in hālikun illā wajhah...»\n\n'And do not call with Allah any other deity. There is no deity except Him. Everything will perish except His Face. To Him belongs all judgment, and to Him you will be returned.'\n\nEvery empire, every fortune, every heartbreak will dissolve like dust. The only thing that endures is what was done for the Eternal.\n\nPut your basket in the water. Sit in the shade. Say the prayer of Musa.\n\nRead. Reflect. Return."}]}, {"episode_number": 29, "season_number": 4, "season_name": "Season 4: Poets, Ants & Cosmic Victory", "surah_number": 29, "surah_name": "Al-'Ankabut", "title": "The Fragile Shelter", "surah_examined": "Surah Al-'Ankabut", "duration_seconds": 322.17, "duration_display": "5:22", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP29-FULL-MASTER.mp4", "master_size_mb": 82.7, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP29-SHORT-001A.mp4", "short_size_mb": 14.4, "audio_url": "11_AUDIO/EP29_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP29_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-029.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:02", "start_time_sec": 0.0, "end_time_sec": 62.79, "title": "THE CRUCIBLE OF CONVICTION", "visual": "File: `10_VIDEO/renders/Mountain_pathway_winding_upward_…_202609080942.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["We often assume that having faith means living a life protected from turbulence.", "When sudden trials shake our plans, when grief tests our resolve, a quiet whisper asks: 'If I am sincere, why is this happening to me?'", "Surah Al-Ankabut confronts this human illusion at its very beginning:", "«A-hasiba an-nāsu an yutrakū an yaqūlū āmannā wa hum lā yuftanūn?»", "'Do people think that they will be left to say, \"We believe,\" and they will not be tested?'", "In Arabic, the word *fitnah* comes from the ancient practice of the goldsmith: placing raw, mined ore into searing fire to burn away impurities, until only pure, unyielding gold remains.", "The trial is not abandonment. It is the crucible that reveals who you truly are.", "Faith is not an easy sentiment spoken in fair weather. It is the steadfast resolve that walks the steep, windswept ridge toward the summit."], "full_text": "We often assume that having faith means living a life protected from turbulence.\n\nWhen sudden trials shake our plans, when grief tests our resolve, a quiet whisper asks: 'If I am sincere, why is this happening to me?'\n\nSurah Al-Ankabut confronts this human illusion at its very beginning:\n\n«A-hasiba an-nāsu an yutrakū an yaqūlū āmannā wa hum lā yuftanūn?»\n\n'Do people think that they will be left to say, \"We believe,\" and they will not be tested?'\n\nIn Arabic, the word *fitnah* comes from the ancient practice of the goldsmith: placing raw, mined ore into searing fire to burn away impurities, until only pure, unyielding gold remains.\n\nThe trial is not abandonment. It is the crucible that reveals who you truly are.\n\nFaith is not an easy sentiment spoken in fair weather. It is the steadfast resolve that walks the steep, windswept ridge toward the summit."}, {"timecode_display": "01:02 – 02:13", "start_time_sec": 62.79, "end_time_sec": 133.81, "title": "THE HOUSE OF GOSSAMER", "visual": "File: `10_VIDEO/renders/EP08_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Where do we seek our security when the world feels uncertain?", "We place our trust in worldly titles, bank balances, approval from people, or the fortress of our own cleverness.", "Yet the Qur'an presents an unforgettable parable of false sanctuaries:", "«Mathalu alladhīna ittakhadhū min dūnillāhi awliyā'a ka-mathali al-'ankabūti ittakhadhat baytā... wa inna awhana al-buyūti la-baytu al-'ankabūt...»", "'The example of those who take allies and protectors besides Allah is like that of the spider who builds a house. And indeed, the flimsiest of all houses is the house of the spider, if they only knew.'", "A spider weaves its web with intricate geometric precision. To the spider, it seems like a masterwork. But a single gust of desert wind, a single falling leaf, sweeps it into nothingness.", "Every shelter constructed apart from Allah is gossamer threads.", "It cannot shelter your heart from sorrow. It cannot protect your soul from eternity. Only the Uncreated Creator is an immovable refuge."], "full_text": "Where do we seek our security when the world feels uncertain?\n\nWe place our trust in worldly titles, bank balances, approval from people, or the fortress of our own cleverness.\n\nYet the Qur'an presents an unforgettable parable of false sanctuaries:\n\n«Mathalu alladhīna ittakhadhū min dūnillāhi awliyā'a ka-mathali al-'ankabūti ittakhadhat baytā... wa inna awhana al-buyūti la-baytu al-'ankabūt...»\n\n'The example of those who take allies and protectors besides Allah is like that of the spider who builds a house. And indeed, the flimsiest of all houses is the house of the spider, if they only knew.'\n\nA spider weaves its web with intricate geometric precision. To the spider, it seems like a masterwork. But a single gust of desert wind, a single falling leaf, sweeps it into nothingness.\n\nEvery shelter constructed apart from Allah is gossamer threads.\n\nIt cannot shelter your heart from sorrow. It cannot protect your soul from eternity. Only the Uncreated Creator is an immovable refuge."}, {"timecode_display": "02:13 – 03:16", "start_time_sec": 133.81, "end_time_sec": 196.0, "title": "THE SUSTENANCE OF THE HELPLESS", "visual": "File: `10_VIDEO/renders/EP09_SCENE02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look down into the silent depths of the ocean.", "Millions of living creatures glide through endless waters. They build no barns. They hold no savings accounts. They carry no provisions for tomorrow:", "«Wa ka-ayyin min dābbatin lā tahmilu rizqahā, Allāhu yarzuquhā wa iyyākum, wa huwa as-Samī'u al-'Alīm.»", "'And how many a creature carries not its own provision! Allah provides for it and for you. And He is the All-Hearing, the All-Knowing.'", "Every day, the microscopic plankton and the giant whale find their measured nourishment in the dark expanse of water, sustained by a subtle, ceaseless mercy.", "Why then does anxiety consume your nights?", "The One who guides the schools of fish through the crushing deeps has not forgotten your sustenance, your health, or your future.", "You carry the duty of striving; Allah carries the guarantee of provision."], "full_text": "Look down into the silent depths of the ocean.\n\nMillions of living creatures glide through endless waters. They build no barns. They hold no savings accounts. They carry no provisions for tomorrow:\n\n«Wa ka-ayyin min dābbatin lā tahmilu rizqahā, Allāhu yarzuquhā wa iyyākum, wa huwa as-Samī'u al-'Alīm.»\n\n'And how many a creature carries not its own provision! Allah provides for it and for you. And He is the All-Hearing, the All-Knowing.'\n\nEvery day, the microscopic plankton and the giant whale find their measured nourishment in the dark expanse of water, sustained by a subtle, ceaseless mercy.\n\nWhy then does anxiety consume your nights?\n\nThe One who guides the schools of fish through the crushing deeps has not forgotten your sustenance, your health, or your future.\n\nYou carry the duty of striving; Allah carries the guarantee of provision."}, {"timecode_display": "03:16 – 04:21", "start_time_sec": 196.0, "end_time_sec": 261.68, "title": "THE STRIVING HEART & CLEAR PATHS", "visual": "File: `10_VIDEO/renders/ep21_scene03.mp4`", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["When the way forward seems shrouded in mist, we often wait for complete certainty before taking a single step.", "We say: 'Once I understand everything, then I will change. Once the fog clears, then I will commit.'", "But divine guidance does not reveal the end of the journey to a stagnant heart:", "«Wa-lladhīna jāhadū fīnā la-nahdiyannahum subulanā, wa inna Allāha la-ma'a al-muḥsinīn.»", "'And those who strive for Us — We will surely guide them to Our ways. And indeed, Allah is with the doers of good.'", "Notice: the striving comes first. *Jāhadū* — they struggled against their complacency, their fears, and their doubts.", "And the response is immediate: *La-nahdiyannahum subulanā*. Not just one single path, but multiple pathways of light opening before them.", "You do not need to see miles ahead through the mist. You only need to take the next sincere step for Allah, and the path will reveal itself."], "full_text": "When the way forward seems shrouded in mist, we often wait for complete certainty before taking a single step.\n\nWe say: 'Once I understand everything, then I will change. Once the fog clears, then I will commit.'\n\nBut divine guidance does not reveal the end of the journey to a stagnant heart:\n\n«Wa-lladhīna jāhadū fīnā la-nahdiyannahum subulanā, wa inna Allāha la-ma'a al-muḥsinīn.»\n\n'And those who strive for Us — We will surely guide them to Our ways. And indeed, Allah is with the doers of good.'\n\nNotice: the striving comes first. *Jāhadū* — they struggled against their complacency, their fears, and their doubts.\n\nAnd the response is immediate: *La-nahdiyannahum subulanā*. Not just one single path, but multiple pathways of light opening before them.\n\nYou do not need to see miles ahead through the mist. You only need to take the next sincere step for Allah, and the path will reveal itself."}, {"timecode_display": "04:21 – 05:23", "start_time_sec": 261.68, "end_time_sec": 323.4, "title": "THE SANCTUARY OF REMEMBRANCE", "visual": "File: `10_VIDEO/renders/EP07_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In a world where human constructions collapse like spiderwebs, where can the weary soul find rest?", "Surah Al-Ankabut hands us the eternal prescription:", "«Utlu mā ūḥiya ilayka min al-kitābi wa aqimi aṣ-ṣalāh... wa ladhikru Allāhi akbar, wa-llāhu ya'lamu mā taṣna'ūn.»", "'Recite what has been revealed to you of the Book, and establish prayer... and surely the remembrance of Allah is greatest. And Allah knows what you do.'", "When worldly worries overwhelm your thoughts, step onto your prayer rug.", "Open the Qur'an and let its timeless words wash over your distress. Stand before the Sovereign of the universe in quiet stillness.", "For in the presence of Allah, every fear shrinks, every false shelter dissolves, and the soul returns to its true, eternal home.", "Come back to the Qur'an.", "Read it. Understand it. Live it."], "full_text": "In a world where human constructions collapse like spiderwebs, where can the weary soul find rest?\n\nSurah Al-Ankabut hands us the eternal prescription:\n\n«Utlu mā ūḥiya ilayka min al-kitābi wa aqimi aṣ-ṣalāh... wa ladhikru Allāhi akbar, wa-llāhu ya'lamu mā taṣna'ūn.»\n\n'Recite what has been revealed to you of the Book, and establish prayer... and surely the remembrance of Allah is greatest. And Allah knows what you do.'\n\nWhen worldly worries overwhelm your thoughts, step onto your prayer rug.\n\nOpen the Qur'an and let its timeless words wash over your distress. Stand before the Sovereign of the universe in quiet stillness.\n\nFor in the presence of Allah, every fear shrinks, every false shelter dissolves, and the soul returns to its true, eternal home.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."}]}, {"episode_number": 30, "season_number": 4, "season_name": "Season 4: Poets, Ants & Cosmic Victory", "surah_number": 30, "surah_name": "Ar-Rum", "title": "The Living Horizon", "surah_examined": "Surah Ar-Rum", "duration_seconds": 289.92, "duration_display": "4:49", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP30-FULL-MASTER.mp4", "master_size_mb": 70.4, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP30-SHORT-001A.mp4", "short_size_mb": 13.1, "audio_url": "11_AUDIO/EP30_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP30_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-030.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:02", "start_time_sec": 0.0, "end_time_sec": 62.78, "title": "THE TASTE OF DISCORD & RETURNING HOME", "visual": "File: `10_VIDEO/renders/ep23_scene01.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look at the world around us.", "We witness crises across ecological systems, mental exhaustion across generations, and fractures in our social fabric.", "Fourteen centuries ago, the Qur'an diagnosed this universal malaise with profound precision:", "«Zahara al-fasādu fī al-barri wa al-baḥri bimā kasabat aydī an-nās... li-yudhīqahum ba'ḍa alladhī 'amilū la'allahum yarji'ūn.»", "'Corruption has appeared throughout the land and sea because of what the hands of people have earned, that He may let them taste part of what they have done, so that perhaps they will return.'", "Notice: Allah does not allow discord to destroy us in vengeance.", "He allows us to taste the bitter consequences of our own heedlessness as a divine alarm bell.", "The ache in our chest, the imbalance on earth, is a merciful call: Stop. Awaken. Return to your Creator before the final hour."], "full_text": "Look at the world around us.\n\nWe witness crises across ecological systems, mental exhaustion across generations, and fractures in our social fabric.\n\nFourteen centuries ago, the Qur'an diagnosed this universal malaise with profound precision:\n\n«Zahara al-fasādu fī al-barri wa al-baḥri bimā kasabat aydī an-nās... li-yudhīqahum ba'ḍa alladhī 'amilū la'allahum yarji'ūn.»\n\n'Corruption has appeared throughout the land and sea because of what the hands of people have earned, that He may let them taste part of what they have done, so that perhaps they will return.'\n\nNotice: Allah does not allow discord to destroy us in vengeance.\n\nHe allows us to taste the bitter consequences of our own heedlessness as a divine alarm bell.\n\nThe ache in our chest, the imbalance on earth, is a merciful call: Stop. Awaken. Return to your Creator before the final hour."}, {"timecode_display": "01:02 – 01:59", "start_time_sec": 62.78, "end_time_sec": 119.9, "title": "THE CANVAS OF THE COSMOS", "visual": "File: `10_VIDEO/renders/EP04_SCENE04.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Lift your eyes above the trivial chatter of the day.", "Look into the vast blue dome above your head, and look across the diverse mosaic of humanity:", "«Wa min āyātihi khalqu as-samāwāti wa al-arḍi wa-khtilāfu alsinatikum wa alwānikum... inna fī dhālika la-āyātin lil-'ālimīn.»", "'And of His signs is the creation of the heavens and the earth and the diversity of your languages and your colors. Indeed in that are signs for those of knowledge.'", "Difference was never meant to be a cause for hatred or tribal arrogance.", "The variety of our voices, our origins, and our cultures is an intentional divine masterpiece, just like the shifting constellations and passing clouds.", "When you see a fellow human being, you are looking at a living sign of Allah's limitless creative power."], "full_text": "Lift your eyes above the trivial chatter of the day.\n\nLook into the vast blue dome above your head, and look across the diverse mosaic of humanity:\n\n«Wa min āyātihi khalqu as-samāwāti wa al-arḍi wa-khtilāfu alsinatikum wa alwānikum... inna fī dhālika la-āyātin lil-'ālimīn.»\n\n'And of His signs is the creation of the heavens and the earth and the diversity of your languages and your colors. Indeed in that are signs for those of knowledge.'\n\nDifference was never meant to be a cause for hatred or tribal arrogance.\n\nThe variety of our voices, our origins, and our cultures is an intentional divine masterpiece, just like the shifting constellations and passing clouds.\n\nWhen you see a fellow human being, you are looking at a living sign of Allah's limitless creative power."}, {"timecode_display": "01:59 – 02:59", "start_time_sec": 119.9, "end_time_sec": 179.75, "title": "THE AWAKENING OF PARCHED EARTH", "visual": "File: `10_VIDEO/renders/EP06_SCENE01.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever walked across cracked, sun-baked earth after months of drought?", "It seems completely dead, barren, incapable of life.", "Then lightning flashes across the horizon, carrying both reverence and hope:", "«Wa min āyātihi yurīkumu al-barqa khawfan wa ṭama'ā, wa yunazzilu mina as-samā'i mā'an fa-yuḥyī bihi al-arḍa ba'da mawtihā...»", "'And of His signs is that He shows you the lightning, causing fear and hope, and sends down water from the sky and with it revives the earth after its death.'", "In a single afternoon, dead soil softens. Dormant seeds burst through the crust. Green shoots claim the barren land.", "If Allah can revive a dead, forgotten desert in an instant, can He not revive your tired heart?", "No matter how dry your spiritual life feels, divine mercy is only one sincere prayer away."], "full_text": "Have you ever walked across cracked, sun-baked earth after months of drought?\n\nIt seems completely dead, barren, incapable of life.\n\nThen lightning flashes across the horizon, carrying both reverence and hope:\n\n«Wa min āyātihi yurīkumu al-barqa khawfan wa ṭama'ā, wa yunazzilu mina as-samā'i mā'an fa-yuḥyī bihi al-arḍa ba'da mawtihā...»\n\n'And of His signs is that He shows you the lightning, causing fear and hope, and sends down water from the sky and with it revives the earth after its death.'\n\nIn a single afternoon, dead soil softens. Dormant seeds burst through the crust. Green shoots claim the barren land.\n\nIf Allah can revive a dead, forgotten desert in an instant, can He not revive your tired heart?\n\nNo matter how dry your spiritual life feels, divine mercy is only one sincere prayer away."}, {"timecode_display": "02:59 – 03:57", "start_time_sec": 179.75, "end_time_sec": 237.84, "title": "WINDS OF MERCY & OCEAN PATHWAYS", "visual": "File: `10_VIDEO/renders/EP06_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Consider the gentle winds that stir the open ocean.", "Invisible to the eye, yet powerful enough to propel massive wooden ships across uncharted waters:", "«Wa min āyātihi an yursila ar-riyāḥa mubashshirātin wa li-yudhīqakum min raḥmatihi, wa li-tajriya al-fulku bi-amrihi... wa la'allakum tashkurūn.»", "'And of His signs is that He sends the winds as bringers of good tidings and to let you taste of His mercy, and that the ships may sail by His command... and that you may be grateful.'", "We navigate the currents of life believing our own strength turns the wheel.", "Yet every breath in your lungs, every fortunate circumstance, every invisible grace that carries your vessel through turbulent waters is commanded by Him.", "Gratitude is realizing that without His wind, no ship ever leaves the shore."], "full_text": "Consider the gentle winds that stir the open ocean.\n\nInvisible to the eye, yet powerful enough to propel massive wooden ships across uncharted waters:\n\n«Wa min āyātihi an yursila ar-riyāḥa mubashshirātin wa li-yudhīqakum min raḥmatihi, wa li-tajriya al-fulku bi-amrihi... wa la'allakum tashkurūn.»\n\n'And of His signs is that He sends the winds as bringers of good tidings and to let you taste of His mercy, and that the ships may sail by His command... and that you may be grateful.'\n\nWe navigate the currents of life believing our own strength turns the wheel.\n\nYet every breath in your lungs, every fortunate circumstance, every invisible grace that carries your vessel through turbulent waters is commanded by Him.\n\nGratitude is realizing that without His wind, no ship ever leaves the shore."}, {"timecode_display": "03:57 – 04:51", "start_time_sec": 237.84, "end_time_sec": 291.01, "title": "THE RETURNING SOUL & THE PRIMORDIAL FITRAH", "visual": "File: `10_VIDEO/renders/ep21_scene05.mp4`", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["At the core of every human soul lies an ancient, unalterable design:", "«Fa-aqim wajhaka lid-dīni ḥanīfā, fiṭrata Allāhi allatī faṭara an-nāsa 'alayhā... lā tabdīla li-khalqi Allāh...»", "'So direct your face toward the religion in uprightness — the natural fitrah of Allah upon which He has created humanity. There is no altering the creation of Allah.'", "Deep within you, beneath the clutter of modern distractions, lies an innate recognition of the One.", "Your soul was created to find peace only in His remembrance.", "When you open this Book, you are not learning a foreign tongue. You are returning to your original, primordial home.", "Come back to the Qur'an.", "Read it. Understand it. Live it."], "full_text": "At the core of every human soul lies an ancient, unalterable design:\n\n«Fa-aqim wajhaka lid-dīni ḥanīfā, fiṭrata Allāhi allatī faṭara an-nāsa 'alayhā... lā tabdīla li-khalqi Allāh...»\n\n'So direct your face toward the religion in uprightness — the natural fitrah of Allah upon which He has created humanity. There is no altering the creation of Allah.'\n\nDeep within you, beneath the clutter of modern distractions, lies an innate recognition of the One.\n\nYour soul was created to find peace only in His remembrance.\n\nWhen you open this Book, you are not learning a foreign tongue. You are returning to your original, primordial home.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."}]}, {"episode_number": 31, "season_number": 5, "season_name": "Season 5: Wisdom, Sheba & The Originator", "surah_number": 31, "surah_name": "Luqman", "title": "The Architecture of Wisdom", "surah_examined": "Surah Luqman", "duration_seconds": 337.71, "duration_display": "5:37", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP31-FULL-MASTER.mp4", "master_size_mb": 108.1, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP31-SHORT-001A.mp4", "short_size_mb": 24.9, "audio_url": "11_AUDIO/EP31_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP31_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-031.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:16", "start_time_sec": 0.0, "end_time_sec": 76.07, "title": "THE MUSTARD SEED IN THE ROCK", "visual": "File: `10_VIDEO/renders/ep23_scene02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["We live in a world obsessed with visibility.", "We measure our worth by what others notice, what gets recorded, and what receives praise.", "Yet in the quiet counsel of a loving father to his son, Surah Luqman reminds us of a completely different standard of reality:", "«Yā bunayya innahā in taku mithqāla ḥabbatin min khardalin fatakun fī ṣakhratin aw fī as-samāwāti aw fī al-arḍi ya'ti bihā Allāh... inna Allāha Laṭīfun Khabīr.»", "'O my dear son, indeed if it should be the weight of a mustard seed and should be inside a solid rock, or anywhere in the heavens or in the earth, Allah will bring it forth. Indeed, Allah is Subtle and Aware.'", "Consider that image: a microscopic mustard seed buried inside the dense heart of an immovable mountain boulder.", "No satellite can scan it. No human explorer can reach it.", "Yet Allah knows its precise weight, its quiet pulse, and its destiny.", "Never imagine that your hidden struggles go unnoticed. No silent tear swallowed in secret, no unseen sacrifice of patience, is ever lost before Al-Latif, the Subtle."], "full_text": "We live in a world obsessed with visibility.\n\nWe measure our worth by what others notice, what gets recorded, and what receives praise.\n\nYet in the quiet counsel of a loving father to his son, Surah Luqman reminds us of a completely different standard of reality:\n\n«Yā bunayya innahā in taku mithqāla ḥabbatin min khardalin fatakun fī ṣakhratin aw fī as-samāwāti aw fī al-arḍi ya'ti bihā Allāh... inna Allāha Laṭīfun Khabīr.»\n\n'O my dear son, indeed if it should be the weight of a mustard seed and should be inside a solid rock, or anywhere in the heavens or in the earth, Allah will bring it forth. Indeed, Allah is Subtle and Aware.'\n\nConsider that image: a microscopic mustard seed buried inside the dense heart of an immovable mountain boulder.\n\nNo satellite can scan it. No human explorer can reach it.\n\nYet Allah knows its precise weight, its quiet pulse, and its destiny.\n\nNever imagine that your hidden struggles go unnoticed. No silent tear swallowed in secret, no unseen sacrifice of patience, is ever lost before Al-Latif, the Subtle."}, {"timecode_display": "01:16 – 02:24", "start_time_sec": 76.07, "end_time_sec": 144.46, "title": "THE INEXHAUSTIBLE WORDS", "visual": "File: `10_VIDEO/renders/EP04_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["When human beings write books, our vocabularies are limited, our knowledge is borrowed, and our perspectives are narrow.", "Then the Qur'an opens our gaze to the boundless speech of the Divine:", "«Wa law annamā fī al-arḍi min shajaratin aqlāmun wa al-baḥru yamudduhu min ba'dihi sab'atu abḥurin mā nafidat kalimātu Allāh...»", "'And if whatever trees upon the earth were pens, and the sea was replenished thereafter by seven more seas, the words of Allah would not be exhausted.'", "Imagine every forest from the ancient taiga to the equatorial tropics carved into quills.", "Imagine every ocean from the Atlantic to the Pacific turned to dark ink, supplemented by seven more fathomless seas.", "The ink would dry, the quills would splinter into dust, but the knowledge, decrees, and wisdom of Allah would remain unexhausted.", "Why do we measure divine mercy with the tiny spoons of our personal anxiety, when His generosity is an infinite, shoreless ocean?"], "full_text": "When human beings write books, our vocabularies are limited, our knowledge is borrowed, and our perspectives are narrow.\n\nThen the Qur'an opens our gaze to the boundless speech of the Divine:\n\n«Wa law annamā fī al-arḍi min shajaratin aqlāmun wa al-baḥru yamudduhu min ba'dihi sab'atu abḥurin mā nafidat kalimātu Allāh...»\n\n'And if whatever trees upon the earth were pens, and the sea was replenished thereafter by seven more seas, the words of Allah would not be exhausted.'\n\nImagine every forest from the ancient taiga to the equatorial tropics carved into quills.\n\nImagine every ocean from the Atlantic to the Pacific turned to dark ink, supplemented by seven more fathomless seas.\n\nThe ink would dry, the quills would splinter into dust, but the knowledge, decrees, and wisdom of Allah would remain unexhausted.\n\nWhy do we measure divine mercy with the tiny spoons of our personal anxiety, when His generosity is an infinite, shoreless ocean?"}, {"timecode_display": "02:24 – 03:30", "start_time_sec": 144.46, "end_time_sec": 210.87, "title": "THE MERGING OF NIGHT INTO DAY", "visual": "File: `10_VIDEO/renders/EP05_SCENE04.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever watched how the night transitions into day?", "It does not shatter with sudden violence. The darkness does not break like glass:", "«A-lam tara anna Allāha yūliju al-layla fī an-nahāri wa yūliju an-nahāra fī al-layli wa sakhkhara ash-shamsa wa al-qamar...»", "'Do you not see that Allah causes the night to enter the day and causes the day to enter the night, and has subjected the sun and the moon, each running its course for a specified term?'", "Notice the Arabic verb: *Yūlij*. He weaves them together. Millimeter by millimeter, ray by ray, the dawn enters the heart of the darkness.", "This is the divine pedagogy of life.", "Allah does not always heal our pain in an instant flash. He guides us through seasons. He weaves relief into our hardship gently, quietly, so that the eyes do not blind from the sudden light.", "Trust the One who turns the cosmic wheel; your morning is already being drawn from the dark."], "full_text": "Have you ever watched how the night transitions into day?\n\nIt does not shatter with sudden violence. The darkness does not break like glass:\n\n«A-lam tara anna Allāha yūliju al-layla fī an-nahāri wa yūliju an-nahāra fī al-layli wa sakhkhara ash-shamsa wa al-qamar...»\n\n'Do you not see that Allah causes the night to enter the day and causes the day to enter the night, and has subjected the sun and the moon, each running its course for a specified term?'\n\nNotice the Arabic verb: *Yūlij*. He weaves them together. Millimeter by millimeter, ray by ray, the dawn enters the heart of the darkness.\n\nThis is the divine pedagogy of life.\n\nAllah does not always heal our pain in an instant flash. He guides us through seasons. He weaves relief into our hardship gently, quietly, so that the eyes do not blind from the sudden light.\n\nTrust the One who turns the cosmic wheel; your morning is already being drawn from the dark."}, {"timecode_display": "03:30 – 04:36", "start_time_sec": 210.87, "end_time_sec": 276.37, "title": "THE PILLARS OF MORAL COURAGE", "visual": "File: `10_VIDEO/renders/ep23_scene05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Wisdom is not merely intellectual contemplation. In the Qur'an, wisdom is lived courage:", "«Yā bunayya aqimi aṣ-ṣalāta wa'mur bil-ma'rūfi wa-nha 'ani al-munkari wa-ṣbir 'alā mā aṣābak... inna dhālika min 'azmi al-umūr.»", "'O my dear son, establish prayer, enjoin what is good, forbid what is wrong, and be patient over whatever befalls you. Indeed, that is of the matters requiring firm determination.'", "Look at this sequence of character:", "First, establish prayer. Without standing before Allah five times a day, your ego will rule your actions.", "Second, stand for goodness and oppose corruption. A person of wisdom cannot remain a passive bystander in a broken world.", "And third, expect hardship, and meet it with patience: *Wa-ṣbir 'alā mā aṣābak*.", "Whenever you stand for truth, you will face resistance. But patience is not weakness; it is the spiritual resolve that outlasts the storm."], "full_text": "Wisdom is not merely intellectual contemplation. In the Qur'an, wisdom is lived courage:\n\n«Yā bunayya aqimi aṣ-ṣalāta wa'mur bil-ma'rūfi wa-nha 'ani al-munkari wa-ṣbir 'alā mā aṣābak... inna dhālika min 'azmi al-umūr.»\n\n'O my dear son, establish prayer, enjoin what is good, forbid what is wrong, and be patient over whatever befalls you. Indeed, that is of the matters requiring firm determination.'\n\nLook at this sequence of character:\n\nFirst, establish prayer. Without standing before Allah five times a day, your ego will rule your actions.\n\nSecond, stand for goodness and oppose corruption. A person of wisdom cannot remain a passive bystander in a broken world.\n\nAnd third, expect hardship, and meet it with patience: *Wa-ṣbir 'alā mā aṣābak*.\n\nWhenever you stand for truth, you will face resistance. But patience is not weakness; it is the spiritual resolve that outlasts the storm."}, {"timecode_display": "04:36 – 05:38", "start_time_sec": 276.37, "end_time_sec": 338.98, "title": "WALKING WITH UNHURRIED DIGNITY", "visual": "File: `10_VIDEO/renders/Stone_pathway_through_olive_grove_202609080940.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["How do you walk upon this earth?", "The arrogant strut with heavy footsteps, shouting and puffing their chests to command attention.", "Surah Luqman closes its ethical testament with breathtaking simplicity:", "«Waqṣid fī mashyika waghḍuḍ min ṣawtik... inna ankara al-aṣwāti la-ṣawtu al-ḥamīr.»", "'And be moderate in your pace, and lower your voice; indeed, the most disagreeable of all sounds is the voice of donkeys.'", "Walk with purpose, but walk with modesty. Do not rush in frantic greed; do not stomp in pride.", "Lower your voice. True authority does not need to shout. True wisdom speaks in measured, tranquil tones.", "You are walking upon the very earth that will one day shelter your body in the grave. Walk upon it with humility, reverence, and gratitude.", "Come back to the Qur'an.", "Read it. Understand it. Live it."], "full_text": "How do you walk upon this earth?\n\nThe arrogant strut with heavy footsteps, shouting and puffing their chests to command attention.\n\nSurah Luqman closes its ethical testament with breathtaking simplicity:\n\n«Waqṣid fī mashyika waghḍuḍ min ṣawtik... inna ankara al-aṣwāti la-ṣawtu al-ḥamīr.»\n\n'And be moderate in your pace, and lower your voice; indeed, the most disagreeable of all sounds is the voice of donkeys.'\n\nWalk with purpose, but walk with modesty. Do not rush in frantic greed; do not stomp in pride.\n\nLower your voice. True authority does not need to shout. True wisdom speaks in measured, tranquil tones.\n\nYou are walking upon the very earth that will one day shelter your body in the grave. Walk upon it with humility, reverence, and gratitude.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."}]}, {"episode_number": 32, "season_number": 5, "season_name": "Season 5: Wisdom, Sheba & The Originator", "surah_number": 32, "surah_name": "As-Sajdah", "title": "The Honour of the Forehead", "surah_examined": "Surah As-Sajdah", "duration_seconds": 307.46, "duration_display": "5:07", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP32-FULL-MASTER.mp4", "master_size_mb": 63.3, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP32-SHORT-001A.mp4", "short_size_mb": 9.7, "audio_url": "11_AUDIO/EP32_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP32_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-032.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:01", "start_time_sec": 0.0, "end_time_sec": 61.62, "title": "THE ORIGIN OF DIGNITY", "visual": "File: `10_VIDEO/renders/EP02_SCENE02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Where does the dignity of a human being begin?", "The modern world tells us that our value is determined by our productivity, our net worth, or our physical allure.", "Surah As-Sajdah takes us back to the silence of primordial creation:", "«Alladhī aḥsana kulla shay'in khalaqahu wa bada'a khalqa al-insāni min ṭīn...»", "'Who perfected everything which He created, and began the creation of man from clay.'", "You are not an accidental collision of blind molecules in an indifferent universe.", "Every curve of your anatomy, every beat of your heart, every faculty of hearing, sight, and feeling was crafted with intentional divine beauty.", "From humble earth and flowing water, Allah breathed of His spirit into you.", "When you remember where you came from, pride melts into humble gratitude, and your soul recognizes its sacred origin."], "full_text": "Where does the dignity of a human being begin?\n\nThe modern world tells us that our value is determined by our productivity, our net worth, or our physical allure.\n\nSurah As-Sajdah takes us back to the silence of primordial creation:\n\n«Alladhī aḥsana kulla shay'in khalaqahu wa bada'a khalqa al-insāni min ṭīn...»\n\n'Who perfected everything which He created, and began the creation of man from clay.'\n\nYou are not an accidental collision of blind molecules in an indifferent universe.\n\nEvery curve of your anatomy, every beat of your heart, every faculty of hearing, sight, and feeling was crafted with intentional divine beauty.\n\nFrom humble earth and flowing water, Allah breathed of His spirit into you.\n\nWhen you remember where you came from, pride melts into humble gratitude, and your soul recognizes its sacred origin."}, {"timecode_display": "01:01 – 02:01", "start_time_sec": 61.62, "end_time_sec": 121.94, "title": "FORSAKING BEDS IN THE NIGHT", "visual": "File: `10_VIDEO/renders/Sunbeams_through_mosque_stone_ar…_20260910203025.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["While the rest of the world is lost in deep sleep, wrapped in warm blankets and dreams, a different kind of longing stirs in certain hearts:", "«Tatajāfā junūbuhum 'ani al-maḍāji'i yad'ūna rabbahum khawfan wa ṭama'an... wa mimmā razaqnāhum yunfiqūn.»", "'Their sides forsake their comfortable beds; they invoke their Lord in reverent awe and yearning hope, and from what We have provided them, they spend.'", "Notice the phrase: *Tatajāfā junūbuhum*. Their sides refuse to stay resting.", "It is not an unbearable burden; it is the magnetic pull of love.", "When you rise in the quiet hours of the night, when all the artificial noise of society is silenced, you enter an intimate sanctuary where nobody sees you except your Creator.", "In that quiet stillness, every whispered prayer reaches the throne of the Almighty without obstruction."], "full_text": "While the rest of the world is lost in deep sleep, wrapped in warm blankets and dreams, a different kind of longing stirs in certain hearts:\n\n«Tatajāfā junūbuhum 'ani al-maḍāji'i yad'ūna rabbahum khawfan wa ṭama'an... wa mimmā razaqnāhum yunfiqūn.»\n\n'Their sides forsake their comfortable beds; they invoke their Lord in reverent awe and yearning hope, and from what We have provided them, they spend.'\n\nNotice the phrase: *Tatajāfā junūbuhum*. Their sides refuse to stay resting.\n\nIt is not an unbearable burden; it is the magnetic pull of love.\n\nWhen you rise in the quiet hours of the night, when all the artificial noise of society is silenced, you enter an intimate sanctuary where nobody sees you except your Creator.\n\nIn that quiet stillness, every whispered prayer reaches the throne of the Almighty without obstruction."}, {"timecode_display": "02:01 – 03:02", "start_time_sec": 121.94, "end_time_sec": 182.29, "title": "DELIGHTS CONCEALED FOR THE EYES", "visual": "File: `10_VIDEO/renders/Open_Qur'an_on_desk_202609080935.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["What is the ultimate reward for those who worship Allah in secret?", "Surah As-Sajdah reveals one of the most breathtaking verses in the entire Book:", "«Fa-lā ta'lamu nafsun mā ukhfiya lahum min qurrati a'yunin jazā'an bimā kānū ya'malūn.»", "'And no soul knows what has been hidden for them of the comfort of the eyes as a reward for what they used to do.'", "Notice the divine reciprocity:", "Because you hid your good deeds from people's eyes in the dark of the night, Allah has hidden a reward for you that no human mind can conceive.", "Whatever worldly delight you gave up for Allah, He will replace it with eternal comfort that surpasses all imagination."], "full_text": "What is the ultimate reward for those who worship Allah in secret?\n\nSurah As-Sajdah reveals one of the most breathtaking verses in the entire Book:\n\n«Fa-lā ta'lamu nafsun mā ukhfiya lahum min qurrati a'yunin jazā'an bimā kānū ya'malūn.»\n\n'And no soul knows what has been hidden for them of the comfort of the eyes as a reward for what they used to do.'\n\nNotice the divine reciprocity:\n\nBecause you hid your good deeds from people's eyes in the dark of the night, Allah has hidden a reward for you that no human mind can conceive.\n\nWhatever worldly delight you gave up for Allah, He will replace it with eternal comfort that surpasses all imagination."}, {"timecode_display": "03:02 – 04:05", "start_time_sec": 182.29, "end_time_sec": 245.41, "title": "WATER DRIVEN TO BARREN EARTH", "visual": "File: `10_VIDEO/renders/EP02_SCENE03.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Do you ever look at your heart and feel as though it is parched, hard, and barren?", "Surah As-Sajdah commands us to observe the physical earth:", "«A-wa-lam yaraw annā nasūqu al-mā'a ilā al-arḍi al-juruzi fa-nukhriju bihi zar'an... a-fa-lā yubṣirūn?»", "'Have they not seen that We drive the clouds of water to the barren, parched earth, and bring forth thereby crops from which their livestock and they themselves eat? Will they not then see?'", "Look at the word: *Al-Arḍ al-juruz*. Land so thoroughly desiccated that not a single blade of grass survives.", "Yet Allah does not merely let rain fall; He *drives* the clouds with deliberate precision across mountain ranges to nourish that specific piece of forgotten soil.", "The God who navigates rain across continents to soften parched stone can surely navigate grace to soften your heart.", "Never despair of His revival."], "full_text": "Do you ever look at your heart and feel as though it is parched, hard, and barren?\n\nSurah As-Sajdah commands us to observe the physical earth:\n\n«A-wa-lam yaraw annā nasūqu al-mā'a ilā al-arḍi al-juruzi fa-nukhriju bihi zar'an... a-fa-lā yubṣirūn?»\n\n'Have they not seen that We drive the clouds of water to the barren, parched earth, and bring forth thereby crops from which their livestock and they themselves eat? Will they not then see?'\n\nLook at the word: *Al-Arḍ al-juruz*. Land so thoroughly desiccated that not a single blade of grass survives.\n\nYet Allah does not merely let rain fall; He *drives* the clouds with deliberate precision across mountain ranges to nourish that specific piece of forgotten soil.\n\nThe God who navigates rain across continents to soften parched stone can surely navigate grace to soften your heart.\n\nNever despair of His revival."}, {"timecode_display": "04:05 – 05:08", "start_time_sec": 245.41, "end_time_sec": 308.67, "title": "THE HONOUR OF PROSTRATION", "visual": "File: `10_VIDEO/renders/EP07_SCENE01.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Time flows like sand through the hourglass. Every hour that passes brings us closer to meeting our Maker.", "Who are the true believers when the signs of Allah are recited?", "«Innamā yu'minu bi-āyātinā alladhīna idhā dhukkirū bihā kharrū sujjadan wa sabbaḥū bi-ḥamdi rabbihim wa hum lā yastakbirūn.»", "'Only those truly believe in Our signs who, when they are reminded by them, fall down in prostration, and hymn the praise of their Lord, and they are not arrogant.'", "They do not argue. They do not debate out of pride. They fall down: *Kharrū sujjadā*.", "When your forehead touches the earth in sincere prostration, you are at the lowest physical point, yet you are at the closest spiritual station to your Lord.", "The forehead that bows to Allah is never enslaved by any worldly master.", "Come back to the Qur'an.", "Read it. Understand it. Live it."], "full_text": "Time flows like sand through the hourglass. Every hour that passes brings us closer to meeting our Maker.\n\nWho are the true believers when the signs of Allah are recited?\n\n«Innamā yu'minu bi-āyātinā alladhīna idhā dhukkirū bihā kharrū sujjadan wa sabbaḥū bi-ḥamdi rabbihim wa hum lā yastakbirūn.»\n\n'Only those truly believe in Our signs who, when they are reminded by them, fall down in prostration, and hymn the praise of their Lord, and they are not arrogant.'\n\nThey do not argue. They do not debate out of pride. They fall down: *Kharrū sujjadā*.\n\nWhen your forehead touches the earth in sincere prostration, you are at the lowest physical point, yet you are at the closest spiritual station to your Lord.\n\nThe forehead that bows to Allah is never enslaved by any worldly master.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."}]}, {"episode_number": 33, "season_number": 5, "season_name": "Season 5: Wisdom, Sheba & The Originator", "surah_number": 33, "surah_name": "Al-Ahzab", "title": "The Cosmic Trust", "surah_examined": "Surah Al-Ahzab", "duration_seconds": 319.08, "duration_display": "5:19", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP33-FULL-MASTER.mp4", "master_size_mb": 74.4, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP33-SHORT-001A.mp4", "short_size_mb": 15.6, "audio_url": "11_AUDIO/EP33_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP33_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-033.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:10", "start_time_sec": 0.0, "end_time_sec": 70.08, "title": "THE SIEGE & THE UNSEEN WIND", "visual": "File: `10_VIDEO/renders/EP05_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever felt surrounded?", "When financial worries, personal heartbreak, and external pressures converge from every direction until your chest constricts?", "In the Battle of the Trench, the believers were besieged by ten thousand allied warriors in freezing cold. Hearts reached the throats, and minds were overwhelmed with thoughts.", "Then Surah Al-Ahzab commands them to remember:", "«Yā ayyuhā alladhīna āmanū udhkurū ni'mata Allāhi 'alaykum idh jā'atkum junūdun fa-arsalnā 'alayhim rīḥan wa junūdan lam tarawhā...»", "'O you who have believed, remember the favor of Allah upon you when armies came against you, and We sent upon them a wind and soldiers you could not see.'", "Allah did not need a military armada to break the siege. He sent a single bitter gale that blew out their fires, overturned their tents, and scattered their resolve.", "Never underestimate the unseen armies of your Lord. When you feel powerless, divine help can arrive in the whisper of a breeze."], "full_text": "Have you ever felt surrounded?\n\nWhen financial worries, personal heartbreak, and external pressures converge from every direction until your chest constricts?\n\nIn the Battle of the Trench, the believers were besieged by ten thousand allied warriors in freezing cold. Hearts reached the throats, and minds were overwhelmed with thoughts.\n\nThen Surah Al-Ahzab commands them to remember:\n\n«Yā ayyuhā alladhīna āmanū udhkurū ni'mata Allāhi 'alaykum idh jā'atkum junūdun fa-arsalnā 'alayhim rīḥan wa junūdan lam tarawhā...»\n\n'O you who have believed, remember the favor of Allah upon you when armies came against you, and We sent upon them a wind and soldiers you could not see.'\n\nAllah did not need a military armada to break the siege. He sent a single bitter gale that blew out their fires, overturned their tents, and scattered their resolve.\n\nNever underestimate the unseen armies of your Lord. When you feel powerless, divine help can arrive in the whisper of a breeze."}, {"timecode_display": "01:10 – 02:17", "start_time_sec": 70.08, "end_time_sec": 137.31, "title": "THE ANCHOR OF THE PROPHETIC PARADIGM", "visual": "File: `10_VIDEO/renders/EP02_SCENE-04.mp4`", "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.", "paragraphs": ["In the darkest hour of the siege, cold and starving with stones tied to his stomach to suppress hunger, Prophet Muhammad ﷺ picked up the pickaxe and struck the rock, radiating optimism and certainty:", "«Laqad kāna lakum fī rasūli Allāhi uswatun ḥasanatun liman kāna yarjū Allāha wa al-yawma al-ākhira wa dhakara Allāha kathīrā.»", "'There has certainly been for you in the Messenger of Allah an excellent example for anyone whose hope is in Allah and the Last Day, and who remembers Allah often.'", "Notice the qualification:", "The prophetic model is not for the passive spectator. It is unlocked by two qualities: hoping in Allah and the Last Day, and remembering Allah often.", "When the storms of life hit you, do not search for answers in secular philosophies.", "Look at the Messenger who smiled through grief, who forgave his persecutors, and who stood firm when mountains trembled. He is the eternal compass for the stormy soul."], "full_text": "In the darkest hour of the siege, cold and starving with stones tied to his stomach to suppress hunger, Prophet Muhammad ﷺ picked up the pickaxe and struck the rock, radiating optimism and certainty:\n\n«Laqad kāna lakum fī rasūli Allāhi uswatun ḥasanatun liman kāna yarjū Allāha wa al-yawma al-ākhira wa dhakara Allāha kathīrā.»\n\n'There has certainly been for you in the Messenger of Allah an excellent example for anyone whose hope is in Allah and the Last Day, and who remembers Allah often.'\n\nNotice the qualification:\n\nThe prophetic model is not for the passive spectator. It is unlocked by two qualities: hoping in Allah and the Last Day, and remembering Allah often.\n\nWhen the storms of life hit you, do not search for answers in secular philosophies.\n\nLook at the Messenger who smiled through grief, who forgave his persecutors, and who stood firm when mountains trembled. He is the eternal compass for the stormy soul."}, {"timecode_display": "02:17 – 03:16", "start_time_sec": 137.31, "end_time_sec": 196.25, "title": "THE MEDICINE OF ABUNDANT REMEMBRANCE", "visual": "File: `10_VIDEO/renders/EP04_SCENE02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In a world that drowns our senses with notifications, endless news cycles, and commercial noise, our hearts become fractured and weary.", "Surah Al-Ahzab prescribes the singular antidote:", "«Yā ayyuhā alladhīna āmanū udhkurū Allāha dhikran kathīrā... wa sabbiḥūhu bukratan wa aṣīlā.»", "'O you who have believed, remember Allah with abundant remembrance, and glorify Him morning and afternoon.'", "Notice: Allah did not simply say 'remember.' He specified: *Dhikran kathīrā* — abundant, ceaseless remembrance.", "In the morning before the rush of the day begins; in the evening when the shadows lengthen.", "SubhanAllah. Alhamdulillah. La ilaha illa Allah. Allahu Akbar.", "When your tongue is moist with the praise of Allah, the chaos of the world cannot penetrate the quiet citadel of your heart."], "full_text": "In a world that drowns our senses with notifications, endless news cycles, and commercial noise, our hearts become fractured and weary.\n\nSurah Al-Ahzab prescribes the singular antidote:\n\n«Yā ayyuhā alladhīna āmanū udhkurū Allāha dhikran kathīrā... wa sabbiḥūhu bukratan wa aṣīlā.»\n\n'O you who have believed, remember Allah with abundant remembrance, and glorify Him morning and afternoon.'\n\nNotice: Allah did not simply say 'remember.' He specified: *Dhikran kathīrā* — abundant, ceaseless remembrance.\n\nIn the morning before the rush of the day begins; in the evening when the shadows lengthen.\n\nSubhanAllah. Alhamdulillah. La ilaha illa Allah. Allahu Akbar.\n\nWhen your tongue is moist with the praise of Allah, the chaos of the world cannot penetrate the quiet citadel of your heart."}, {"timecode_display": "03:16 – 04:17", "start_time_sec": 196.25, "end_time_sec": 257.96, "title": "THE SACRED COSMIC TRUST", "visual": "File: `10_VIDEO/renders/Ep21_scene02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Consider the staggering weight of human responsibility:", "«Innā 'araḍnā al-amānata 'alā as-samāwāti wa al-arḍi wa al-jibāli fa-abayna an yaḥmilnahā wa ashfaqna minhā wa ḥamalahā al-insān...»", "'Indeed, We offered the Trust to the heavens and the earth and the mountains, and they declined to bear it and feared it; but man undertook it.'", "Think of the colossal heavens with billions of burning galaxies. Think of the titanic granite mountain ranges that anchor tectonic plates.", "When the sacred trust of moral consciousness, free will, and spiritual accountability was presented to them, they shuddered and respectfully declined.", "Yet you, fragile human being made of clay, stepped forward to bear it.", "You were not created for petty pursuits. You carry a cosmic trust. Honour the dignity within your chest by living for what is noble and eternal."], "full_text": "Consider the staggering weight of human responsibility:\n\n«Innā 'araḍnā al-amānata 'alā as-samāwāti wa al-arḍi wa al-jibāli fa-abayna an yaḥmilnahā wa ashfaqna minhā wa ḥamalahā al-insān...»\n\n'Indeed, We offered the Trust to the heavens and the earth and the mountains, and they declined to bear it and feared it; but man undertook it.'\n\nThink of the colossal heavens with billions of burning galaxies. Think of the titanic granite mountain ranges that anchor tectonic plates.\n\nWhen the sacred trust of moral consciousness, free will, and spiritual accountability was presented to them, they shuddered and respectfully declined.\n\nYet you, fragile human being made of clay, stepped forward to bear it.\n\nYou were not created for petty pursuits. You carry a cosmic trust. Honour the dignity within your chest by living for what is noble and eternal."}, {"timecode_display": "04:17 – 05:20", "start_time_sec": 257.96, "end_time_sec": 320.37, "title": "THE ILLUMINATING LAMP", "visual": "File: `10_VIDEO/renders/EP02_SCENE01.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In the darkest passages of human history, humanity wandered through the fog of superstition, oppression, and despair.", "Then Allah sent an unquenchable beacon of light:", "«Yā ayyuhā an-nabiyyu innā arsalnāka shāhidan wa mubashshiran wa nadhīrā... wa dā'iyan ilā Allāhi bi-idhnihi wa sirājan munīrā.»", "'O Prophet, indeed We have sent you as a witness, a bearer of glad tidings, and a warner... and one who invites to Allah by His permission, and an illuminating lamp.'", "Whenever modern life feels cold and disorienting, draw near to his light.", "Follow his footsteps, open the Book he left behind, and find peace for your soul.", "Come back to the Qur'an.", "Read it. Understand it. Live it."], "full_text": "In the darkest passages of human history, humanity wandered through the fog of superstition, oppression, and despair.\n\nThen Allah sent an unquenchable beacon of light:\n\n«Yā ayyuhā an-nabiyyu innā arsalnāka shāhidan wa mubashshiran wa nadhīrā... wa dā'iyan ilā Allāhi bi-idhnihi wa sirājan munīrā.»\n\n'O Prophet, indeed We have sent you as a witness, a bearer of glad tidings, and a warner... and one who invites to Allah by His permission, and an illuminating lamp.'\n\nWhenever modern life feels cold and disorienting, draw near to his light.\n\nFollow his footsteps, open the Book he left behind, and find peace for your soul.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."}]}, {"episode_number": 34, "season_number": 5, "season_name": "Season 5: Wisdom, Sheba & The Originator", "surah_number": 34, "surah_name": "Saba", "title": "The Philosophy of Gratitude", "surah_examined": "Surah Saba", "duration_seconds": 316.96, "duration_display": "5:16", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP34-FULL-MASTER.mp4", "master_size_mb": 65.7, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP34-SHORT-001A.mp4", "short_size_mb": 16.0, "audio_url": "11_AUDIO/EP34_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP34_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-034.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:04", "start_time_sec": 0.0, "end_time_sec": 64.39, "title": "THE SYMPHONY OF PRAISE", "visual": "File: `10_VIDEO/renders/Birds_gliding_over_waterfall_20260910203353.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever listened to the silence of the mountains?", "We think stone is deaf and inert. But when Prophet Dawud raised his melodious voice in Psalms of glorification, the entire landscape answered:", "«Wa laqad ātaynā Dāwūda minnā faḍlā... yā jibālu awwibī ma'ahu wa aṭ-ṭayr... wa alannā lahu al-ḥadīd.»", "'And We certainly gave David bounty from Us. [We commanded], \"O mountains, repeat praises with him, and the birds as well.\" And We made pliable for him iron.'", "Notice: *Awwibī ma'ah*. Return to the praise of your Lord together.", "The titanic cliffs reverberated with glorification, and flocks of wild birds suspended their flight in mid-air to chant with him.", "And as Dawud softened his heart in worship, Allah softened cold, rigid iron in his hands like warm wax.", "When your heart softens in devotion to Allah, the hardest obstacles in your life will soften before you."], "full_text": "Have you ever listened to the silence of the mountains?\n\nWe think stone is deaf and inert. But when Prophet Dawud raised his melodious voice in Psalms of glorification, the entire landscape answered:\n\n«Wa laqad ātaynā Dāwūda minnā faḍlā... yā jibālu awwibī ma'ahu wa aṭ-ṭayr... wa alannā lahu al-ḥadīd.»\n\n'And We certainly gave David bounty from Us. [We commanded], \"O mountains, repeat praises with him, and the birds as well.\" And We made pliable for him iron.'\n\nNotice: *Awwibī ma'ah*. Return to the praise of your Lord together.\n\nThe titanic cliffs reverberated with glorification, and flocks of wild birds suspended their flight in mid-air to chant with him.\n\nAnd as Dawud softened his heart in worship, Allah softened cold, rigid iron in his hands like warm wax.\n\nWhen your heart softens in devotion to Allah, the hardest obstacles in your life will soften before you."}, {"timecode_display": "01:04 – 02:08", "start_time_sec": 64.39, "end_time_sec": 128.46, "title": "THE WINDS OF BLESSING & THE FOUNTAIN", "visual": "File: `10_VIDEO/renders/ep24_scene03.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["To his son Sulayman, Allah granted power that defied the limits of human technology:", "«Wa li-Sulaymāna ar-rīḥa ghuduwwuhā shahrun wa rawāḥuhā shahr... wa asalnā lahu 'ayna al-qiṭr...»", "'And to Solomon We subjected the wind — its morning course was a month's journey, and its evening course was a month's journey, and We made a fountain of molten copper flow for him.'", "Winds that could transport an empire's supplies across continents in hours. Molten copper gushing from the ground like water from a natural spring.", "Yet power was never Sulayman's god. Power was his servant for the worship of Allah.", "In the house of Dawud, power and prosperity did not produce arrogance; it produced deep, humble prostration:", "«I'malū āla Dāwūda shukrā... wa qalīlun min 'ibādiya ash-shakūr.»", "'Act with gratitude, O family of David! Yet few of My servants are truly grateful.'"], "full_text": "To his son Sulayman, Allah granted power that defied the limits of human technology:\n\n«Wa li-Sulaymāna ar-rīḥa ghuduwwuhā shahrun wa rawāḥuhā shahr... wa asalnā lahu 'ayna al-qiṭr...»\n\n'And to Solomon We subjected the wind — its morning course was a month's journey, and its evening course was a month's journey, and We made a fountain of molten copper flow for him.'\n\nWinds that could transport an empire's supplies across continents in hours. Molten copper gushing from the ground like water from a natural spring.\n\nYet power was never Sulayman's god. Power was his servant for the worship of Allah.\n\nIn the house of Dawud, power and prosperity did not produce arrogance; it produced deep, humble prostration:\n\n«I'malū āla Dāwūda shukrā... wa qalīlun min 'ibādiya ash-shakūr.»\n\n'Act with gratitude, O family of David! Yet few of My servants are truly grateful.'"}, {"timecode_display": "02:08 – 03:10", "start_time_sec": 128.46, "end_time_sec": 190.72, "title": "THE TWIN GARDENS OF SABA", "visual": "File: `10_VIDEO/renders/ep23_scene03.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In southern Arabia, the kingdom of Saba built a paradise on earth.", "Their magnificent civil engineers harnessed mountain runoffs behind the Great Dam of Ma'rib, creating lush, fragrant orchards stretching as far as the eye could see:", "«Laqad kāna li-Saba'in fī maskanihim āyah... jannatāni 'an yamīnin wa shimāl... kulū min rizqi rabbikum washkurū lah... baldatun ṭayyibatun wa Rabbun Ghafūr.»", "'There was for the people of Saba in their homeland a sign: two gardens on the right and on the left. [They were told], \"Eat of the provision of your Lord and be grateful to Him. A bountiful land and a Forgiving Lord.\"'", "A woman could walk beneath the canopies with an empty basket on her head, and within minutes, the basket would be filled with ripe fruit that fell on its own.", "They had security, abundance, and fertile soil.", "All Allah asked was a grateful heart."], "full_text": "In southern Arabia, the kingdom of Saba built a paradise on earth.\n\nTheir magnificent civil engineers harnessed mountain runoffs behind the Great Dam of Ma'rib, creating lush, fragrant orchards stretching as far as the eye could see:\n\n«Laqad kāna li-Saba'in fī maskanihim āyah... jannatāni 'an yamīnin wa shimāl... kulū min rizqi rabbikum washkurū lah... baldatun ṭayyibatun wa Rabbun Ghafūr.»\n\n'There was for the people of Saba in their homeland a sign: two gardens on the right and on the left. [They were told], \"Eat of the provision of your Lord and be grateful to Him. A bountiful land and a Forgiving Lord.\"'\n\nA woman could walk beneath the canopies with an empty basket on her head, and within minutes, the basket would be filled with ripe fruit that fell on its own.\n\nThey had security, abundance, and fertile soil.\n\nAll Allah asked was a grateful heart."}, {"timecode_display": "03:10 – 04:15", "start_time_sec": 190.72, "end_time_sec": 255.26, "title": "THE FLOOD OF THE BROKEN DAM", "visual": "File: `10_VIDEO/renders/Rain_falling_on_stone_basin_20260910203041.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["What happens when a civilization grows bored of peace and ungrateful for abundance?", "The people of Saba began to take their wealth for granted. They grew tired of easy journeys and prayed for hardship:", "«Fa-a'raḍū fa-arsalnā 'alayhim sayla al-'arim... wa baddalnāhum bi-jannatayhim jannatayni dhawātay ukulin khamṭin wa athlin wa shay'in min sidrin qalīl.»", "'But they turned away in ingratitude, so We unleashed upon them the flood of the dam, and We replaced their two lush gardens with two gardens of bitter fruit, thorny tamarisk, and sparse lote trees.'", "The mighty earthen walls of the Ma'rib dam cracked. A catastrophic torrent washed away centuries of agriculture in a single afternoon.", "The sweet fruit trees were replaced with bitter brambles.", "Blessings are like wild birds: if you tie them down with gratitude (*Shukr*), they stay. If you neglect them with entitlement, they fly away forever."], "full_text": "What happens when a civilization grows bored of peace and ungrateful for abundance?\n\nThe people of Saba began to take their wealth for granted. They grew tired of easy journeys and prayed for hardship:\n\n«Fa-a'raḍū fa-arsalnā 'alayhim sayla al-'arim... wa baddalnāhum bi-jannatayhim jannatayni dhawātay ukulin khamṭin wa athlin wa shay'in min sidrin qalīl.»\n\n'But they turned away in ingratitude, so We unleashed upon them the flood of the dam, and We replaced their two lush gardens with two gardens of bitter fruit, thorny tamarisk, and sparse lote trees.'\n\nThe mighty earthen walls of the Ma'rib dam cracked. A catastrophic torrent washed away centuries of agriculture in a single afternoon.\n\nThe sweet fruit trees were replaced with bitter brambles.\n\nBlessings are like wild birds: if you tie them down with gratitude (*Shukr*), they stay. If you neglect them with entitlement, they fly away forever."}, {"timecode_display": "04:15 – 05:18", "start_time_sec": 255.26, "end_time_sec": 318.21, "title": "THE GUARANTEED REPLACEMENT", "visual": "File: `10_VIDEO/renders/EP06_SCENE04.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Do not let fear of poverty restrain your generous hand.", "Surah Saba concludes with an eternal financial guarantee from the Owner of the universe:", "«Qul inna rabbī yabsuṭu ar-rizqa liman yashā'u min 'ibādihi wa yaqdiru lah... wa mā anfaqtum min shay'in fa-huwa yukhlifuh... wa Huwa Khayru ar-Rāziqīn.»", "'Say: Indeed, my Lord expands provision for whom He wills of His servants and restricts it. But whatever you spend of anything in His cause — He will replace it. And He is the best of providers.'", "Notice: *Fa-huwa yukhlifuh*. He will replace it. Not 'He might'—He *will*.", "Every dollar you give in charity, every meal shared with the hungry, every ounce of comfort given to an orphan, Allah repays tenfold in peace, health, and barakah.", "You cannot outgive the Creator of the cosmos.", "Come back to the Qur'an.", "Read it. Understand it. Live it."], "full_text": "Do not let fear of poverty restrain your generous hand.\n\nSurah Saba concludes with an eternal financial guarantee from the Owner of the universe:\n\n«Qul inna rabbī yabsuṭu ar-rizqa liman yashā'u min 'ibādihi wa yaqdiru lah... wa mā anfaqtum min shay'in fa-huwa yukhlifuh... wa Huwa Khayru ar-Rāziqīn.»\n\n'Say: Indeed, my Lord expands provision for whom He wills of His servants and restricts it. But whatever you spend of anything in His cause — He will replace it. And He is the best of providers.'\n\nNotice: *Fa-huwa yukhlifuh*. He will replace it. Not 'He might'—He *will*.\n\nEvery dollar you give in charity, every meal shared with the hungry, every ounce of comfort given to an orphan, Allah repays tenfold in peace, health, and barakah.\n\nYou cannot outgive the Creator of the cosmos.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."}]}, {"episode_number": 35, "season_number": 5, "season_name": "Season 5: Wisdom, Sheba & The Originator", "surah_number": 35, "surah_name": "Fatir", "title": "The Architecture of Creation", "surah_examined": "Surah Fatir", "duration_seconds": 369.37, "duration_display": "6:09", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP35-FULL-MASTER.mp4", "master_size_mb": 90.2, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP35-SHORT-001A.mp4", "short_size_mb": 9.7, "audio_url": "11_AUDIO/EP35_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP35_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-035.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:15", "start_time_sec": 0.0, "end_time_sec": 75.09, "title": "THE WINDS OF RESURRECTION", "visual": "File: `10_VIDEO/renders/EP04_SCENE04.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever looked at a barren, cracked field in late summer? The soil is chalky, dry, and brittle. It appears utterly, irreversibly dead.", "Yet Allah draws our attention to an invisible atmospheric miracle occurring every single day:", "«Wa Allāhu alladhī arsala ar-riyāḥa fa-tuthīru saḥāban fa-suqnāhu ilā baladin mayyitin fa-aḥyaynā bihi al-arḍa ba'da mawtihā... kadhālika an-nushūr.»", "'And it is Allah who sends the winds, and they stir the clouds, and We drive them to a dead land and give life thereby to the earth after its lifelessness. Thus is the resurrection.'", "Notice the sequence: invisible pressure differences create the wind. The wind lifts billions of tons of moisture into the atmosphere. The clouds are steered with pinpoint accuracy over parched territory.", "And when the droplets penetrate the dry crust, dormant seeds awaken, shoots pierce the darkness, and the earth bursts into verdant life.", "If Allah can resurrect a dead desert overnight with a single cloudburst, do you believe He cannot breathe life back into your tired, exhausted soul?"], "full_text": "Have you ever looked at a barren, cracked field in late summer? The soil is chalky, dry, and brittle. It appears utterly, irreversibly dead.\n\nYet Allah draws our attention to an invisible atmospheric miracle occurring every single day:\n\n«Wa Allāhu alladhī arsala ar-riyāḥa fa-tuthīru saḥāban fa-suqnāhu ilā baladin mayyitin fa-aḥyaynā bihi al-arḍa ba'da mawtihā... kadhālika an-nushūr.»\n\n'And it is Allah who sends the winds, and they stir the clouds, and We drive them to a dead land and give life thereby to the earth after its lifelessness. Thus is the resurrection.'\n\nNotice the sequence: invisible pressure differences create the wind. The wind lifts billions of tons of moisture into the atmosphere. The clouds are steered with pinpoint accuracy over parched territory.\n\nAnd when the droplets penetrate the dry crust, dormant seeds awaken, shoots pierce the darkness, and the earth bursts into verdant life.\n\nIf Allah can resurrect a dead desert overnight with a single cloudburst, do you believe He cannot breathe life back into your tired, exhausted soul?"}, {"timecode_display": "01:15 – 02:26", "start_time_sec": 75.09, "end_time_sec": 146.95, "title": "THE ASCENT OF PURE SPEECH", "visual": "File: `10_VIDEO/renders/EP04_SCENE03.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In a world where millions chase viral popularity, status, and recognition, Surah Fatir cuts straight to the reality of honor:", "«Man kāna yurīdu al-'izzata fa-lillāhi al-'izzatu jamī'ā... ilayhi yaṣ'adu al-kalimu aṭ-ṭayyibu wa al-'amalu aṣ-ṣāliḥu yarfa'uh.»", "'Whoever desires honor — then to Allah belongs all honor entirely. To Him ascends good speech, and righteous deed raises it.'", "Think about this celestial physics.", "Empty chatter, gossip, and arrogant boasts evaporate into the ether of this lower world. They have no spiritual weight.", "But when you whisper *SubhanAllah*, when you speak truth with kindness, when you utter words of peace and remembrance, those words possess lightness and ascent. They climb beyond the clouds.", "And what gives them the lift to rise to the Divine Presence? Your righteous deeds. Your actions are the wings that carry your prayers upward.", "Do not seek dignity from people who cannot create a fly. Seek dignity from the One to Whom every sincere word ascends."], "full_text": "In a world where millions chase viral popularity, status, and recognition, Surah Fatir cuts straight to the reality of honor:\n\n«Man kāna yurīdu al-'izzata fa-lillāhi al-'izzatu jamī'ā... ilayhi yaṣ'adu al-kalimu aṭ-ṭayyibu wa al-'amalu aṣ-ṣāliḥu yarfa'uh.»\n\n'Whoever desires honor — then to Allah belongs all honor entirely. To Him ascends good speech, and righteous deed raises it.'\n\nThink about this celestial physics.\n\nEmpty chatter, gossip, and arrogant boasts evaporate into the ether of this lower world. They have no spiritual weight.\n\nBut when you whisper *SubhanAllah*, when you speak truth with kindness, when you utter words of peace and remembrance, those words possess lightness and ascent. They climb beyond the clouds.\n\nAnd what gives them the lift to rise to the Divine Presence? Your righteous deeds. Your actions are the wings that carry your prayers upward.\n\nDo not seek dignity from people who cannot create a fly. Seek dignity from the One to Whom every sincere word ascends."}, {"timecode_display": "02:26 – 03:36", "start_time_sec": 146.95, "end_time_sec": 216.26, "title": "THE WISDOM OF CONTRASTING WATERS", "visual": "File: `10_VIDEO/renders/EP09_SCENE02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look at how the Creator distributes sustenance through diversity:", "«Wa mā yastawī al-baḥrāni... hādhā 'adhbun furātun sā'ighun sharābuhu wa hādhā milḥun ujāj... wa min kullin ta'kulūna laḥman ṭariyyan wa tastakhrijūna ḥilyatan talbasūnahā...»", "'And not alike are the two bodies of water. One is fresh and sweet, pleasant to drink, and one is salty and bitter. And from each you eat tender meat and extract ornaments which you wear.'", "One is crystal freshwater that quenches your thirst. The other is bitter brine that would burn your throat if you drank it.", "Yet both are vital. Both carry ships. Both nourish marine ecosystems. From both you harvest fresh fish, and from both you draw out pearls and coral.", "Life is composed of these two contrasting waters: sweet seasons of ease, and salty seasons of hardship.", "Do not resent the salty seasons. They cultivate inner resilience, produce spiritual gems, and make you appreciate the sweet springs of Allah's mercy."], "full_text": "Look at how the Creator distributes sustenance through diversity:\n\n«Wa mā yastawī al-baḥrāni... hādhā 'adhbun furātun sā'ighun sharābuhu wa hādhā milḥun ujāj... wa min kullin ta'kulūna laḥman ṭariyyan wa tastakhrijūna ḥilyatan talbasūnahā...»\n\n'And not alike are the two bodies of water. One is fresh and sweet, pleasant to drink, and one is salty and bitter. And from each you eat tender meat and extract ornaments which you wear.'\n\nOne is crystal freshwater that quenches your thirst. The other is bitter brine that would burn your throat if you drank it.\n\nYet both are vital. Both carry ships. Both nourish marine ecosystems. From both you harvest fresh fish, and from both you draw out pearls and coral.\n\nLife is composed of these two contrasting waters: sweet seasons of ease, and salty seasons of hardship.\n\nDo not resent the salty seasons. They cultivate inner resilience, produce spiritual gems, and make you appreciate the sweet springs of Allah's mercy."}, {"timecode_display": "03:36 – 04:52", "start_time_sec": 216.26, "end_time_sec": 292.14, "title": "THE MULTICOLORED MOUNTAINS & REVERENT HEARTS", "visual": "File: `10_VIDEO/renders/ep22_scene03.mp4`", "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.", "paragraphs": ["Walk through the mountain ranges of the earth, and you will see geological wonders that declare infinite deliberate design:", "«A-lam tara anna Allāha anzala min as-samā'i mā'an... wa min al-jibāli judadun bīḍun wa ḥumrun mukhtalifun alwānuhā wa gharābību sūd... innamā yakhshā Allāha min 'ibādihi al-'ulamā'...»", "'Do you not see that Allah sends down water from the sky?... And in the mountains are tracts, white and red of varying shades and intensely black... Only those fear Allah, from among His servants, who have knowledge.'", "Granite, quartz, volcanic basalt, crimson shale — layered over millions of years with breathtaking symmetry.", "And right after describing this natural geology, the Qur'an gives a profound psychological principle:", "True awe of Allah — *Khashyah* — is not born of ignorant superstition. It is born of knowledge and observation.", "The more deeply an astronomer looks into galaxies, the more an anatomist studies the human eye, the more a botanist marvels at cellular respiration, the more their knees tremble before the majesty of the Originator."], "full_text": "Walk through the mountain ranges of the earth, and you will see geological wonders that declare infinite deliberate design:\n\n«A-lam tara anna Allāha anzala min as-samā'i mā'an... wa min al-jibāli judadun bīḍun wa ḥumrun mukhtalifun alwānuhā wa gharābību sūd... innamā yakhshā Allāha min 'ibādihi al-'ulamā'...»\n\n'Do you not see that Allah sends down water from the sky?... And in the mountains are tracts, white and red of varying shades and intensely black... Only those fear Allah, from among His servants, who have knowledge.'\n\nGranite, quartz, volcanic basalt, crimson shale — layered over millions of years with breathtaking symmetry.\n\nAnd right after describing this natural geology, the Qur'an gives a profound psychological principle:\n\nTrue awe of Allah — *Khashyah* — is not born of ignorant superstition. It is born of knowledge and observation.\n\nThe more deeply an astronomer looks into galaxies, the more an anatomist studies the human eye, the more a botanist marvels at cellular respiration, the more their knees tremble before the majesty of the Originator."}, {"timecode_display": "04:52 – 06:09", "start_time_sec": 292.14, "end_time_sec": 369.38, "title": "THE FINAL ABODE WHERE FATIGUE CEASES", "visual": "File: `10_VIDEO/renders/EP07_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Every human being in this world carries exhaustion. Physical fatigue, emotional grief, mental burnout.", "This world was never designed to be the place of final rest. It is a corridor of trials.", "Listen to the greeting of the believers when they step through the gates of the eternal garden:", "«Wa qālū al-ḥamdu lillāhi alladhī adh-haba 'annā al-ḥazan... inna Rabbanā la-Ghafūrun Shakūr... alladhī aḥallanā dāra al-muqāmati min faḍlihi... lā yamassunā fīhā naṣabun wa lā yamassunā fīhā lughūb.»", "'And they will say: \"Praise to Allah, who has removed from us all sorrow. Indeed, our Lord is Forgiving and Appreciative — He who has settled us in the home of duration out of His bounty. There touches us not therein any fatigue, nor touches us therein any weariness.\"'", "Notice the two words: *Naṣab* — physical exhaustion of the body. And *Lughūb* — mental and spiritual weariness of the mind.", "Both will be extinguished forever.", "Until that day comes, endure with patience, let your tongue rise in praise, and return to the Qur'an.", "Read. Reflect. Return."], "full_text": "Every human being in this world carries exhaustion. Physical fatigue, emotional grief, mental burnout.\n\nThis world was never designed to be the place of final rest. It is a corridor of trials.\n\nListen to the greeting of the believers when they step through the gates of the eternal garden:\n\n«Wa qālū al-ḥamdu lillāhi alladhī adh-haba 'annā al-ḥazan... inna Rabbanā la-Ghafūrun Shakūr... alladhī aḥallanā dāra al-muqāmati min faḍlihi... lā yamassunā fīhā naṣabun wa lā yamassunā fīhā lughūb.»\n\n'And they will say: \"Praise to Allah, who has removed from us all sorrow. Indeed, our Lord is Forgiving and Appreciative — He who has settled us in the home of duration out of His bounty. There touches us not therein any fatigue, nor touches us therein any weariness.\"'\n\nNotice the two words: *Naṣab* — physical exhaustion of the body. And *Lughūb* — mental and spiritual weariness of the mind.\n\nBoth will be extinguished forever.\n\nUntil that day comes, endure with patience, let your tongue rise in praise, and return to the Qur'an.\n\nRead. Reflect. Return."}]}, {"episode_number": 36, "season_number": 6, "season_name": "Season 6: Resurrection Pulse & Divine Grace", "surah_number": 36, "surah_name": "Ya-Sin", "title": "The Pulse of Resurrection", "surah_examined": "Surah Ya-Sin", "duration_seconds": 289.46, "duration_display": "4:49", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP36-FULL-MASTER.mp4", "master_size_mb": 84.4, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP36-SHORT-001A.mp4", "short_size_mb": 17.0, "audio_url": "11_AUDIO/EP36_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP36_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-036.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 00:57", "start_time_sec": 0.0, "end_time_sec": 57.24, "title": "THE REVIVAL OF DEAD LAND", "visual": "File: `10_VIDEO/renders/EP06_SCENE01.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever wondered why Allah calls the physical earth to witness our resurrection? Every winter, billions of acres of soil lie lifeless, frozen, and completely barren.", "Yet Allah points to it as an undeniable, recurring demonstration:", "«Wa āyatun lahumu al-arḍu al-maytatu aḥyaynāhā wa akhrajnā minhā ḥabban fa-minhu ya'kulūn.»", "'And a sign for them is the dead earth. We have given it life and brought forth from it grain, and from it they eat.'", "From cold, dead dust emerges wheat, barley, sweet grapes, and golden dates.", "The Creator who transforms lifeless dirt into nourishing bread every harvest season will have no difficulty assembling your bones when the Trumpet sounds.", "Your resurrection is not an improbable fantasy; it is an annual reality written upon the soil."], "full_text": "Have you ever wondered why Allah calls the physical earth to witness our resurrection? Every winter, billions of acres of soil lie lifeless, frozen, and completely barren.\n\nYet Allah points to it as an undeniable, recurring demonstration:\n\n«Wa āyatun lahumu al-arḍu al-maytatu aḥyaynāhā wa akhrajnā minhā ḥabban fa-minhu ya'kulūn.»\n\n'And a sign for them is the dead earth. We have given it life and brought forth from it grain, and from it they eat.'\n\nFrom cold, dead dust emerges wheat, barley, sweet grapes, and golden dates.\n\nThe Creator who transforms lifeless dirt into nourishing bread every harvest season will have no difficulty assembling your bones when the Trumpet sounds.\n\nYour resurrection is not an improbable fantasy; it is an annual reality written upon the soil."}, {"timecode_display": "00:57 – 01:51", "start_time_sec": 57.24, "end_time_sec": 111.48, "title": "THE SYMMETRY OF CREATED PAIRS", "visual": "File: `10_VIDEO/renders/ep23_scene04.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look closely into nature, and you will find an astonishing mathematical harmony:", "«Subḥāna alladhī khalaqa al-azwāja kullahā mimmā tunbitu al-arḍu wa min anfusihim wa mimmā lā ya'lamūn.»", "'Exalted is He who created all pairs — from what the earth grows and from themselves and from that which they do not know.'", "Positive and negative charges. DNA double helixes. Male and female botanic species. Matter and antimatter.", "Everything in the universe is created in pairs, needing its counterpart to function.", "Everything, that is, except the Creator Himself. Allah is *Al-Ahad* — the One, Unique, and Absolute.", "In recognizing that everything created is incomplete and paired, our hearts realize that only Allah is Self-Sufficient."], "full_text": "Look closely into nature, and you will find an astonishing mathematical harmony:\n\n«Subḥāna alladhī khalaqa al-azwāja kullahā mimmā tunbitu al-arḍu wa min anfusihim wa mimmā lā ya'lamūn.»\n\n'Exalted is He who created all pairs — from what the earth grows and from themselves and from that which they do not know.'\n\nPositive and negative charges. DNA double helixes. Male and female botanic species. Matter and antimatter.\n\nEverything in the universe is created in pairs, needing its counterpart to function.\n\nEverything, that is, except the Creator Himself. Allah is *Al-Ahad* — the One, Unique, and Absolute.\n\nIn recognizing that everything created is incomplete and paired, our hearts realize that only Allah is Self-Sufficient."}, {"timecode_display": "01:51 – 02:49", "start_time_sec": 111.48, "end_time_sec": 169.9, "title": "THE APPOINTED SOLAR COURSE", "visual": "File: `10_VIDEO/renders/EP09_SCENE01.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Lift your eyes beyond the earth to the clockwork of the cosmos:", "«Wash-shamsu tajrī li-mustaqarrin lahā... dhālika taqdīru al-'Azīzi al-'Alīm.»", "'And the sun runs on course toward its stopping point. That is the determination of the Exalted in Might, the Knowing.'", "The ancient world thought the sun was stationary, or that it was a capricious deity wandering across the sky.", "The Qur'an announced fourteen centuries ago that the sun is traveling — *tajrī* — racing at nearly five hundred thousand miles per hour through the Milky Way toward its calculated destination.", "Not a single second out of sync. Not a millimeter off course.", "If the Almighty regulates the flight of a star a million times larger than Earth with such flawless precision, will He abandon the events of your life to random chaos?"], "full_text": "Lift your eyes beyond the earth to the clockwork of the cosmos:\n\n«Wash-shamsu tajrī li-mustaqarrin lahā... dhālika taqdīru al-'Azīzi al-'Alīm.»\n\n'And the sun runs on course toward its stopping point. That is the determination of the Exalted in Might, the Knowing.'\n\nThe ancient world thought the sun was stationary, or that it was a capricious deity wandering across the sky.\n\nThe Qur'an announced fourteen centuries ago that the sun is traveling — *tajrī* — racing at nearly five hundred thousand miles per hour through the Milky Way toward its calculated destination.\n\nNot a single second out of sync. Not a millimeter off course.\n\nIf the Almighty regulates the flight of a star a million times larger than Earth with such flawless precision, will He abandon the events of your life to random chaos?"}, {"timecode_display": "02:49 – 03:43", "start_time_sec": 169.9, "end_time_sec": 223.41, "title": "THE SHIPS OF HUMAN CONTINUITY", "visual": "File: `10_VIDEO/renders/ep22_scene01.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Reflect on how civilization survived the ancient deluges of history:", "«Wa āyatun lahum annā ḥamalnā dhurriyyatahum fī al-fulki al-mashḥūn... wa khalaqnā lahum min mithlihi mā yarkabūn.»", "'And a sign for them is that We carried their forefathers in the laden ship... and We created for them from the like of it that which they ride.'", "When water covered the highest peaks, Allah preserved the human race inside an ark made of rough timber and nails.", "And today, gigantic iron vessels float across the oceans defying gravity, solely because Allah placed physical laws of buoyancy in the water.", "Whenever you travel, whenever you embark on a journey across land, sea, or air, remember that your safety is sustained entirely by His mercy."], "full_text": "Reflect on how civilization survived the ancient deluges of history:\n\n«Wa āyatun lahum annā ḥamalnā dhurriyyatahum fī al-fulki al-mashḥūn... wa khalaqnā lahum min mithlihi mā yarkabūn.»\n\n'And a sign for them is that We carried their forefathers in the laden ship... and We created for them from the like of it that which they ride.'\n\nWhen water covered the highest peaks, Allah preserved the human race inside an ark made of rough timber and nails.\n\nAnd today, gigantic iron vessels float across the oceans defying gravity, solely because Allah placed physical laws of buoyancy in the water.\n\nWhenever you travel, whenever you embark on a journey across land, sea, or air, remember that your safety is sustained entirely by His mercy."}, {"timecode_display": "03:43 – 04:49", "start_time_sec": 223.41, "end_time_sec": 289.47, "title": "THE SOVEREIGN DECREE OF KUN", "visual": "File: `10_VIDEO/renders/ep21_scene05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["When human beings face monumental difficulties, they exhaust energy, money, and time trying to manufacture solutions.", "Surah Ya-Sin reminds us of the ease with which the Lord of the worlds governs reality:", "«Innamā amruhū idhā arāda shay'an an yaqūla lahū Kun fa-yakūn... Fa-subḥāna alladhī bi-yadihi malakūtu kulli shay'in wa ilayhi turja'ūn.»", "'His command is only when He intends a thing that He says to it, \"Be,\" and it is. So exalted is He in whose hand is the realm of all things, and to Him you will be returned.'", "Between non-existence and existence is a single word: *Kun*.", "When you feel that your illness is incurable, your grief is unmanageable, or your debts are insurmountable, remember *Kun*.", "For the Creator of the heavens and earth, turning your life around requires no effort at all.", "Turn your face to Him. Trust His decree. And return to the Qur'an.", "Read. Reflect. Return."], "full_text": "When human beings face monumental difficulties, they exhaust energy, money, and time trying to manufacture solutions.\n\nSurah Ya-Sin reminds us of the ease with which the Lord of the worlds governs reality:\n\n«Innamā amruhū idhā arāda shay'an an yaqūla lahū Kun fa-yakūn... Fa-subḥāna alladhī bi-yadihi malakūtu kulli shay'in wa ilayhi turja'ūn.»\n\n'His command is only when He intends a thing that He says to it, \"Be,\" and it is. So exalted is He in whose hand is the realm of all things, and to Him you will be returned.'\n\nBetween non-existence and existence is a single word: *Kun*.\n\nWhen you feel that your illness is incurable, your grief is unmanageable, or your debts are insurmountable, remember *Kun*.\n\nFor the Creator of the heavens and earth, turning your life around requires no effort at all.\n\nTurn your face to Him. Trust His decree. And return to the Qur'an.\n\nRead. Reflect. Return."}]}, {"episode_number": 37, "season_number": 6, "season_name": "Season 6: Resurrection Pulse & Divine Grace", "surah_number": 37, "surah_name": "As-Saffat", "title": "Those Ranked in Rows", "surah_examined": "Surah As-Saffat", "duration_seconds": 332.92, "duration_display": "5:32", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP37-FULL-MASTER.mp4", "master_size_mb": 69.9, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP37-SHORT-001A.mp4", "short_size_mb": 8.5, "audio_url": "11_AUDIO/EP37_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP37_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-037.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:03", "start_time_sec": 0.0, "end_time_sec": 63.17, "title": "THE COSMIC RANKS OF DISCIPLINE", "visual": "File: `10_VIDEO/renders/EP02_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In a world of scattered thoughts, endless distractions, and chaotic desires, how does the cosmos worship its Lord?", "Surah As-Saffat opens with an oath of staggering majesty:", "«Waṣ-ṣāffāti ṣaffā... Faz-zājirāti zajrā... Fat-tāliyāti dhikrā.»", "'By those angels lined up in ranks, and those who drive the clouds, and those who recite the message.'", "The great companions described the angels standing before Allah without the slightest gap, without ego, and without hesitation.", "Their entire existence is order, purpose, and focused adoration.", "When we stand for our daily prayers, we are invited into that very same angelic symmetry: shoulder to shoulder, feet aligned, turning our hearts away from the world toward the One who created it.", "Spiritual power begins with discipline. When your outer posture aligns with reverence, your inner soul finds stillness."], "full_text": "In a world of scattered thoughts, endless distractions, and chaotic desires, how does the cosmos worship its Lord?\n\nSurah As-Saffat opens with an oath of staggering majesty:\n\n«Waṣ-ṣāffāti ṣaffā... Faz-zājirāti zajrā... Fat-tāliyāti dhikrā.»\n\n'By those angels lined up in ranks, and those who drive the clouds, and those who recite the message.'\n\nThe great companions described the angels standing before Allah without the slightest gap, without ego, and without hesitation.\n\nTheir entire existence is order, purpose, and focused adoration.\n\nWhen we stand for our daily prayers, we are invited into that very same angelic symmetry: shoulder to shoulder, feet aligned, turning our hearts away from the world toward the One who created it.\n\nSpiritual power begins with discipline. When your outer posture aligns with reverence, your inner soul finds stillness."}, {"timecode_display": "01:03 – 02:03", "start_time_sec": 63.17, "end_time_sec": 123.28, "title": "THE CELESTIAL ADORNMENT OF STARS", "visual": "File: `10_VIDEO/renders/Ep21_scene01.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look upward on a clear desert night. What appears to our eyes as delicate jewels is in reality a cosmic fortress:", "«Innā zayyannā as-samā'a ad-dunyā bi-zīnatin al-kawākib... Wa ḥifẓan min kulli shayṭānin mārid.»", "'Indeed, We have adorned the nearest heaven with an adornment of stars, and as protection against every rebellious devil.'", "Allah did not merely construct a functional universe; He made it breathtakingly beautiful.", "The stars serve two profound purposes: they beautify the ceiling of our earthly home, and they guard the sacred heavens against spiritual intrusion.", "Beauty and protection, grace and strength, design and defense — woven together into every corner of the sky.", "If the Almighty guards the celestial horizons against unseen corruption, will He not protect the sincere heart that seeks His refuge?"], "full_text": "Look upward on a clear desert night. What appears to our eyes as delicate jewels is in reality a cosmic fortress:\n\n«Innā zayyannā as-samā'a ad-dunyā bi-zīnatin al-kawākib... Wa ḥifẓan min kulli shayṭānin mārid.»\n\n'Indeed, We have adorned the nearest heaven with an adornment of stars, and as protection against every rebellious devil.'\n\nAllah did not merely construct a functional universe; He made it breathtakingly beautiful.\n\nThe stars serve two profound purposes: they beautify the ceiling of our earthly home, and they guard the sacred heavens against spiritual intrusion.\n\nBeauty and protection, grace and strength, design and defense — woven together into every corner of the sky.\n\nIf the Almighty guards the celestial horizons against unseen corruption, will He not protect the sincere heart that seeks His refuge?"}, {"timecode_display": "02:03 – 03:16", "start_time_sec": 123.28, "end_time_sec": 196.08, "title": "THE SUMMIT OF SURRENDER", "visual": "File: `10_VIDEO/renders/Mountain_pathway_winding_upward_…_202609080942.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["At the heart of Surah As-Saffat stands the most demanding test of love in human history:", "Ibrahim, an aged father who had prayed decades for a child, is shown in a vision that he must sacrifice his beloved son.", "Notice the gentle nobility of the dialogue:", "«Qāla yā bunayya innī arā fī al-manāmi annī adhbaḥuka fānẓur mādhā tarā... Qāla yā abati if'al mā tu'maru satajidunī in shā'a Allāhu mina aṣ-ṣābirīn.»", "'He said, \"O my son, indeed I have seen in a dream that I must sacrifice you, so look what you think.\" He said, \"O my father, do as you are commanded. You will find me, if Allah wills, of the steadfast.\"'", "Neither rebellion nor panic. Both father and son surrendered completely to the decree of their Lord.", "And when their foreheads touched the ground in submission, the command was lifted, a magnificent ransom was provided, and their legacy was immortalized forever.", "True faith does not demand that you understand every hardship; it demands that you trust the One who guided you through it."], "full_text": "At the heart of Surah As-Saffat stands the most demanding test of love in human history:\n\nIbrahim, an aged father who had prayed decades for a child, is shown in a vision that he must sacrifice his beloved son.\n\nNotice the gentle nobility of the dialogue:\n\n«Qāla yā bunayya innī arā fī al-manāmi annī adhbaḥuka fānẓur mādhā tarā... Qāla yā abati if'al mā tu'maru satajidunī in shā'a Allāhu mina aṣ-ṣābirīn.»\n\n'He said, \"O my son, indeed I have seen in a dream that I must sacrifice you, so look what you think.\" He said, \"O my father, do as you are commanded. You will find me, if Allah wills, of the steadfast.\"'\n\nNeither rebellion nor panic. Both father and son surrendered completely to the decree of their Lord.\n\nAnd when their foreheads touched the ground in submission, the command was lifted, a magnificent ransom was provided, and their legacy was immortalized forever.\n\nTrue faith does not demand that you understand every hardship; it demands that you trust the One who guided you through it."}, {"timecode_display": "03:16 – 04:27", "start_time_sec": 196.08, "end_time_sec": 267.68, "title": "THE RESCUE IN THE DARK SEA", "visual": "File: `10_VIDEO/renders/EP02_SCENE-04.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Consider the solitary prophet swallowed by the depths:", "Yunus, trapped in the three layers of darkness — the dark of night, the dark of the sea, and the dark of the belly of the whale.", "What opened the impossible door of his rescue?", "«Fa-lawlā annahū kāna mina al-musabbiḥīn... La-labitha fī baṭnihī ilā yawmi yub'athūn.»", "'And had he not been of those who glorify Allah, he would have remained inside its belly until the Day they are resurrected.'", "Notice that crucial verse: it was not merely the prayer he made inside the whale; it was the habit of remembrance he had built during days of ease.", "His reservoir of sincere glorification in light rescued him when the darkness fell.", "Allah commanded the whale to cast him gently onto the bare shore, and caused a sheltering gourd plant to grow over his weakened body.", "Build your remembrance of Allah today, in your seasons of health and comfort, so that when life plunges you into unforeseen depths, your soul knows the way home."], "full_text": "Consider the solitary prophet swallowed by the depths:\n\nYunus, trapped in the three layers of darkness — the dark of night, the dark of the sea, and the dark of the belly of the whale.\n\nWhat opened the impossible door of his rescue?\n\n«Fa-lawlā annahū kāna mina al-musabbiḥīn... La-labitha fī baṭnihī ilā yawmi yub'athūn.»\n\n'And had he not been of those who glorify Allah, he would have remained inside its belly until the Day they are resurrected.'\n\nNotice that crucial verse: it was not merely the prayer he made inside the whale; it was the habit of remembrance he had built during days of ease.\n\nHis reservoir of sincere glorification in light rescued him when the darkness fell.\n\nAllah commanded the whale to cast him gently onto the bare shore, and caused a sheltering gourd plant to grow over his weakened body.\n\nBuild your remembrance of Allah today, in your seasons of health and comfort, so that when life plunges you into unforeseen depths, your soul knows the way home."}, {"timecode_display": "04:27 – 05:32", "start_time_sec": 267.68, "end_time_sec": 332.92, "title": "THE SOVEREIGN CLOSING DOXOLOGY", "visual": "File: `10_VIDEO/renders/EP04_SCENE02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Surah As-Saffat concludes with three verses that the Prophet, peace be upon him, taught us to recite at the end of every gathering:", "«Subḥāna Rabbika Rabbi al-'Izzati 'ammā yaṣifūn... Wa salāmun 'alā al-mursalīn... Wal-ḥamdu lillāhi Rabbi al-'ālamīn.»", "'Exalted is your Lord, the Lord of Might, above what they describe. And peace be upon the messengers. And praise to Allah, Lord of the worlds.'", "Human beings speak carelessly, attributing flaws, limitations, and falsehoods to their Creator.", "These verses clear away all human distortion: Allah is far above any defect that minds can invent.", "Peace envelopes all the noble messengers who faithfully transmitted the truth.", "And all ultimate gratitude belongs eternally to the Cherisher of all creation.", "Anchor your soul in that reality. Cleanse your tongue with His praise. And return to the Qur'an.", "Read. Reflect. Return."], "full_text": "Surah As-Saffat concludes with three verses that the Prophet, peace be upon him, taught us to recite at the end of every gathering:\n\n«Subḥāna Rabbika Rabbi al-'Izzati 'ammā yaṣifūn... Wa salāmun 'alā al-mursalīn... Wal-ḥamdu lillāhi Rabbi al-'ālamīn.»\n\n'Exalted is your Lord, the Lord of Might, above what they describe. And peace be upon the messengers. And praise to Allah, Lord of the worlds.'\n\nHuman beings speak carelessly, attributing flaws, limitations, and falsehoods to their Creator.\n\nThese verses clear away all human distortion: Allah is far above any defect that minds can invent.\n\nPeace envelopes all the noble messengers who faithfully transmitted the truth.\n\nAnd all ultimate gratitude belongs eternally to the Cherisher of all creation.\n\nAnchor your soul in that reality. Cleanse your tongue with His praise. And return to the Qur'an.\n\nRead. Reflect. Return."}]}, {"episode_number": 38, "season_number": 6, "season_name": "Season 6: Resurrection Pulse & Divine Grace", "surah_number": 38, "surah_name": "Sad", "title": "The Art of Returning", "surah_examined": "Surah Sad", "duration_seconds": 311.02, "duration_display": "5:11", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP38-FULL-MASTER.mp4", "master_size_mb": 68.3, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP38-SHORT-001A.mp4", "short_size_mb": 16.7, "audio_url": "11_AUDIO/EP38_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP38_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-038.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:07", "start_time_sec": 0.0, "end_time_sec": 67.48, "title": "THE MOUNTAIN CHOIRS OF DAWUD", "visual": "File: `10_VIDEO/renders/Birds_gliding_over_waterfall_20260910203353.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["What is true strength? In the language of the world, strength is physical force, conquest, and unbending pride.", "In the language of the Qur'an, Allah describes Prophet Dawud as *Dhal-Ayd* — a man of immense strength — and immediately reveals the secret of that power:", "«Innā sakhkharnā al-jibāla ma'ahū yusabbiḥna bil-'ashiyyi wal-ishrāq... Waṭ-ṭayra maḥshūrah... Kullun lahū awwāb.»", "'Indeed, We subjected the mountains to praise with him at evening and sunrise. And the birds were gathered; all to Him were ever returning.'", "When Dawud sang the praises of his Creator, the silent mountains resonated alongside his voice, and the birds of the air suspended their flight to join the chorus.", "Yet his crowning quality was that he was *Awwab* — a heart that perpetually returns in repentance.", "True strength is not measured by how hard you become. It is measured by how quickly your heart softens and turns back to Allah whenever you stumble."], "full_text": "What is true strength? In the language of the world, strength is physical force, conquest, and unbending pride.\n\nIn the language of the Qur'an, Allah describes Prophet Dawud as *Dhal-Ayd* — a man of immense strength — and immediately reveals the secret of that power:\n\n«Innā sakhkharnā al-jibāla ma'ahū yusabbiḥna bil-'ashiyyi wal-ishrāq... Waṭ-ṭayra maḥshūrah... Kullun lahū awwāb.»\n\n'Indeed, We subjected the mountains to praise with him at evening and sunrise. And the birds were gathered; all to Him were ever returning.'\n\nWhen Dawud sang the praises of his Creator, the silent mountains resonated alongside his voice, and the birds of the air suspended their flight to join the chorus.\n\nYet his crowning quality was that he was *Awwab* — a heart that perpetually returns in repentance.\n\nTrue strength is not measured by how hard you become. It is measured by how quickly your heart softens and turns back to Allah whenever you stumble."}, {"timecode_display": "01:07 – 02:16", "start_time_sec": 67.48, "end_time_sec": 136.53, "title": "THE SUNSET INSPECTION OF NOBLE STEEDS", "visual": "File: `10_VIDEO/renders/EP07_SCENE03.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Consider Dawud's son, Prophet Sulayman, a king gifted with unmatched dominion.", "At dusk, the finest thoroughbred horses were paraded before him:", "«Idh 'uriḍa 'alayhi bil-'ashiyyi aṣ-ṣāfinātu al-jiyād... Fa-qāla innī aḥbabtu ḥubba al-khayri 'an dhikri Rabbī ḥattā tawārat bil-ḥijāb.»", "'When there were exhibited before him in the afternoon noble steeds, he said, \"Indeed, I gave love to good things for the remembrance of my Lord,\" until they disappeared behind the veil of distance.'", "Sulayman loved these majestic creatures not for vanity or status, but as instruments for the remembrance and cause of his Lord.", "Whatever blessings fill your hands — your vehicle, your home, your career, your finances — ask yourself:", "Are they stepping stones that deepen your gratitude, or are they golden chains that distract you until the sun of your life sets?", "A heart of wisdom loves the blessing only because it reflects the Generosity of the Giver."], "full_text": "Consider Dawud's son, Prophet Sulayman, a king gifted with unmatched dominion.\n\nAt dusk, the finest thoroughbred horses were paraded before him:\n\n«Idh 'uriḍa 'alayhi bil-'ashiyyi aṣ-ṣāfinātu al-jiyād... Fa-qāla innī aḥbabtu ḥubba al-khayri 'an dhikri Rabbī ḥattā tawārat bil-ḥijāb.»\n\n'When there were exhibited before him in the afternoon noble steeds, he said, \"Indeed, I gave love to good things for the remembrance of my Lord,\" until they disappeared behind the veil of distance.'\n\nSulayman loved these majestic creatures not for vanity or status, but as instruments for the remembrance and cause of his Lord.\n\nWhatever blessings fill your hands — your vehicle, your home, your career, your finances — ask yourself:\n\nAre they stepping stones that deepen your gratitude, or are they golden chains that distract you until the sun of your life sets?\n\nA heart of wisdom loves the blessing only because it reflects the Generosity of the Giver."}, {"timecode_display": "02:16 – 03:15", "start_time_sec": 136.53, "end_time_sec": 195.65, "title": "THE HEALING SPRING OF AYYUB", "visual": "File: `10_VIDEO/renders/EP02_SCENE02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["And when life strips away health, wealth, and family, look at Prophet Ayyub.", "After years of relentless physical torment, his tongue never complained against his Lord. He simply whispered: *'Adversity has touched me, and You are the Most Merciful.'*", "And then came the divine relief:", "«Urkuḍ bi-rijlika... Hādhā mughtasalun bāridun wa sharāb.»", "'Strike the ground with your foot; this is a spring for a cool bath and a drink.'", "From the very soil beneath his aching feet, Allah caused a cool, miraculous spring to burst forth, healing him from the inside out and restoring his family twofold.", "When you feel crushed by grief or illness, do not surrender to despair.", "The One who commanded a healing river to gush from barren rock can cause relief to blossom in your life from places you never imagined."], "full_text": "And when life strips away health, wealth, and family, look at Prophet Ayyub.\n\nAfter years of relentless physical torment, his tongue never complained against his Lord. He simply whispered: *'Adversity has touched me, and You are the Most Merciful.'*\n\nAnd then came the divine relief:\n\n«Urkuḍ bi-rijlika... Hādhā mughtasalun bāridun wa sharāb.»\n\n'Strike the ground with your foot; this is a spring for a cool bath and a drink.'\n\nFrom the very soil beneath his aching feet, Allah caused a cool, miraculous spring to burst forth, healing him from the inside out and restoring his family twofold.\n\nWhen you feel crushed by grief or illness, do not surrender to despair.\n\nThe One who commanded a healing river to gush from barren rock can cause relief to blossom in your life from places you never imagined."}, {"timecode_display": "03:15 – 04:21", "start_time_sec": 195.65, "end_time_sec": 261.51, "title": "THE CLAY AND THE DIVINE BREATH", "visual": "File: `10_VIDEO/renders/ep22_scene05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Where did our journey begin? Surah Sad takes us back to the dawn of consciousness:", "«Idh qāla Rabbuka lil-malā'ikati innī khāliqun basharan min ṭīn... Fa-idhā sawwaytuhū wa nafakhtu fīhi min rūḥī fa-qa'ū lahū sājidīn.»", "'When your Lord said to the angels, \"Indeed, I am going to create a human being from clay. So when I have proportioned him and breathed into him of My soul, then fall down to him in prostration.\"'", "We are a union of humble earth and divine spirit.", "Our physical body comes from clay, returning inevitably to dust. But our soul is elevated by the breath of life given by the Creator.", "When Iblis looked at Adam, he saw only the mud, arrogantly declaring: *'I am better than him.'*", "Arrogance looks at outward form; humility recognizes the divine breath within.", "Whenever feelings of pride or superiority surface in your heart, remember: you are dust given life solely by His mercy."], "full_text": "Where did our journey begin? Surah Sad takes us back to the dawn of consciousness:\n\n«Idh qāla Rabbuka lil-malā'ikati innī khāliqun basharan min ṭīn... Fa-idhā sawwaytuhū wa nafakhtu fīhi min rūḥī fa-qa'ū lahū sājidīn.»\n\n'When your Lord said to the angels, \"Indeed, I am going to create a human being from clay. So when I have proportioned him and breathed into him of My soul, then fall down to him in prostration.\"'\n\nWe are a union of humble earth and divine spirit.\n\nOur physical body comes from clay, returning inevitably to dust. But our soul is elevated by the breath of life given by the Creator.\n\nWhen Iblis looked at Adam, he saw only the mud, arrogantly declaring: *'I am better than him.'*\n\nArrogance looks at outward form; humility recognizes the divine breath within.\n\nWhenever feelings of pride or superiority surface in your heart, remember: you are dust given life solely by His mercy."}, {"timecode_display": "04:21 – 05:11", "start_time_sec": 261.51, "end_time_sec": 311.02, "title": "THE UNIVERSAL REMINDER", "visual": "File: `10_VIDEO/renders/Open_Qur'an_on_desk_202609080935.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Surah Sad concludes with two verses that echo across all eras:", "«In huwa illā dhikrun lil-'ālamīn... Wa la-ta'lamunna naba'ahū ba'da ḥīn.»", "'It is not but a reminder to the worlds. And you will surely know its information after a time.'", "The Qur'an is not an ancient cultural artifact; it is an active, timeless reminder for every human soul.", "Whether in the palace of Sulayman, on the mountaintop of Dawud, or in the sickbed of Ayyub, the lesson remains unchanged:", "Those who humble themselves and return to Allah are never forgotten.", "Open its pages today. Let its verses soften your heart. And return to the Qur'an.", "Read. Reflect. Return."], "full_text": "Surah Sad concludes with two verses that echo across all eras:\n\n«In huwa illā dhikrun lil-'ālamīn... Wa la-ta'lamunna naba'ahū ba'da ḥīn.»\n\n'It is not but a reminder to the worlds. And you will surely know its information after a time.'\n\nThe Qur'an is not an ancient cultural artifact; it is an active, timeless reminder for every human soul.\n\nWhether in the palace of Sulayman, on the mountaintop of Dawud, or in the sickbed of Ayyub, the lesson remains unchanged:\n\nThose who humble themselves and return to Allah are never forgotten.\n\nOpen its pages today. Let its verses soften your heart. And return to the Qur'an.\n\nRead. Reflect. Return."}]}, {"episode_number": 39, "season_number": 6, "season_name": "Season 6: Resurrection Pulse & Divine Grace", "surah_number": 39, "surah_name": "Az-Zumar", "title": "The Thrill of Divine Hope", "surah_examined": "Surah Az-Zumar", "duration_seconds": 361.54, "duration_display": "6:01", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP39-FULL-MASTER.mp4", "master_size_mb": 80.9, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP39-SHORT-001A.mp4", "short_size_mb": 13.4, "audio_url": "11_AUDIO/EP39_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP39_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-039.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:14", "start_time_sec": 0.0, "end_time_sec": 74.98, "title": "THE SPHERICAL WINDING OF TIME", "visual": "File: `10_VIDEO/renders/EP05_SCENE04.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Have you ever contemplated the verb the Qur'an chooses to describe the planetary alternation of night and day?", "Fourteen centuries ago, when human cultures imagined the earth as flat or carried upon mythical beasts, Surah Az-Zumar made a stunning cosmological statement:", "«Yukawwiru al-layla 'alā an-nahāri wa yukawwiru an-nahāra 'alā al-layl... Wa sakhkhara ash-shamsa wal-qamar... Kullun yajrī li-ajalin musammā.»", "'He wraps the night over the day and wraps the day over the night, and has subjected the sun and the moon, each running for a specified term.'", "The Arabic verb *Yukawwiru* is derived from *Takweer* — the winding of a turban around a spherical head.", "It is a description of continuous, seamless, spherical wrapping. As the earth rotates, darkness coils smoothly over sunlight, and sunlight coils over darkness, with perpetual mathematical precision.", "The Lord who orchestrates the spinning of planetary spheres across silent space is the very same Lord who watches over every heartbeat of your life.", "Nothing in your existence is out of control."], "full_text": "Have you ever contemplated the verb the Qur'an chooses to describe the planetary alternation of night and day?\n\nFourteen centuries ago, when human cultures imagined the earth as flat or carried upon mythical beasts, Surah Az-Zumar made a stunning cosmological statement:\n\n«Yukawwiru al-layla 'alā an-nahāri wa yukawwiru an-nahāra 'alā al-layl... Wa sakhkhara ash-shamsa wal-qamar... Kullun yajrī li-ajalin musammā.»\n\n'He wraps the night over the day and wraps the day over the night, and has subjected the sun and the moon, each running for a specified term.'\n\nThe Arabic verb *Yukawwiru* is derived from *Takweer* — the winding of a turban around a spherical head.\n\nIt is a description of continuous, seamless, spherical wrapping. As the earth rotates, darkness coils smoothly over sunlight, and sunlight coils over darkness, with perpetual mathematical precision.\n\nThe Lord who orchestrates the spinning of planetary spheres across silent space is the very same Lord who watches over every heartbeat of your life.\n\nNothing in your existence is out of control."}, {"timecode_display": "01:14 – 02:31", "start_time_sec": 74.98, "end_time_sec": 151.02, "title": "THE UNMETERED REWARD OF PATIENCE", "visual": "File: `10_VIDEO/renders/EP02_SCENE03.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["In the economy of this world, every worker receives an exact, measured wage.", "Every hour worked yields a calculated return. But Surah Az-Zumar reveals a radical divine exception:", "«Qul yā 'ibādi alladhīna āmanū ittaqū Rabbakum... Lil-ladhīna aḥsanū fī hādhihi ad-dunyā ḥasanah... Innamā yuwaffā aṣ-ṣābirūna ajrahum bi-ghayri ḥisāb.»", "'Say, \"O My servants who have believed, fear your Lord. For those who do good in this world is good... Only the patient will be paid their reward without measure.\"'", "Notice those final three words: *Bi-ghayri hisab* — without ledger, without scales, without limit.", "On the Day of Reckoning, when righteous deeds like prayer, fasting, and charity are weighed upon precise scales, the people of enduring patience will have their rewards poured over them like torrential rain.", "When you endure hardship with dignified silence, when you hold your tongue during anger, and when you remain upright through bitter grief, know that your compensation is not being measured on mortal scales.", "Allah Himself is preparing your reward."], "full_text": "In the economy of this world, every worker receives an exact, measured wage.\n\nEvery hour worked yields a calculated return. But Surah Az-Zumar reveals a radical divine exception:\n\n«Qul yā 'ibādi alladhīna āmanū ittaqū Rabbakum... Lil-ladhīna aḥsanū fī hādhihi ad-dunyā ḥasanah... Innamā yuwaffā aṣ-ṣābirūna ajrahum bi-ghayri ḥisāb.»\n\n'Say, \"O My servants who have believed, fear your Lord. For those who do good in this world is good... Only the patient will be paid their reward without measure.\"'\n\nNotice those final three words: *Bi-ghayri hisab* — without ledger, without scales, without limit.\n\nOn the Day of Reckoning, when righteous deeds like prayer, fasting, and charity are weighed upon precise scales, the people of enduring patience will have their rewards poured over them like torrential rain.\n\nWhen you endure hardship with dignified silence, when you hold your tongue during anger, and when you remain upright through bitter grief, know that your compensation is not being measured on mortal scales.\n\nAllah Himself is preparing your reward."}, {"timecode_display": "02:31 – 03:36", "start_time_sec": 151.02, "end_time_sec": 216.59, "title": "SUBTERRANEAN SPRINGS & LIVING SOIL", "visual": "File: `10_VIDEO/renders/ep24_scene03.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look beneath the surface of the earth to witness how Allah preserves life:", "«A-lam tara anna Allāha anzala mina as-samā'i mā'an fa-salakahū yanābī'a fī al-arḍi thumma yukhriju bihī zar'an mukhtalifan alwānuh.»", "'Do you not see that Allah sends down rain from the sky and channels it as subterranean springs in the earth; then He brings forth by it crops of diverse colors?'", "Rain falls on distant mountains, yet it does not simply wash away and vanish.", "Allah engineers hidden subterranean channels — *yanabee'* — veins beneath the rock that filter, store, and transport water thousands of miles through the dark to burst forth as sweet springs in parched valleys.", "In the exact same way, Allah channels trials, experiences, and wisdom through the hidden recesses of your heart.", "What feels like dark, underground isolation today is being channeled by His wisdom to nourish the spiritual blossoms of your tomorrow."], "full_text": "Look beneath the surface of the earth to witness how Allah preserves life:\n\n«A-lam tara anna Allāha anzala mina as-samā'i mā'an fa-salakahū yanābī'a fī al-arḍi thumma yukhriju bihī zar'an mukhtalifan alwānuh.»\n\n'Do you not see that Allah sends down rain from the sky and channels it as subterranean springs in the earth; then He brings forth by it crops of diverse colors?'\n\nRain falls on distant mountains, yet it does not simply wash away and vanish.\n\nAllah engineers hidden subterranean channels — *yanabee'* — veins beneath the rock that filter, store, and transport water thousands of miles through the dark to burst forth as sweet springs in parched valleys.\n\nIn the exact same way, Allah channels trials, experiences, and wisdom through the hidden recesses of your heart.\n\nWhat feels like dark, underground isolation today is being channeled by His wisdom to nourish the spiritual blossoms of your tomorrow."}, {"timecode_display": "03:36 – 04:51", "start_time_sec": 216.59, "end_time_sec": 291.46, "title": "THE PHYSICAL RESPONSE TO REVELATION", "visual": "File: `10_VIDEO/renders/ep23_scene05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["How does a living soul respond to the speech of its Creator?", "Surah Az-Zumar provides a breathtaking, clinical description of how divine revelation affects human biology:", "«Allāhu nazzala aḥsana al-ḥadīthi kitāban mutashābihan mathāniya taqsha'irru minhu julūdu alladhīna yakhshawna Rabbahum thumma talīnu julūduhum wa qulūbuhum ilā dhikri Allāh.»", "'Allah has sent down the best statement: a consistent Book, repeating its warnings and reminders. The skins of those who fear their Lord shiver from it; then their skins and their hearts soften to the remembrance of Allah.'", "First comes the shiver: a profound reverent awe (*Khashyah*) that makes the skin prickle and the spine tremble before divine truth.", "And immediately following the awe comes comfort: the skin softens, the heart relaxes, and peace descends upon the spirit.", "A heart that never shivers before the warnings of the Qur'an is a heart that is calcifying.", "When you recite, do not rush through the letters. Read until your heart softens, and let the healing words permeate your soul."], "full_text": "How does a living soul respond to the speech of its Creator?\n\nSurah Az-Zumar provides a breathtaking, clinical description of how divine revelation affects human biology:\n\n«Allāhu nazzala aḥsana al-ḥadīthi kitāban mutashābihan mathāniya taqsha'irru minhu julūdu alladhīna yakhshawna Rabbahum thumma talīnu julūduhum wa qulūbuhum ilā dhikri Allāh.»\n\n'Allah has sent down the best statement: a consistent Book, repeating its warnings and reminders. The skins of those who fear their Lord shiver from it; then their skins and their hearts soften to the remembrance of Allah.'\n\nFirst comes the shiver: a profound reverent awe (*Khashyah*) that makes the skin prickle and the spine tremble before divine truth.\n\nAnd immediately following the awe comes comfort: the skin softens, the heart relaxes, and peace descends upon the spirit.\n\nA heart that never shivers before the warnings of the Qur'an is a heart that is calcifying.\n\nWhen you recite, do not rush through the letters. Read until your heart softens, and let the healing words permeate your soul."}, {"timecode_display": "04:51 – 06:01", "start_time_sec": 291.46, "end_time_sec": 361.54, "title": "THE THRILL OF DIVINE HOPE", "visual": "File: `10_VIDEO/renders/Sunbeams_through_mosque_stone_ar…_20260910203025.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["And then comes the verse that has rescued millions of broken souls throughout the centuries:", "«Qul yā 'ibādiya alladhīna asrafū 'alā anfusihim lā taqnaṭū min raḥmati Allāh... Inna Allāha yaghfiru adh-dhunūba jamī'ā... Innahū huwa al-Ghafūru ar-Raḥīm.»", "'Say, \"O My servants who have transgressed against themselves by sinning, do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.\"'", "Notice how Allah addresses the sinner: not as outcasts, not as enemies, but with overwhelming tenderness: *Yā 'ibādī* — 'O My servants.'", "No matter how far you have wandered. No matter how heavy the burden of guilt you carry. No matter how many times you have fallen into the same pit.", "Never despair of His mercy.", "Between you and complete forgiveness is a single sincere return.", "Lay down your burdens today. Step into His boundless mercy. And return to the Qur'an.", "Read. Reflect. Return."], "full_text": "And then comes the verse that has rescued millions of broken souls throughout the centuries:\n\n«Qul yā 'ibādiya alladhīna asrafū 'alā anfusihim lā taqnaṭū min raḥmati Allāh... Inna Allāha yaghfiru adh-dhunūba jamī'ā... Innahū huwa al-Ghafūru ar-Raḥīm.»\n\n'Say, \"O My servants who have transgressed against themselves by sinning, do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.\"'\n\nNotice how Allah addresses the sinner: not as outcasts, not as enemies, but with overwhelming tenderness: *Yā 'ibādī* — 'O My servants.'\n\nNo matter how far you have wandered. No matter how heavy the burden of guilt you carry. No matter how many times you have fallen into the same pit.\n\nNever despair of His mercy.\n\nBetween you and complete forgiveness is a single sincere return.\n\nLay down your burdens today. Step into His boundless mercy. And return to the Qur'an.\n\nRead. Reflect. Return."}]}, {"episode_number": 40, "season_number": 6, "season_name": "Season 6: Resurrection Pulse & Divine Grace", "surah_number": 40, "surah_name": "Ghafir", "title": "The Architecture of Divine Grace", "surah_examined": "Surah Ghafir", "duration_seconds": 368.29, "duration_display": "6:08", "master_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP40-FULL-MASTER.mp4", "master_size_mb": 78.5, "short_video_url": "10_VIDEO/renders/QURAN-COMEBACK-EP40-SHORT-001A.mp4", "short_size_mb": 11.7, "audio_url": "11_AUDIO/EP40_audio.mp3", "captions_vtt_url": "10_VIDEO/captions/EP40_subtitles.vtt", "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-040.md", "sections_count": 5, "deaf_accessible_transcript": [{"timecode_display": "00:00 – 01:07", "start_time_sec": 0.0, "end_time_sec": 67.34, "title": "THE FIVE SOVEREIGN ATTRIBUTES", "visual": "File: `10_VIDEO/renders/Rain_falling_on_stone_basin_20260910203041.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["How does the Almighty introduce Himself when opening the profound sequence of the Hawameem?", "Not with thunderous fury, but with five majestic names that establish the moral balance of existence:", "«Ghāfiri adh-dhanbi wa qābili at-tawbi shadīdi al-'iqābi dhī aṭ-ṭawl... Lā ilāha illā Huwa... Ilayhi al-maṣīr.»", "'The Forgiver of sin, the Accepter of repentance, severe in punishment, owner of abundance. There is no deity except Him; to Him is the final destination.'", "Notice the divine sequence. Forgiveness precedes punishment.", "He is *Ghafir adh-dhanb* — the One who covers and dissolves the individual transgression. And He is *Qabil at-tawb* — the One who actively welcomes the returning heart.", "Like pristine rain continuously washing the surface of an ancient stone basin, His grace washes away every trace of past regret the moment you turn toward Him with a sincere heart.", "No burden is too heavy for His mercy to lift."], "full_text": "How does the Almighty introduce Himself when opening the profound sequence of the Hawameem?\n\nNot with thunderous fury, but with five majestic names that establish the moral balance of existence:\n\n«Ghāfiri adh-dhanbi wa qābili at-tawbi shadīdi al-'iqābi dhī aṭ-ṭawl... Lā ilāha illā Huwa... Ilayhi al-maṣīr.»\n\n'The Forgiver of sin, the Accepter of repentance, severe in punishment, owner of abundance. There is no deity except Him; to Him is the final destination.'\n\nNotice the divine sequence. Forgiveness precedes punishment.\n\nHe is *Ghafir adh-dhanb* — the One who covers and dissolves the individual transgression. And He is *Qabil at-tawb* — the One who actively welcomes the returning heart.\n\nLike pristine rain continuously washing the surface of an ancient stone basin, His grace washes away every trace of past regret the moment you turn toward Him with a sincere heart.\n\nNo burden is too heavy for His mercy to lift."}, {"timecode_display": "01:07 – 02:23", "start_time_sec": 67.34, "end_time_sec": 143.77, "title": "PROVISION FROM THE CELESTIAL VAULT", "visual": "File: `10_VIDEO/renders/Ep21_scene02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Look upward into the boundless heavens. Where does the nourishment of your life truly originate?", "Surah Ghafir draws our gaze beyond earthly mechanisms to the ultimate Source:", "«Huwa alladhī yurīkum āyātihi wa yunazzilu lakum mina as-samā'i rizqā... Wa mā yatadhakkaru illā man yunīb.»", "'It is He who shows you His signs and sends down to you from the sky provision, and none remembers except him who turns back in repentance.'", "Notice how the Qur'an describes it: He sends down *rizq* — provision — straight from the sky.", "Rain descends as pure water, yet through soil it transforms into bread, fruit, oil, and medicine.", "Every drop of moisture that sustains your breath began high in the atmosphere by divine decree.", "And yet, the ayah concludes with a profound psychological truth: only those who possess an *inabah* — an inclination to constantly return to Allah — can truly recognize this reality.", "When you look at your daily sustenance, do not see merely the market or the harvest.", "See the hand of your Creator showering you with grace."], "full_text": "Look upward into the boundless heavens. Where does the nourishment of your life truly originate?\n\nSurah Ghafir draws our gaze beyond earthly mechanisms to the ultimate Source:\n\n«Huwa alladhī yurīkum āyātihi wa yunazzilu lakum mina as-samā'i rizqā... Wa mā yatadhakkaru illā man yunīb.»\n\n'It is He who shows you His signs and sends down to you from the sky provision, and none remembers except him who turns back in repentance.'\n\nNotice how the Qur'an describes it: He sends down *rizq* — provision — straight from the sky.\n\nRain descends as pure water, yet through soil it transforms into bread, fruit, oil, and medicine.\n\nEvery drop of moisture that sustains your breath began high in the atmosphere by divine decree.\n\nAnd yet, the ayah concludes with a profound psychological truth: only those who possess an *inabah* — an inclination to constantly return to Allah — can truly recognize this reality.\n\nWhen you look at your daily sustenance, do not see merely the market or the harvest.\n\nSee the hand of your Creator showering you with grace."}, {"timecode_display": "02:23 – 03:34", "start_time_sec": 143.77, "end_time_sec": 214.94, "title": "THE DECEITFUL GLANCE & THE CONCEALED CHEST", "visual": "File: `10_VIDEO/renders/ep23_scene02.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Human courts can only judge actions that are visible to cameras and witnesses.", "They cannot see inside the mind, nor can they measure the intent of a wandering thought. But listen to how Surah Ghafir describes the omniscience of Allah:", "«Ya'lamu khā'inata al-a'yuni wa mā tukhfī aṣ-ṣudūr.»", "'He knows the deceitful glance of the eyes and all that the chests conceal.'", "Allah knows the microsecond of that glance.", "He knows the jealousy you fought down, the silent pride you refused to speak, the unspoken prayer you whispered in the dark, and the secret sorrow you masked behind a polite smile.", "Nothing is hidden from Him.", "This absolute awareness is not meant to terrify you; it is meant to comfort you. The Lord who knows your hidden frailties also knows your hidden struggles.", "He sees how hard you are trying."], "full_text": "Human courts can only judge actions that are visible to cameras and witnesses.\n\nThey cannot see inside the mind, nor can they measure the intent of a wandering thought. But listen to how Surah Ghafir describes the omniscience of Allah:\n\n«Ya'lamu khā'inata al-a'yuni wa mā tukhfī aṣ-ṣudūr.»\n\n'He knows the deceitful glance of the eyes and all that the chests conceal.'\n\nAllah knows the microsecond of that glance.\n\nHe knows the jealousy you fought down, the silent pride you refused to speak, the unspoken prayer you whispered in the dark, and the secret sorrow you masked behind a polite smile.\n\nNothing is hidden from Him.\n\nThis absolute awareness is not meant to terrify you; it is meant to comfort you. The Lord who knows your hidden frailties also knows your hidden struggles.\n\nHe sees how hard you are trying."}, {"timecode_display": "03:34 – 04:49", "start_time_sec": 214.94, "end_time_sec": 289.86, "title": "THE COSMOS ECLIPSING MORTAL PRIDE", "visual": "File: `10_VIDEO/renders/EP04_SCENE05.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["Man often walks upon the earth with inflated arrogance, boasting of technology, architecture, and fleeting power.", "Surah Ghafir cuts straight through this fragile delusion with a single cosmic reality check:", "«La-khalqu as-samāwāti wal-arḍi akbaru min khalqi an-nās... Wa lākinna akthara an-nāsi lā ya'lamūn.»", "'The creation of the heavens and the earth is greater than the creation of mankind, but most people do not know.'", "Consider the immense scale of the cosmos. Billions of galaxies stretching across trillions of light-years of space, colossal stars whose cores burn for billions of years, towering mountain ranges anchored deep within the earth's crust.", "Compared to the architecture of the cosmos, the creation of a human being is a tiny, fragile wonder.", "Why then does man swell with arrogance? Why do we challenge the laws of our Creator?", "When you stand before the towering mountains or gaze into the starry night, let humility wash over your ego.", "Recognize your smallness, and surrender to the One who fashioned the universe."], "full_text": "Man often walks upon the earth with inflated arrogance, boasting of technology, architecture, and fleeting power.\n\nSurah Ghafir cuts straight through this fragile delusion with a single cosmic reality check:\n\n«La-khalqu as-samāwāti wal-arḍi akbaru min khalqi an-nās... Wa lākinna akthara an-nāsi lā ya'lamūn.»\n\n'The creation of the heavens and the earth is greater than the creation of mankind, but most people do not know.'\n\nConsider the immense scale of the cosmos. Billions of galaxies stretching across trillions of light-years of space, colossal stars whose cores burn for billions of years, towering mountain ranges anchored deep within the earth's crust.\n\nCompared to the architecture of the cosmos, the creation of a human being is a tiny, fragile wonder.\n\nWhy then does man swell with arrogance? Why do we challenge the laws of our Creator?\n\nWhen you stand before the towering mountains or gaze into the starry night, let humility wash over your ego.\n\nRecognize your smallness, and surrender to the One who fashioned the universe."}, {"timecode_display": "04:49 – 06:08", "start_time_sec": 289.86, "end_time_sec": 368.3, "title": "THE RESTING PLACE & THE BEAUTIFUL FORM", "visual": "File: `10_VIDEO/renders/EP07_SCENE01.mp4`", "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.", "paragraphs": ["And as Season 6 draws to its close, Surah Ghafir leaves us with this breathtaking panorama of divine craftsmanship:", "«Allāhu alladhī ja'ala lakumu al-arḍa qarāran was-samā'a binā'an wa ṣawwarakum fa-aḥsana ṣuwarakum wa razaqakum mina aṭ-ṭayyibāt... Dhālikumu Allāhu Rabbukum... Fa-tabāraka Allāhu Rabbu al-'ālamīn.»", "'It is Allah who made for you the earth a resting place and the sky a canopy, and formed you and perfected your forms, and provided you with good things. That is Allah, your Lord; so blessed is Allah, Lord of the worlds.'", "The earth is not a chaotic accident; it is your *Qarar* — an anchored resting place.", "The sky is not empty void; it is your protective canopy.", "And you — the human soul — were fashioned with intentional beauty, dignity, and purpose.", "Every breath you take in this valley of existence is an invitation to acknowledge His goodness and return to His path.", "Do not let your days pass in distraction.", "Read His signs in creation. Reflect upon His words in revelation. And return your heart to its Maker.", "Read. Reflect. Return."], "full_text": "And as Season 6 draws to its close, Surah Ghafir leaves us with this breathtaking panorama of divine craftsmanship:\n\n«Allāhu alladhī ja'ala lakumu al-arḍa qarāran was-samā'a binā'an wa ṣawwarakum fa-aḥsana ṣuwarakum wa razaqakum mina aṭ-ṭayyibāt... Dhālikumu Allāhu Rabbukum... Fa-tabāraka Allāhu Rabbu al-'ālamīn.»\n\n'It is Allah who made for you the earth a resting place and the sky a canopy, and formed you and perfected your forms, and provided you with good things. That is Allah, your Lord; so blessed is Allah, Lord of the worlds.'\n\nThe earth is not a chaotic accident; it is your *Qarar* — an anchored resting place.\n\nThe sky is not empty void; it is your protective canopy.\n\nAnd you — the human soul — were fashioned with intentional beauty, dignity, and purpose.\n\nEvery breath you take in this valley of existence is an invitation to acknowledge His goodness and return to His path.\n\nDo not let your days pass in distraction.\n\nRead His signs in creation. Reflect upon His words in revelation. And return your heart to its Maker.\n\nRead. Reflect. Return."}]}]};
+// Auto-generated by remake_ep41_50_masters_f5.py
+window.SEASONS_MANIFEST = {
+  "title": "Huurs Studio: Complete Video Theater & Deaf Accessibility Data Contract",
+  "total_episodes": 50,
+  "seasons_count": 8,
+  "total_master_duration_sec": 9730.8,
+  "total_master_storage_mb": 2485.4,
+  "episodes": [
+    {
+      "episode_number": 1,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 1,
+      "surah_name": "Al-Fatihah",
+      "title": "You Don't Need Another Islamic Video : You Need the Qur'an",
+      "surah_examined": "Surah Al-Fatihah",
+      "duration_seconds": 38.5,
+      "duration_display": "0:38",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP01/QURAN-COMEBACK-EP01-FULL-MASTER.mp4",
+      "master_size_mb": 23.0,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP01/QURAN-COMEBACK-EP01-SHORT-001A.mp4",
+      "short_size_mb": 18.2,
+      "audio_url": "11_AUDIO/EP01_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP01_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-001.md",
+      "sections_count": 2,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:30",
+          "start_time_sec": 0.0,
+          "end_time_sec": 30.0,
+          "title": "THE HOOK",
+          "visual": "Static shot of an unopened Qur'an on a high wooden shelf. Cool morning shadows. Cut to a close-up of a glowing smartphone screen scrolling endlessly in a dark room. The screen suddenly turns black. Complete silence.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "What if the answer to that emptiness inside you... isn't another ten-minute lecture?",
+            "What if the reason you feel so tired, so spiritually scattered... isn't that you lack Islamic reminders, but that you've spent months listening to everyone talk *about* Allah, without ever sitting down to listen to Allah Himself?",
+            "Take an honest look at your day. We scroll through hundreds of religious posts. We save motivational reels we never re-watch. But the Book of Allah... sits quietly on a shelf.",
+            "Today, let's stop scrolling. Let's come back."
+          ],
+          "full_text": "What if the answer to that emptiness inside you... isn't another ten-minute lecture?\n\nWhat if the reason you feel so tired, so spiritually scattered... isn't that you lack Islamic reminders, but that you've spent months listening to everyone talk *about* Allah, without ever sitting down to listen to Allah Himself?\n\nTake an honest look at your day. We scroll through hundreds of religious posts. We save motivational reels we never re-watch. But the Book of Allah... sits quietly on a shelf.\n\nToday, let's stop scrolling. Let's come back."
+        },
+        {
+          "timecode_display": "00:00 - 00:38",
+          "start_time_sec": 30.0,
+          "end_time_sec": 38.5,
+          "title": "THE AYAH & TRANSLATION",
+          "visual": "Slow macro camera gliding across the textured cover of the Mushaf. Gentle hands open the page. A shaft of golden morning light falls across the Arabic script. The text appears on screen with immense negative space.",
+          "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).",
+          "paragraphs": [
+            "In Surah Muhammad, verse 24, Allah asks a question that cuts straight through our excuses:",
+            "$$\\text{أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا}$$",
+            "Listen to that question carefully. Allah does not ask, *'Have they not memorized the entire book?'* He does not ask, *'Are they scholars of grammar?'*",
+            "He asks: *Do they not reflect?*",
+            "The word used here is *tadabbur*. The classical scholars explain that *tadabbur* comes from a root meaning the end or outcome of an affair. It means: do you not look past the surface of the words into what they mean for your life, your choices, and your return to Allah?"
+          ],
+          "full_text": "In Surah Muhammad, verse 24, Allah asks a question that cuts straight through our excuses:\n\n$$\\text{أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا}$$\n\nListen to that question carefully. Allah does not ask, *'Have they not memorized the entire book?'* He does not ask, *'Are they scholars of grammar?'*\n\nHe asks: *Do they not reflect?*\n\nThe word used here is *tadabbur*. The classical scholars explain that *tadabbur* comes from a root meaning the end or outcome of an affair. It means: do you not look past the surface of the words into what they mean for your life, your choices, and your return to Allah?"
+        }
+      ]
+    },
+    {
+      "episode_number": 2,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 2,
+      "surah_name": "Al-Baqarah",
+      "title": "What Is the Qur'an Actually For?",
+      "surah_examined": "Surah Al-Baqarah",
+      "duration_seconds": 206.43,
+      "duration_display": "3:26",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP02/QURAN-COMEBACK-EP02-FULL-MASTER.mp4",
+      "master_size_mb": 42.2,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP02/QURAN-COMEBACK-EP02-SHORT-001A.mp4",
+      "short_size_mb": 4.9,
+      "audio_url": "11_AUDIO/EP02_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP02_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-002.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:30",
+          "start_time_sec": 0.0,
+          "end_time_sec": 30.91,
+          "title": "THE HOOK",
+          "visual": "A solitary traveler standing on an elevated ridge at dawn, looking across an immense desert horizon as gentle wind stirs the sand. Wide cinematic framing, spacious negative sky.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "If you ask ten people on the street what the Qur'an is, you'll get ten different answers.",
+            "Some treat it like an ancient historical chronicle. Some treat it like a book of complex legal statutes. And some treat it like a decorative talisman—wrapped in velvet, placed on the highest shelf in the house, kissed when touched, but never actually read.",
+            "Have you ever stopped to ask: What did Allah Himself say this Book was for?"
+          ],
+          "full_text": "If you ask ten people on the street what the Qur'an is, you'll get ten different answers.\n\nSome treat it like an ancient historical chronicle. Some treat it like a book of complex legal statutes. And some treat it like a decorative talisman—wrapped in velvet, placed on the highest shelf in the house, kissed when touched, but never actually read.\n\nHave you ever stopped to ask: What did Allah Himself say this Book was for?"
+        },
+        {
+          "timecode_display": "00:30 – 01:12",
+          "start_time_sec": 30.91,
+          "end_time_sec": 72.57,
+          "title": "THE AYAH & TRANSLATION",
+          "visual": "Macro camera gliding over an open page of Surah Al-Baqarah. Morning window light illuminates the first verses. Text appears with clean, spacious typography.",
+          "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).",
+          "paragraphs": [
+            "Right at the very opening of the Qur'an, in the second verse of Surah Al-Baqarah, Allah defines His Book in five unforgettable words:",
+            "$$\\text{ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ}$$",
+            "«Dhālikal-kitābu lā rayba fīh, hudan lil-muttaqīn.»",
+            "Notice what Allah called it. He didn't call it an encyclopedia. He didn't call it an ornament for your shelf. He called it **Hudan**: *Guidance.*",
+            "A guide is not something you display on a wall. A guide is a map you consult when you are lost in the dark and need to know which step to take next."
+          ],
+          "full_text": "Right at the very opening of the Qur'an, in the second verse of Surah Al-Baqarah, Allah defines His Book in five unforgettable words:\n\n$$\\text{ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ}$$\n\n«Dhālikal-kitābu lā rayba fīh, hudan lil-muttaqīn.»\n\nNotice what Allah called it. He didn't call it an encyclopedia. He didn't call it an ornament for your shelf. He called it **Hudan**: *Guidance.*\n\nA guide is not something you display on a wall. A guide is a map you consult when you are lost in the dark and need to know which step to take next."
+        },
+        {
+          "timecode_display": "01:12 – 02:20",
+          "start_time_sec": 72.57,
+          "end_time_sec": 140.27,
+          "title": "TAFSIR & THE THORNY PATH",
+          "visual": "A stone pathway winding through a rugged landscape, morning mist hanging low. The camera moves forward at an unhurried, grounded pace.",
+          "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.",
+          "paragraphs": [
+            "Ibn Kathir asks a penetrating question in his tafsir: The Qur'an was sent for all humanity, so why does Allah specify here that it is guidance *for those mindful of Allah—the Muttaqin*?",
+            "Because only someone who admits they need direction will actually follow the map. If you open the Qur'an looking for intellectual debates, you will find arguments. But if you open it with humility, asking for direction, you will find light.",
+            "What does it mean to be mindful? What is *Taqwa*?",
+            "Centuries ago, Umar ibn al-Khattab asked his companion Ubayy ibn Ka'b to describe it. Ubayy asked him: *'Have you ever walked along a path covered in sharp thorns?'* Umar said: *'Yes.'* Ubayy asked: *'What did you do?'* Umar replied: *'I gathered my clothes close to my body, and I walked with extreme care.'* Ubayy said: *'That is Taqwa.'*",
+            "Taqwa isn't hiding in a cave. Taqwa is living in this messy, chaotic world—with all its temptations, distractions, and moral traps—while walking carefully so your soul doesn't get torn."
+          ],
+          "full_text": "Ibn Kathir asks a penetrating question in his tafsir: The Qur'an was sent for all humanity, so why does Allah specify here that it is guidance *for those mindful of Allah—the Muttaqin*?\n\nBecause only someone who admits they need direction will actually follow the map. If you open the Qur'an looking for intellectual debates, you will find arguments. But if you open it with humility, asking for direction, you will find light.\n\nWhat does it mean to be mindful? What is *Taqwa*?\n\nCenturies ago, Umar ibn al-Khattab asked his companion Ubayy ibn Ka'b to describe it. Ubayy asked him: *'Have you ever walked along a path covered in sharp thorns?'* Umar said: *'Yes.'* Ubayy asked: *'What did you do?'* Umar replied: *'I gathered my clothes close to my body, and I walked with extreme care.'* Ubayy said: *'That is Taqwa.'*\n\nTaqwa isn't hiding in a cave. Taqwa is living in this messy, chaotic world—with all its temptations, distractions, and moral traps—while walking carefully so your soul doesn't get torn."
+        },
+        {
+          "timecode_display": "02:20 – 02:57",
+          "start_time_sec": 140.27,
+          "end_time_sec": 177.25,
+          "title": "TADABBUR — YOUR LIVING COMPASS",
+          "visual": "A person sitting by a wooden table in quiet morning stillness, reading a verse slowly, writing a single reflection in a journal.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "When you feel overwhelmed by your career, confused about your family, or uncertain about who you are becoming... you don't need another generic self-help book.",
+            "You need to consult your compass.",
+            "The Qur'an was sent to guide your ordinary days. It teaches you how to speak when you are angry. It teaches you how to treat your parents when you are tired. It teaches you what to do when grief settles into your ribs. It teaches you how to stand back up when you have fallen into sin.",
+            "It is guidance for the living."
+          ],
+          "full_text": "When you feel overwhelmed by your career, confused about your family, or uncertain about who you are becoming... you don't need another generic self-help book.\n\nYou need to consult your compass.\n\nThe Qur'an was sent to guide your ordinary days. It teaches you how to speak when you are angry. It teaches you how to treat your parents when you are tired. It teaches you what to do when grief settles into your ribs. It teaches you how to stand back up when you have fallen into sin.\n\nIt is guidance for the living."
+        },
+        {
+          "timecode_display": "02:57 – 03:26",
+          "start_time_sec": 177.25,
+          "end_time_sec": 206.43,
+          "title": "PRACTICAL ACTION & QUIET CTA",
+          "visual": "Close-up of the open Mushaf. A hand gently turns to Surah Al-Baqarah. Fades to the calm Huurs brand end card.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "Today, change how you approach the Book of Allah.",
+            "Don't open it as an obligation you have to check off. Open it as someone who is lost, asking the Creator for direction.",
+            "Tonight, read just the first five verses of Surah Al-Baqarah. Pause at verse 2. And whisper from your heart: *'Ya Allah, guide me today. I am listening.'*",
+            "Read it. Understand it. Live it. And come back tomorrow."
+          ],
+          "full_text": "Today, change how you approach the Book of Allah.\n\nDon't open it as an obligation you have to check off. Open it as someone who is lost, asking the Creator for direction.\n\nTonight, read just the first five verses of Surah Al-Baqarah. Pause at verse 2. And whisper from your heart: *'Ya Allah, guide me today. I am listening.'*\n\nRead it. Understand it. Live it. And come back tomorrow."
+        }
+      ]
+    },
+    {
+      "episode_number": 3,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 3,
+      "surah_name": "Ali 'Imran",
+      "title": "Allah Is Closer Than You Think",
+      "surah_examined": "Surah Ali 'Imran",
+      "duration_seconds": 230.51,
+      "duration_display": "3:50",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP03/QURAN-COMEBACK-EP03-FULL-MASTER.mp4",
+      "master_size_mb": 53.6,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP03/QURAN-COMEBACK-EP03-SHORT-001A.mp4",
+      "short_size_mb": 4.6,
+      "audio_url": "11_AUDIO/EP03_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP03_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-003.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:30",
+          "start_time_sec": 0.0,
+          "end_time_sec": 30.4,
+          "title": "THE HOOK",
+          "visual": "A wide shot of a calm sea at dawn. Gentle fog sits above the water. A person sits alone by the shore, looking at the distant horizon where sky and water merge. Immense negative space above.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever raised your hands in the middle of the night... and felt like your words were hitting the ceiling?",
+            "You whisper your fears. You ask for help. But inside your chest, a quiet doubt whispers: *Does Allah even hear me? Am I too sinful for Him to care? Why does He feel so far away?*",
+            "If you have ever felt that distance, you need to hear what Allah revealed in Surah Al-Baqarah."
+          ],
+          "full_text": "Have you ever raised your hands in the middle of the night... and felt like your words were hitting the ceiling?\n\nYou whisper your fears. You ask for help. But inside your chest, a quiet doubt whispers: *Does Allah even hear me? Am I too sinful for Him to care? Why does He feel so far away?*\n\nIf you have ever felt that distance, you need to hear what Allah revealed in Surah Al-Baqarah."
+        },
+        {
+          "timecode_display": "00:30 – 01:32",
+          "start_time_sec": 30.4,
+          "end_time_sec": 92.64,
+          "title": "THE AYAH & THE MISSING WORD",
+          "visual": "Macro close-up of open Qur'an pages, sunlight tracing across the verse. Text appears in calm, legible serif typography.",
+          "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).",
+          "paragraphs": [
+            "In Surah Al-Baqarah, verse 186, Allah reveals:",
+            "$$\\text{وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ}$$",
+            "Notice something extraordinary about this verse. Something scholars have pointed out for centuries.",
+            "Every time the companions asked the Prophet ﷺ about something in the Qur'an, Allah answered with the word: *Qul*—'Say to them.' *They ask you about the crescent moons? Say to them...* *They ask you about spending? Say to them...*",
+            "Except here.",
+            "When they ask about Allah, Allah doesn't say, *'Tell them I am near.'* He drops the intermediary completely. He answers directly: **Fa-innī Qarīb:** *'I am near.'*",
+            "Between your whisper and the Lord of the Throne, there is no barrier. No appointment. No waiting line. He is already there."
+          ],
+          "full_text": "In Surah Al-Baqarah, verse 186, Allah reveals:\n\n$$\\text{وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ}$$\n\nNotice something extraordinary about this verse. Something scholars have pointed out for centuries.\n\nEvery time the companions asked the Prophet ﷺ about something in the Qur'an, Allah answered with the word: *Qul*—'Say to them.' *They ask you about the crescent moons? Say to them...* *They ask you about spending? Say to them...*\n\nExcept here.\n\nWhen they ask about Allah, Allah doesn't say, *'Tell them I am near.'* He drops the intermediary completely. He answers directly: **Fa-innī Qarīb:** *'I am near.'*\n\nBetween your whisper and the Lord of the Throne, there is no barrier. No appointment. No waiting line. He is already there."
+        },
+        {
+          "timecode_display": "01:32 – 02:25",
+          "start_time_sec": 92.64,
+          "end_time_sec": 145.6,
+          "title": "TAFSIR & THE BEDOUIN'S QUESTION",
+          "visual": "Atmospheric shot of desert sand dunes at sunset, long shadows stretching across the earth. The wind is completely still.",
+          "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.",
+          "paragraphs": [
+            "Ibn Kathir records that a man once came to the Prophet ﷺ and asked: *'O Messenger of Allah, is our Lord near so that we should whisper to Him, or is He far so that we should shout to Him?'*",
+            "And this verse descended as the answer.",
+            "You do not need to shout. You do not need to construct elaborate, eloquent poetry. The Prophet ﷺ said in an authentic hadith recorded in Sahih al-Bukhari and Sahih Muslim: *'You are not calling upon one who is deaf or absent. You are calling upon One Who is All-Hearing, All-Near, and He is with you.'*",
+            "He hears the prayer you are too exhausted to say out loud. He hears the tear that falls into your pillow before you even understand why you are crying."
+          ],
+          "full_text": "Ibn Kathir records that a man once came to the Prophet ﷺ and asked: *'O Messenger of Allah, is our Lord near so that we should whisper to Him, or is He far so that we should shout to Him?'*\n\nAnd this verse descended as the answer.\n\nYou do not need to shout. You do not need to construct elaborate, eloquent poetry. The Prophet ﷺ said in an authentic hadith recorded in Sahih al-Bukhari and Sahih Muslim: *'You are not calling upon one who is deaf or absent. You are calling upon One Who is All-Hearing, All-Near, and He is with you.'*\n\nHe hears the prayer you are too exhausted to say out loud. He hears the tear that falls into your pillow before you even understand why you are crying."
+        },
+        {
+          "timecode_display": "02:25 – 03:15",
+          "start_time_sec": 145.6,
+          "end_time_sec": 195.11,
+          "title": "TADABBUR — THE GENEROSITY OF ALLAH",
+          "visual": "Close-up of hands raised gently in prayer in a quiet room, warm window light catching the silhouettes of the fingers.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "And look at how generous your Lord is.",
+            "In an authentic narration recorded by Imam at-Tirmidhi, the Prophet ﷺ said: *'Indeed, your Lord is Shy and Generous. When His servant raises his hands to Him, He is shy to return them empty.'*",
+            "Think about that. The Creator of the billions of galaxies feels *haya*—divine modesty and generosity—toward the servant who lifts empty hands to Him.",
+            "When you raise your hands, Allah does not look at the stack of your past sins and say, *'You don't deserve an answer.'* He looks at your humility. He looks at your need. The distance you felt was never from His side. It was your distraction. He was near all along."
+          ],
+          "full_text": "And look at how generous your Lord is.\n\nIn an authentic narration recorded by Imam at-Tirmidhi, the Prophet ﷺ said: *'Indeed, your Lord is Shy and Generous. When His servant raises his hands to Him, He is shy to return them empty.'*\n\nThink about that. The Creator of the billions of galaxies feels *haya*—divine modesty and generosity—toward the servant who lifts empty hands to Him.\n\nWhen you raise your hands, Allah does not look at the stack of your past sins and say, *'You don't deserve an answer.'* He looks at your humility. He looks at your need. The distance you felt was never from His side. It was your distraction. He was near all along."
+        },
+        {
+          "timecode_display": "03:15 – 03:50",
+          "start_time_sec": 195.11,
+          "end_time_sec": 230.52,
+          "title": "PRACTICAL ACTION & QUIET CTA",
+          "visual": "Hand gently closing the Qur'an, textured cloth ribbon resting on the page. Fades to the calm Huurs brand card.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "Tonight, test this verse.",
+            "Don't wait until you feel spiritually holy. Tonight, before you go to sleep, sit in the quiet. Raise your hands. Do not recite a practiced speech. Talk to Allah like you would speak to the One who knows you better than you know yourself.",
+            "Tell Him what hurts. Tell Him where you feel weak. And remember His promise: *I respond to the caller when he calls upon Me.*",
+            "Read it. Understand it. Live it. And come back tomorrow."
+          ],
+          "full_text": "Tonight, test this verse.\n\nDon't wait until you feel spiritually holy. Tonight, before you go to sleep, sit in the quiet. Raise your hands. Do not recite a practiced speech. Talk to Allah like you would speak to the One who knows you better than you know yourself.\n\nTell Him what hurts. Tell Him where you feel weak. And remember His promise: *I respond to the caller when he calls upon Me.*\n\nRead it. Understand it. Live it. And come back tomorrow."
+        }
+      ]
+    },
+    {
+      "episode_number": 4,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 4,
+      "surah_name": "An-Nisa",
+      "title": "What If You've Been Away From Allah?",
+      "surah_examined": "Surah An-Nisa",
+      "duration_seconds": 203.04,
+      "duration_display": "3:23",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP04/QURAN-COMEBACK-EP04-FULL-MASTER.mp4",
+      "master_size_mb": 54.1,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP04/QURAN-COMEBACK-EP04-SHORT-001A.mp4",
+      "short_size_mb": 19.3,
+      "audio_url": "11_AUDIO/EP04_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP04_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-004.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:30",
+          "start_time_sec": 0.0,
+          "end_time_sec": 30.0,
+          "title": "THE HOOK",
+          "visual": "Rain falling steadily against an old glass window pane. Outside, a lush mountain forest breathes in mist. The camera stays inside the quiet room, watching single water droplets trace paths down the glass.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "One of the quietest lies we tell ourselves is: *'I'm too far gone. I haven't prayed in months. I've made too many mistakes. Who am I to open the Holy Qur'an?'*",
+            "You see the Mushaf sitting on your desk. You want to touch it. But an overwhelming wave of guilt washes over you. You feel like a hypocrite.",
+            "If you have ever felt that weight... I want you to hear how Allah speaks to you in Surah Az-Zumar."
+          ],
+          "full_text": "One of the quietest lies we tell ourselves is: *'I'm too far gone. I haven't prayed in months. I've made too many mistakes. Who am I to open the Holy Qur'an?'*\n\nYou see the Mushaf sitting on your desk. You want to touch it. But an overwhelming wave of guilt washes over you. You feel like a hypocrite.\n\nIf you have ever felt that weight... I want you to hear how Allah speaks to you in Surah Az-Zumar."
+        },
+        {
+          "timecode_display": "00:30 – 01:30",
+          "start_time_sec": 30.0,
+          "end_time_sec": 90.0,
+          "title": "THE AYAH & TRANSLATION",
+          "visual": "Macro tracking shot of an open page in Surah Az-Zumar. Clean typography fades in over the gentle rain atmosphere.",
+          "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).",
+          "paragraphs": [
+            "In verse 53, Allah commands His Messenger:",
+            "$$\\text{قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ}$$",
+            "Classical scholars call this the single most hopeful verse in the entire Qur'an.",
+            "Listen to how Allah begins: He doesn't say, *'O you hypocrites.'* He doesn't say, *'O you disgraced sinners.'* He says: **Yā 'Ibādī**—*'O My servants.'* Even when you have squandered your time. Even when you have exceeded all bounds. He still claims you as His own."
+          ],
+          "full_text": "In verse 53, Allah commands His Messenger:\n\n$$\\text{قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ}$$\n\nClassical scholars call this the single most hopeful verse in the entire Qur'an.\n\nListen to how Allah begins: He doesn't say, *'O you hypocrites.'* He doesn't say, *'O you disgraced sinners.'* He says: **Yā 'Ibādī**—*'O My servants.'* Even when you have squandered your time. Even when you have exceeded all bounds. He still claims you as His own."
+        },
+        {
+          "timecode_display": "01:30 – 02:45",
+          "start_time_sec": 90.0,
+          "end_time_sec": 165.0,
+          "title": "TAFSIR & THE STORY OF THE REGRETFUL",
+          "visual": "A stone mountain path slowly clearing as the rain softens into gentle sunlight breaking through grey clouds.",
+          "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.",
+          "paragraphs": [
+            "Imam al-Bukhari records why this verse descended.",
+            "A group of people in Makkah who had spent their entire lives in darkness—committing murder, practicing idolatry, indulging in every excess—came to the Prophet ﷺ with broken hearts. They said: *'What you teach is so beautiful. But is there any expiation for someone who has done what we have done?'*",
+            "And Allah revealed this ayah in response.",
+            "Mufti Muhammad Shafi explains that Shaytan plays a cruel game with believers: Before you sin, he tells you: *'Allah is forgiving, go ahead.'* And after you sin, he whispers: *'You are irredeemable. Allah doesn't want you back.'*",
+            "This verse exists to crush that second whisper. Allah makes it a divine command: **Lā taqnatū**—*Do not despair.* Despair is not humility. Despair is doubting the ocean of Allah's mercy."
+          ],
+          "full_text": "Imam al-Bukhari records why this verse descended.\n\nA group of people in Makkah who had spent their entire lives in darkness—committing murder, practicing idolatry, indulging in every excess—came to the Prophet ﷺ with broken hearts. They said: *'What you teach is so beautiful. But is there any expiation for someone who has done what we have done?'*\n\nAnd Allah revealed this ayah in response.\n\nMufti Muhammad Shafi explains that Shaytan plays a cruel game with believers: Before you sin, he tells you: *'Allah is forgiving, go ahead.'* And after you sin, he whispers: *'You are irredeemable. Allah doesn't want you back.'*\n\nThis verse exists to crush that second whisper. Allah makes it a divine command: **Lā taqnatū**—*Do not despair.* Despair is not humility. Despair is doubting the ocean of Allah's mercy."
+        },
+        {
+          "timecode_display": "02:45 – 04:00",
+          "start_time_sec": 165.0,
+          "end_time_sec": 240.0,
+          "title": "TADABBUR — SINS REACHING THE CLOUDS",
+          "visual": "Wide, vast shot of mountain ridges enveloped in rolling clouds at sunset. Luminous amber light breaking through the peaks.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "In an authentic Hadith Qudsi recorded by Imam at-Tirmidhi, Allah speaks directly to this fear:",
+            "Look up at the sky. Imagine filling every inch of that atmosphere with your past mistakes, your missed prayers, your broken promises. Allah says: *If you come to Me asking for forgiveness, I will meet you with an earthful of pardon.*",
+            "The Qur'an was not sent for people who never stumble. The Qur'an was sent as the medicine for those who are bleeding."
+          ],
+          "full_text": "In an authentic Hadith Qudsi recorded by Imam at-Tirmidhi, Allah speaks directly to this fear:\n\nLook up at the sky. Imagine filling every inch of that atmosphere with your past mistakes, your missed prayers, your broken promises. Allah says: *If you come to Me asking for forgiveness, I will meet you with an earthful of pardon.*\n\nThe Qur'an was not sent for people who never stumble. The Qur'an was sent as the medicine for those who are bleeding."
+        },
+        {
+          "timecode_display": "04:00 – 05:00",
+          "start_time_sec": 240.0,
+          "end_time_sec": 300.0,
+          "title": "PRACTICAL ACTION & QUIET CTA",
+          "visual": "Hand gently opening the Qur'an to Surah Az-Zumar. The atmosphere is warm, quiet, and grounded.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "If you have been away from Allah for weeks, months, or years... today is your day of return.",
+            "Do not wait until tomorrow. Do not wait until you feel worthy.",
+            "Tonight, open Surah Az-Zumar, verse 53. Read it out loud. Let the words settle into your chest. Then raise your hands and whisper: *'Ya Allah, I have transgressed against my own soul. But I have returned to Your mercy.'*",
+            "Read it. Understand it. Live it. And come back tomorrow."
+          ],
+          "full_text": "If you have been away from Allah for weeks, months, or years... today is your day of return.\n\nDo not wait until tomorrow. Do not wait until you feel worthy.\n\nTonight, open Surah Az-Zumar, verse 53. Read it out loud. Let the words settle into your chest. Then raise your hands and whisper: *'Ya Allah, I have transgressed against my own soul. But I have returned to Your mercy.'*\n\nRead it. Understand it. Live it. And come back tomorrow."
+        }
+      ]
+    },
+    {
+      "episode_number": 5,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 5,
+      "surah_name": "Al-Ma'idah",
+      "title": "When Life Becomes Heavy",
+      "surah_examined": "Surah Al-Ma'idah",
+      "duration_seconds": 211.13,
+      "duration_display": "3:31",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP05/QURAN-COMEBACK-EP05-FULL-MASTER.mp4",
+      "master_size_mb": 53.2,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP05/QURAN-COMEBACK-EP05-SHORT-001A.mp4",
+      "short_size_mb": 29.0,
+      "audio_url": "11_AUDIO/EP05_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP05_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-005.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:35",
+          "start_time_sec": 0.0,
+          "end_time_sec": 35.0,
+          "title": "THE HOOK",
+          "visual": "Slow cinematic pan across a rugged mountain ridge at first light. Mist clinging to dark pine needles. A single traveller’s breath visible in the cold morning air, footsteps steady on rough stone.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "There are days when life feels physically heavy. Not just tired—heavy. Your chest feels tight. Every email, every responsibility, every unresolved problem feels like an anvil pressed against your collarbone.",
+            "You tell yourself: *'I just need to get through this week. Once this finishes, I will finally breathe.'*",
+            "But then next week comes, and the pressure only shifts shape.",
+            "Fourteen centuries ago, in the narrow valleys of Makkah, the Messenger of Allah ﷺ felt a constriction so profound that Allah described it as a burden breaking his back. And to heal that constriction, Allah revealed Surah Ash-Sharh."
+          ],
+          "full_text": "There are days when life feels physically heavy. Not just tired—heavy. Your chest feels tight. Every email, every responsibility, every unresolved problem feels like an anvil pressed against your collarbone.\n\nYou tell yourself: *'I just need to get through this week. Once this finishes, I will finally breathe.'*\n\nBut then next week comes, and the pressure only shifts shape.\n\nFourteen centuries ago, in the narrow valleys of Makkah, the Messenger of Allah ﷺ felt a constriction so profound that Allah described it as a burden breaking his back. And to heal that constriction, Allah revealed Surah Ash-Sharh."
+        },
+        {
+          "timecode_display": "00:35 – 01:45",
+          "start_time_sec": 35.0,
+          "end_time_sec": 105.0,
+          "title": "THE AYAH & THE ANATOMY OF RELIEF",
+          "visual": "Camera tracks into an open Mushaf resting on a cedar stand beside an open archway. Early morning golden sunlight washes over the Arabic script of Surah Ash-Sharh.",
+          "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).",
+          "paragraphs": [
+            "Listen to the very first question Allah asks:",
+            "$$\\text{أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ (1) وَوَضَعْنَا عَنكَ وِزْرَكَ (2) الَّذِي أَنقَضَ ظَهْرَكَ (3)}$$",
+            "The word Allah uses is **Nashrah**—from *Sharh*. It doesn't mean making the world easier outside. It means opening up your chest from the inside. It means giving the heart enough spiritual capacity, enough light, that what used to crush you can no longer suffocate you.",
+            "When the mountain before you doesn't move, Allah expands your lungs so you can climb it."
+          ],
+          "full_text": "Listen to the very first question Allah asks:\n\n$$\\text{أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ (1) وَوَضَعْنَا عَنكَ وِزْرَكَ (2) الَّذِي أَنقَضَ ظَهْرَكَ (3)}$$\n\nThe word Allah uses is **Nashrah**—from *Sharh*. It doesn't mean making the world easier outside. It means opening up your chest from the inside. It means giving the heart enough spiritual capacity, enough light, that what used to crush you can no longer suffocate you.\n\nWhen the mountain before you doesn't move, Allah expands your lungs so you can climb it."
+        },
+        {
+          "timecode_display": "01:45 – 02:50",
+          "start_time_sec": 105.0,
+          "end_time_sec": 170.0,
+          "title": "THE LINGUISTIC MIRACLE — \"WITH\", NOT \"AFTER\"",
+          "visual": "A crystal-clear mountain stream cutting through ancient granite boulders. Sunlight glinting through rushing water.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Then comes the verse we quote all the time, but so often misunderstand:",
+            "$$\\text{فَإِنَّ مَعَ الْعُسْرِ يُسْرًا (5) إِنَّ مَعَ الْعُسْرِ يُسْرًا (6)}$$",
+            "Look closely at the language. Allah did not say *Ba'da al-'usr*—He did not say ease comes *after* hardship. He said **Ma'a**—*WITH* hardship.",
+            "Ease is not waiting for you at the finish line of your pain. Ease is planted inside the difficulty right now. The patience Allah gives you today is ease. The prayer you make on your knees at night is ease. The realization that this world is temporary is ease.",
+            "And linguistically, as Ibn Abbas noted: The word *Al-'Usr* (hardship) is mentioned with the definite article *Al-*—it is one hardship. While *Yusrā* (ease) is indefinite and doubled. One hardship will never defeat two eases."
+          ],
+          "full_text": "Then comes the verse we quote all the time, but so often misunderstand:\n\n$$\\text{فَإِنَّ مَعَ الْعُسْرِ يُسْرًا (5) إِنَّ مَعَ الْعُسْرِ يُسْرًا (6)}$$\n\nLook closely at the language. Allah did not say *Ba'da al-'usr*—He did not say ease comes *after* hardship. He said **Ma'a**—*WITH* hardship.\n\nEase is not waiting for you at the finish line of your pain. Ease is planted inside the difficulty right now. The patience Allah gives you today is ease. The prayer you make on your knees at night is ease. The realization that this world is temporary is ease.\n\nAnd linguistically, as Ibn Abbas noted: The word *Al-'Usr* (hardship) is mentioned with the definite article *Al-*—it is one hardship. While *Yusrā* (ease) is indefinite and doubled. One hardship will never defeat two eases."
+        },
+        {
+          "timecode_display": "02:50 – 04:00",
+          "start_time_sec": 170.0,
+          "end_time_sec": 240.0,
+          "title": "TADABBUR — THE CURE FOR BURNOUT",
+          "visual": "A warm, minimalist room. Gentle breeze rustles linen curtains. A cup of warm tea on a wooden desk next to a closed notebook and an open Qur'an.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "How does Allah tell us to respond when the burden is lifted? Look at verse 7 and 8:",
+            "$$\\text{فَإِذَا فَرَغْتَ فَانصَبْ (7) وَإِلَىٰ رَبِّكَ فَارْغَب (8)}$$",
+            "Modern culture teaches us to escape our burnout through distraction—scrolling for hours, numbing ourselves with entertainment. But the Qur'an teaches that you cannot cure exhaustion by becoming numb. You cure exhaustion by returning your soul to what it was made for.",
+            "When you finish your work, don't run into digital noise. Turn your longing—*Farghab*—toward the One who holds your life."
+          ],
+          "full_text": "How does Allah tell us to respond when the burden is lifted? Look at verse 7 and 8:\n\n$$\\text{فَإِذَا فَرَغْتَ فَانصَبْ (7) وَإِلَىٰ رَبِّكَ فَارْغَب (8)}$$\n\nModern culture teaches us to escape our burnout through distraction—scrolling for hours, numbing ourselves with entertainment. But the Qur'an teaches that you cannot cure exhaustion by becoming numb. You cure exhaustion by returning your soul to what it was made for.\n\nWhen you finish your work, don't run into digital noise. Turn your longing—*Farghab*—toward the One who holds your life."
+        },
+        {
+          "timecode_display": "04:00 – 05:00",
+          "start_time_sec": 240.0,
+          "end_time_sec": 300.0,
+          "title": "PRACTICAL ACTION & QUIET CLOSING",
+          "visual": "Wide shot of tranquil mountain valley bathed in calm dawn light. Negative space occupying the upper half for brand reflection.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "If your chest feels narrow right now:",
+            "Do not look for ease in empty scrolling. Step away from your screen. Make fresh wudu. Sit on your prayer rug, open Surah 94, and read all eight verses slowly.",
+            "Feel Allah addressing your tired heart directly: *Did We not expand for you your chest?*",
+            "Say: *Alhamdulillah for the trial that brought me to my knees.* Say: *Ya Allah, grant my heart Your ease.*",
+            "Read it. Understand it. Live it. And come back tomorrow."
+          ],
+          "full_text": "If your chest feels narrow right now:\n\nDo not look for ease in empty scrolling. Step away from your screen. Make fresh wudu. Sit on your prayer rug, open Surah 94, and read all eight verses slowly.\n\nFeel Allah addressing your tired heart directly: *Did We not expand for you your chest?*\n\nSay: *Alhamdulillah for the trial that brought me to my knees.* Say: *Ya Allah, grant my heart Your ease.*\n\nRead it. Understand it. Live it. And come back tomorrow."
+        }
+      ]
+    },
+    {
+      "episode_number": 6,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 6,
+      "surah_name": "Al-An'am",
+      "title": "The Most Important Dua You Say Every Day",
+      "surah_examined": "Surah Al-An'am",
+      "duration_seconds": 243.0,
+      "duration_display": "4:03",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP06/QURAN-COMEBACK-EP06-FULL-MASTER.mp4",
+      "master_size_mb": 72.4,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP06/QURAN-COMEBACK-EP06-SHORT-001A.mp4",
+      "short_size_mb": 24.8,
+      "audio_url": "11_AUDIO/EP06_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP06_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-006.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:35",
+          "start_time_sec": 0.0,
+          "end_time_sec": 35.0,
+          "title": "THE HOOK",
+          "visual": "A long, straight stone pathway cutting through a tranquil pine forest at dawn. The path extends toward the horizon where morning light pierces through morning mist. Footsteps walking quietly.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "If you pray your five daily prayers, you recite this exact prayer at least seventeen times every single day.",
+            "Seventeen times: **Ihdināṣ-Ṣirāṭ al-Mustaqīm**—*'Guide us to the straight path.'*",
+            "Have you ever stopped to wonder: *If I am already a Muslim... if I am already standing on the prayer rug facing the Ka'bah... why do I have to keep asking for guidance in every single unit of prayer?*",
+            "Are we not already guided?",
+            "When you understand why Allah made this specific request mandatory for every prayer, the way you pray will change forever."
+          ],
+          "full_text": "If you pray your five daily prayers, you recite this exact prayer at least seventeen times every single day.\n\nSeventeen times: **Ihdināṣ-Ṣirāṭ al-Mustaqīm**—*'Guide us to the straight path.'*\n\nHave you ever stopped to wonder: *If I am already a Muslim... if I am already standing on the prayer rug facing the Ka'bah... why do I have to keep asking for guidance in every single unit of prayer?*\n\nAre we not already guided?\n\nWhen you understand why Allah made this specific request mandatory for every prayer, the way you pray will change forever."
+        },
+        {
+          "timecode_display": "00:35 – 01:45",
+          "start_time_sec": 35.0,
+          "end_time_sec": 105.0,
+          "title": "GUIDANCE IS A CURRENT, NOT A STATUE",
+          "visual": "Macro shot of water flowing in a clear river channel. A small wooden leaf floating forward against subtle eddies.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Imam Ibn Kathir and Ibn al-Qayyim explain that guidance is not a diploma you hang on your wall and keep forever. Guidance is like breathing. You don't say, *'I breathed ten minutes ago, so I don't need air right now.'*",
+            "The moment you stop receiving oxygen, you suffocate. And the moment your heart stops receiving divine guidance, it begins to drift.",
+            "Life does not stand still. Every day presents you with dozens of micro-decisions: How you respond to an angry email. What your eyes glance at when no one is watching. How you spend your money. How you speak to your spouse after an exhausting day.",
+            "In every single one of those moments, there is a Straight Path, and there is a ditch on either side. When you say *Ihdinas-Sirat al-Mustaqim*, you are begging Allah: *'Ya Allah, guide my next step. Do not leave me to my own intellect for even the blink of an eye.'*"
+          ],
+          "full_text": "Imam Ibn Kathir and Ibn al-Qayyim explain that guidance is not a diploma you hang on your wall and keep forever. Guidance is like breathing. You don't say, *'I breathed ten minutes ago, so I don't need air right now.'*\n\nThe moment you stop receiving oxygen, you suffocate. And the moment your heart stops receiving divine guidance, it begins to drift.\n\nLife does not stand still. Every day presents you with dozens of micro-decisions: How you respond to an angry email. What your eyes glance at when no one is watching. How you spend your money. How you speak to your spouse after an exhausting day.\n\nIn every single one of those moments, there is a Straight Path, and there is a ditch on either side. When you say *Ihdinas-Sirat al-Mustaqim*, you are begging Allah: *'Ya Allah, guide my next step. Do not leave me to my own intellect for even the blink of an eye.'*"
+        },
+        {
+          "timecode_display": "01:45 – 03:00",
+          "start_time_sec": 105.0,
+          "end_time_sec": 180.0,
+          "title": "THE PROPHETIC PARABLE OF THE PATH",
+          "visual": "Cinematic tracking shot along an ancient stone wall lined with hanging linen curtains. Soft amber lanterns illuminating the straight corridor.",
+          "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.",
+          "paragraphs": [
+            "In an extraordinary authentic hadith recorded by Imam at-Tirmidhi, the Prophet ﷺ painted an unforgettable picture of this journey.",
+            "He said: Imagine a straight, wide road. Along both sides of this road are two walls. In those walls are open doorways leading into dark rooms, and over each doorway hangs a light curtain.",
+            "At the very entrance of the highway stands a caller shouting: *'O people! Enter the straight path together and do not branch off!'*",
+            "And high above the highway stands another caller. Whenever a traveler is tempted to pull back one of those curtains and peek into an open room, the caller shouts: *'Woe to you! Do not open that curtain! If you open it, you will enter it!'*",
+            "The Prophet ﷺ then explained: The road is Islam. The walls are the limits of Allah. The open doors behind the curtains are the things Allah has forbidden. The caller at the gate is the Holy Qur'an. And the caller shouting from above is the voice of conscience—the admonisher of Allah placed inside the heart of every believer."
+          ],
+          "full_text": "In an extraordinary authentic hadith recorded by Imam at-Tirmidhi, the Prophet ﷺ painted an unforgettable picture of this journey.\n\nHe said: Imagine a straight, wide road. Along both sides of this road are two walls. In those walls are open doorways leading into dark rooms, and over each doorway hangs a light curtain.\n\nAt the very entrance of the highway stands a caller shouting: *'O people! Enter the straight path together and do not branch off!'*\n\nAnd high above the highway stands another caller. Whenever a traveler is tempted to pull back one of those curtains and peek into an open room, the caller shouts: *'Woe to you! Do not open that curtain! If you open it, you will enter it!'*\n\nThe Prophet ﷺ then explained: The road is Islam. The walls are the limits of Allah. The open doors behind the curtains are the things Allah has forbidden. The caller at the gate is the Holy Qur'an. And the caller shouting from above is the voice of conscience—the admonisher of Allah placed inside the heart of every believer."
+        },
+        {
+          "timecode_display": "03:00 – 04:00",
+          "start_time_sec": 180.0,
+          "end_time_sec": 240.0,
+          "title": "TADABBUR — BETWEEN ANGER AND DRIFTING",
+          "visual": "Focus on the open verses of Surah Al-Fatihah, illuminated by warm morning light.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "Look at how Surah Al-Fatihah concludes:",
+            "$$\\text{صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ}$$",
+            "The scholars point out that humans deviate in two distinct ways: 1. *Al-Maghdub 'alayhim:* Knowing the truth, but refusing to act upon it because of pride or greed. 2. *Ad-Dallin:* Having good intentions, but lacking authentic knowledge, drifting aimlessly in ignorance.",
+            "The Straight Path is the razor-thin line of balance: Knowledge married to action. Sincerity married to truth."
+          ],
+          "full_text": "Look at how Surah Al-Fatihah concludes:\n\n$$\\text{صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ}$$\n\nThe scholars point out that humans deviate in two distinct ways: 1. *Al-Maghdub 'alayhim:* Knowing the truth, but refusing to act upon it because of pride or greed. 2. *Ad-Dallin:* Having good intentions, but lacking authentic knowledge, drifting aimlessly in ignorance.\n\nThe Straight Path is the razor-thin line of balance: Knowledge married to action. Sincerity married to truth."
+        },
+        {
+          "timecode_display": "04:00 – 05:00",
+          "start_time_sec": 240.0,
+          "end_time_sec": 300.0,
+          "title": "PRACTICAL ACTION & CALL TO PRAYER",
+          "visual": "A traditional wooden dhow gliding calmly across deep ocean waters toward a sunlit dawn horizon, steady purposeful journey, unpopulated, zero humans.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "In a few hours, the call to prayer will echo for your next salah. You will stand up. You will raise your hands. You will recite Surah Al-Fatihah.",
+            "When you reach verse 6, do not let your tongue rush past it out of habit. Pause. Feel your utter poverty before Allah. Feel the weight of the day ahead of you. And say it with your entire soul: **Ihdināṣ-Ṣirāṭ al-Mustaqīm.**",
+            "Read it. Understand it. Live it. And come back tomorrow."
+          ],
+          "full_text": "In a few hours, the call to prayer will echo for your next salah. You will stand up. You will raise your hands. You will recite Surah Al-Fatihah.\n\nWhen you reach verse 6, do not let your tongue rush past it out of habit. Pause. Feel your utter poverty before Allah. Feel the weight of the day ahead of you. And say it with your entire soul: **Ihdināṣ-Ṣirāṭ al-Mustaqīm.**\n\nRead it. Understand it. Live it. And come back tomorrow."
+        }
+      ]
+    },
+    {
+      "episode_number": 7,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 7,
+      "surah_name": "Al-A'raf",
+      "title": "Why Does Allah Ask Us to Read Slowly?",
+      "surah_examined": "Surah Al-A'raf",
+      "duration_seconds": 216.52,
+      "duration_display": "3:36",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP07/QURAN-COMEBACK-EP07-FULL-MASTER.mp4",
+      "master_size_mb": 45.7,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP07/QURAN-COMEBACK-EP07-SHORT-001A.mp4",
+      "short_size_mb": 24.7,
+      "audio_url": "11_AUDIO/EP07_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP07_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-007.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:35",
+          "start_time_sec": 0.0,
+          "end_time_sec": 35.0,
+          "title": "THE HOOK",
+          "visual": "Close-up of an antique hourglass on a dark wooden desk. Fine pale grains of sand falling slowly, one by one. In the soft background, warm beeswax candlelight glows quietly in a still room at night.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "We live in a world obsessed with speed. We listen to podcasts at 1.5x speed. We skim articles in twenty seconds. We rush through emails, traffic, conversations, and even our meals.",
+            "And without realizing it, we brought that frantic rush to the Holy Qur'an.",
+            "We open the Mushaf and our eyes dart to the bottom of the page: *'How many pages left until the end of the juz? How fast can I finish this chapter?'*",
+            "We turn the Book of Allah into a checklist. And then we wonder why we closed the Book feeling as empty as when we opened it."
+          ],
+          "full_text": "We live in a world obsessed with speed. We listen to podcasts at 1.5x speed. We skim articles in twenty seconds. We rush through emails, traffic, conversations, and even our meals.\n\nAnd without realizing it, we brought that frantic rush to the Holy Qur'an.\n\nWe open the Mushaf and our eyes dart to the bottom of the page: *'How many pages left until the end of the juz? How fast can I finish this chapter?'*\n\nWe turn the Book of Allah into a checklist. And then we wonder why we closed the Book feeling as empty as when we opened it."
+        },
+        {
+          "timecode_display": "00:35 – 01:45",
+          "start_time_sec": 35.0,
+          "end_time_sec": 105.0,
+          "title": "THE COMMAND IN THE NIGHT",
+          "visual": "Luminous full moon suspended in deep midnight indigo sky filled with natural stars, casting soft silvery light across silent undulating desert sand dunes.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In the earliest days of revelation, when the Prophet Muhammad ﷺ was overwhelmed by the crushing burden of the message, Allah called him in the dead of night.",
+            "Surah Al-Muzzammil, verse 4:",
+            "$$\\text{أَوْ زِدْ عَلَيْهِ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا}$$",
+            "Allah didn't say: *'Finish as many chapters as possible before dawn.'* He said: **Rattil**—read it with *Tartīl*.",
+            "In classical Arabic, *Tartīl* doesn't just mean beautiful singing. It comes from the image of evenly spaced teeth, or pearls spaced carefully on a thread. It means unhurried speech. Pronouncing every letter. Pausing after every verse. Giving the silence between words as much respect as the words themselves."
+          ],
+          "full_text": "In the earliest days of revelation, when the Prophet Muhammad ﷺ was overwhelmed by the crushing burden of the message, Allah called him in the dead of night.\n\nSurah Al-Muzzammil, verse 4:\n\n$$\\text{أَوْ زِدْ عَلَيْهِ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا}$$\n\nAllah didn't say: *'Finish as many chapters as possible before dawn.'* He said: **Rattil**—read it with *Tartīl*.\n\nIn classical Arabic, *Tartīl* doesn't just mean beautiful singing. It comes from the image of evenly spaced teeth, or pearls spaced carefully on a thread. It means unhurried speech. Pronouncing every letter. Pausing after every verse. Giving the silence between words as much respect as the words themselves."
+        },
+        {
+          "timecode_display": "01:45 – 02:55",
+          "start_time_sec": 105.0,
+          "end_time_sec": 175.0,
+          "title": "THE WARNING OF IBN MAS'UD",
+          "visual": "A magnificent noble dark Arabian horse grazing peacefully in a lush desert oasis meadow at early dawn, moving with calm, unhurried dignity.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "The great companion Abdullah ibn Mas'ud—one of the four men from whom the Prophet ﷺ commanded the companions to learn the Qur'an—saw people beginning to rush their recitation. He gave a warning that every single one of us needs to hear today:",
+            "Read that last sentence again: *Let not your concern be to reach the end of the surah.*",
+            "The goal of opening the Qur'an was never to reach the bottom of page twenty. The goal was to let even half a page reach the bottom of your heart."
+          ],
+          "full_text": "The great companion Abdullah ibn Mas'ud—one of the four men from whom the Prophet ﷺ commanded the companions to learn the Qur'an—saw people beginning to rush their recitation. He gave a warning that every single one of us needs to hear today:\n\nRead that last sentence again: *Let not your concern be to reach the end of the surah.*\n\nThe goal of opening the Qur'an was never to reach the bottom of page twenty. The goal was to let even half a page reach the bottom of your heart."
+        },
+        {
+          "timecode_display": "02:55 – 04:00",
+          "start_time_sec": 175.0,
+          "end_time_sec": 240.0,
+          "title": "TADABBUR — WHY SLOWNESS HEALS",
+          "visual": "Tranquil tracking shot across calm, still lake water at twilight reflecting pine trees and evening stars. A single drop falls, creating slow, expanding ripples across the mirror surface.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "In Surah Al-Furqan, the polytheists asked: *'Why wasn't this Qur'an revealed all at once in a single book?'*",
+            "And Allah answered: *'We revealed it in deliberate stages so that We may strengthen your heart with it.'*",
+            "Fast information informs the intellect. Slow recitation transforms the soul.",
+            "When you rush through twenty verses, your brain processes the grammar, but your heart remains untouched. When you take a single ayah—like *'Indeed, with hardship comes ease'*—and you repeat it three times... You breathe after each phrase... You ask yourself: *What does this mean for my worry right now?* That single verse becomes an anchor that holds you steady for an entire year.",
+            "One drop of rain absorbed into the soil gives life to a garden. A flash flood simply washes the topsoil away."
+          ],
+          "full_text": "In Surah Al-Furqan, the polytheists asked: *'Why wasn't this Qur'an revealed all at once in a single book?'*\n\nAnd Allah answered: *'We revealed it in deliberate stages so that We may strengthen your heart with it.'*\n\nFast information informs the intellect. Slow recitation transforms the soul.\n\nWhen you rush through twenty verses, your brain processes the grammar, but your heart remains untouched. When you take a single ayah—like *'Indeed, with hardship comes ease'*—and you repeat it three times... You breathe after each phrase... You ask yourself: *What does this mean for my worry right now?* That single verse becomes an anchor that holds you steady for an entire year.\n\nOne drop of rain absorbed into the soil gives life to a garden. A flash flood simply washes the topsoil away."
+        },
+        {
+          "timecode_display": "04:00 – 05:00",
+          "start_time_sec": 240.0,
+          "end_time_sec": 300.0,
+          "title": "PRACTICAL ACTION & TONIGHT'S EXPERIMENT",
+          "visual": "Majestic architectural telephoto shot of the white marble colonnade and umbrellas of Masjid an-Nabawi at quiet dawn, soft golden sunrise light sweeping across polished limestone courtyard flags.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "Tonight, I invite you to try a simple experiment.",
+            "Put your phone in another room. Open the Qur'an. Do not aim for a juz. Do not even aim for a full page. Pick just two verses.",
+            "Recite the first verse out loud, slowly. Then close your eyes for thirty seconds. Let the meaning settle into your chest. Recite the second verse. Notice what happens to your breathing. Notice how the internal noise in your mind begins to quiet down.",
+            "Quality before quantity. Depth before distance.",
+            "Read it. Understand it. Live it. And come back tomorrow."
+          ],
+          "full_text": "Tonight, I invite you to try a simple experiment.\n\nPut your phone in another room. Open the Qur'an. Do not aim for a juz. Do not even aim for a full page. Pick just two verses.\n\nRecite the first verse out loud, slowly. Then close your eyes for thirty seconds. Let the meaning settle into your chest. Recite the second verse. Notice what happens to your breathing. Notice how the internal noise in your mind begins to quiet down.\n\nQuality before quantity. Depth before distance.\n\nRead it. Understand it. Live it. And come back tomorrow."
+        }
+      ]
+    },
+    {
+      "episode_number": 8,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 8,
+      "surah_name": "Al-Anfal",
+      "title": "A Qur'an Routine for Someone Who Has No Time",
+      "surah_examined": "Surah Al-Anfal",
+      "duration_seconds": 235.25,
+      "duration_display": "3:55",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP08/QURAN-COMEBACK-EP08-FULL-MASTER.mp4",
+      "master_size_mb": 77.9,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP08/QURAN-COMEBACK-EP08-SHORT-001A.mp4",
+      "short_size_mb": 33.1,
+      "audio_url": "11_AUDIO/EP08_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP08_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-008.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:35",
+          "start_time_sec": 0.0,
+          "end_time_sec": 35.0,
+          "title": "THE ALL-OR-NOTHING TRAP",
+          "visual": "A magnificent peacock standing gracefully in a quiet sunlit courtyard garden, iridescent emerald and sapphire tail feathers catching the morning light as it moves with unhurried dignity.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Here is a cycle you might recognize:",
+            "You feel spiritually depleted. You listen to a powerful reminder, and you say: *'Starting tomorrow, I am going to wake up an hour before Fajr and read a full juz of the Qur'an every single day.'*",
+            "Day one goes well. Day two is harder. On day three, the baby cries all night, or you work a twelve-hour shift. You miss your goal. Guilt washes over you. You feel like a failure. And by day five, you don't even touch the Qur'an. Three months pass before you open it again.",
+            "We call this the *all-or-nothing trap*. And it is destroying our relationship with the Book of Allah."
+          ],
+          "full_text": "Here is a cycle you might recognize:\n\nYou feel spiritually depleted. You listen to a powerful reminder, and you say: *'Starting tomorrow, I am going to wake up an hour before Fajr and read a full juz of the Qur'an every single day.'*\n\nDay one goes well. Day two is harder. On day three, the baby cries all night, or you work a twelve-hour shift. You miss your goal. Guilt washes over you. You feel like a failure. And by day five, you don't even touch the Qur'an. Three months pass before you open it again.\n\nWe call this the *all-or-nothing trap*. And it is destroying our relationship with the Book of Allah."
+        },
+        {
+          "timecode_display": "00:35 – 01:45",
+          "start_time_sec": 35.0,
+          "end_time_sec": 105.0,
+          "title": "THE QUR'AN WAS NOT SENT FOR DISTRESS",
+          "visual": "Lush green terraced mountain ridges of Taif at sunrise, soft morning mist drifting through the valley as warm golden sunlight illuminates ancient stone terraces.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In Surah Ta-Ha, Allah opens the chapter with words that should soothe every exhausted heart:",
+            "$$\\text{مَا أَنزَلْنَا عَلَيْكَ الْقُرْآنَ لِتَشْقَىٰ}$$",
+            "And in Surah Al-Muzzammil, Allah acknowledges our reality: *He knows that some of you are sick, some of you are traveling seeking His bounty, some of you are exhausted... so recite whatever is easy for you.*",
+            "Notice that: Allah didn't command you to burn yourself out. Allah doesn't measure your love by whether you can read for sixty uninterrupted minutes in a chaotic day.",
+            "In an authentic hadith in Sahih al-Bukhari, the Prophet ﷺ was asked: *'Which deeds are most beloved to Allah?'* He answered: **Aḥabbu al-a'māli ilallāhi adwamuhā wa in qall.** *'The most beloved deeds to Allah are those that are most consistent, even if they are small.'*"
+          ],
+          "full_text": "In Surah Ta-Ha, Allah opens the chapter with words that should soothe every exhausted heart:\n\n$$\\text{مَا أَنزَلْنَا عَلَيْكَ الْقُرْآنَ لِتَشْقَىٰ}$$\n\nAnd in Surah Al-Muzzammil, Allah acknowledges our reality: *He knows that some of you are sick, some of you are traveling seeking His bounty, some of you are exhausted... so recite whatever is easy for you.*\n\nNotice that: Allah didn't command you to burn yourself out. Allah doesn't measure your love by whether you can read for sixty uninterrupted minutes in a chaotic day.\n\nIn an authentic hadith in Sahih al-Bukhari, the Prophet ﷺ was asked: *'Which deeds are most beloved to Allah?'* He answered: **Aḥabbu al-a'māli ilallāhi adwamuhā wa in qall.** *'The most beloved deeds to Allah are those that are most consistent, even if they are small.'*"
+        },
+        {
+          "timecode_display": "01:45 – 03:15",
+          "start_time_sec": 105.0,
+          "end_time_sec": 195.0,
+          "title": "THE 10-MINUTE DAILY METHOD",
+          "visual": "Macro cinematic shot of golden honeybees moving methodically across natural honeycomb inside a hollow trunk in an oasis, amber drops of pure honey glistening in sunlight.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "If you have ten minutes, you have enough time to build an unbreakable relationship with Allah. Here is the exact framework we teach in our 7-Day Guide:",
+            "Ten minutes. Not forty minutes. Not two hours. Ten unbroken minutes every single day."
+          ],
+          "full_text": "If you have ten minutes, you have enough time to build an unbreakable relationship with Allah. Here is the exact framework we teach in our 7-Day Guide:\n\nTen minutes. Not forty minutes. Not two hours. Ten unbroken minutes every single day."
+        },
+        {
+          "timecode_display": "03:15 – 04:15",
+          "start_time_sec": 195.0,
+          "end_time_sec": 255.0,
+          "title": "TADABBUR — THE DROP OF WATER ON STONE",
+          "visual": "Macro tracking shot of a single water droplet falling steadily onto a dark ancient stone. Smooth circular indentations carved by centuries of patient droplets.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "Think about this: If you throw an entire bucket of water onto a boulder at once, the water splashes everywhere and evaporates in minutes. The rock remains unchanged.",
+            "But if a single drop of water falls upon that same boulder, every single day, at the exact same spot... over time, that single drop carves straight through the solid stone.",
+            "Ten minutes of Qur'an every single day will soften a heart that ten hours of sporadic reading can never penetrate.",
+            "Do not let Shaytan convince you that ten minutes is too small. Ten minutes with Allah is infinite compared to zero."
+          ],
+          "full_text": "Think about this: If you throw an entire bucket of water onto a boulder at once, the water splashes everywhere and evaporates in minutes. The rock remains unchanged.\n\nBut if a single drop of water falls upon that same boulder, every single day, at the exact same spot... over time, that single drop carves straight through the solid stone.\n\nTen minutes of Qur'an every single day will soften a heart that ten hours of sporadic reading can never penetrate.\n\nDo not let Shaytan convince you that ten minutes is too small. Ten minutes with Allah is infinite compared to zero."
+        },
+        {
+          "timecode_display": "04:15 – 05:00",
+          "start_time_sec": 255.0,
+          "end_time_sec": 300.0,
+          "title": "PRACTICAL ACTION & TODAY'S COMMITMENT",
+          "visual": "Panoramic telephoto shot of the ancient carved sandstone monumental facade of Hegra in Al-Ula standing timeless in the vast golden desert at sunset.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "Look at your schedule tomorrow morning. Find ten minutes. Before you check social media. Before you open your emails. Anchor those ten minutes right after your Fajr prayer, or during your lunch break.",
+            "Commit to ten minutes for seven straight days. Protect it like an appointment with a king. Because it is an appointment with the King of Kings.",
+            "Read it. Understand it. Live it. And come back tomorrow."
+          ],
+          "full_text": "Look at your schedule tomorrow morning. Find ten minutes. Before you check social media. Before you open your emails. Anchor those ten minutes right after your Fajr prayer, or during your lunch break.\n\nCommit to ten minutes for seven straight days. Protect it like an appointment with a king. Because it is an appointment with the King of Kings.\n\nRead it. Understand it. Live it. And come back tomorrow."
+        }
+      ]
+    },
+    {
+      "episode_number": 9,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 9,
+      "surah_name": "At-Tawbah",
+      "title": "The Surah That Explains Why You're Losing",
+      "surah_examined": "Surah At-Tawbah",
+      "duration_seconds": 227.04,
+      "duration_display": "3:47",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP09/QURAN-COMEBACK-EP09-FULL-MASTER.mp4",
+      "master_size_mb": 131.0,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP09/QURAN-COMEBACK-EP09-SHORT-001A.mp4",
+      "short_size_mb": 28.5,
+      "audio_url": "11_AUDIO/EP09_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP09_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-009.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:35",
+          "start_time_sec": 0.0,
+          "end_time_sec": 35.0,
+          "title": "THE DISAPPEARING CLOCK",
+          "visual": "A boundless cinematic view of an infinite spiral galaxy slowly rotating in deep space amidst glowing cosmic nebulae and crystalline star clusters.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you felt lately like time is moving unnaturally fast?",
+            "You wake up on Monday morning, blink your eyes, and suddenly it is Friday night. You look back at the last six months, or the last five years, and a terrifying thought crosses your mind: *'Where did it all go? What did I actually build for my soul?'*",
+            "We check our screens for hours. We hustle. We buy things. We accumulate credentials. And yet, in the quiet moments late at night, a lingering anxiety remains: *I am busy, but I am losing.*",
+            "Fourteen hundred years ago, in just three short verses, Allah revealed the absolute reality of human loss."
+          ],
+          "full_text": "Have you felt lately like time is moving unnaturally fast?\n\nYou wake up on Monday morning, blink your eyes, and suddenly it is Friday night. You look back at the last six months, or the last five years, and a terrifying thought crosses your mind: *'Where did it all go? What did I actually build for my soul?'*\n\nWe check our screens for hours. We hustle. We buy things. We accumulate credentials. And yet, in the quiet moments late at night, a lingering anxiety remains: *I am busy, but I am losing.*\n\nFourteen hundred years ago, in just three short verses, Allah revealed the absolute reality of human loss."
+        },
+        {
+          "timecode_display": "00:35 – 01:45",
+          "start_time_sec": 35.0,
+          "end_time_sec": 105.0,
+          "title": "THE PARABLE OF THE MELTING CAPITAL",
+          "visual": "Deep ocean underwater shot with brilliant sunbeams penetrating dark azure waters, a shimmering school of silver fish gliding gracefully through the deep blue current.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Listen to the oath:",
+            "$$\\text{وَالْعَصْرِ (1) إِنَّ الْإِنسَانَ لَفِي خُسْرٍ (2)}$$",
+            "Notice the Arabic: Allah does not say mankind *might* lose. He says: **Innal-insāna lafī khusr.** *'Indeed, mankind is submerged inside loss.'*",
+            "Loss is the default state of every human being. The classical scholar Imam Fakhr al-Din ar-Razi once wrote: *'I never truly understood this ayah until I was walking through a scorching summer marketplace, and I heard an ice vendor desperately shouting to the crowds: \"Have mercy upon a man whose entire capital is melting away!\"'*",
+            "Think about that. If the ice vendor sits there and does nothing, his ice melts into water. He goes bankrupt. Your time is that block of ice. Every heartbeat, every breath, every second that ticks by is a piece of your life dissolving. If you do not trade your seconds for eternity, you are guaranteed to end in ruin."
+          ],
+          "full_text": "Listen to the oath:\n\n$$\\text{وَالْعَصْرِ (1) إِنَّ الْإِنسَانَ لَفِي خُسْرٍ (2)}$$\n\nNotice the Arabic: Allah does not say mankind *might* lose. He says: **Innal-insāna lafī khusr.** *'Indeed, mankind is submerged inside loss.'*\n\nLoss is the default state of every human being. The classical scholar Imam Fakhr al-Din ar-Razi once wrote: *'I never truly understood this ayah until I was walking through a scorching summer marketplace, and I heard an ice vendor desperately shouting to the crowds: \"Have mercy upon a man whose entire capital is melting away!\"'*\n\nThink about that. If the ice vendor sits there and does nothing, his ice melts into water. He goes bankrupt. Your time is that block of ice. Every heartbeat, every breath, every second that ticks by is a piece of your life dissolving. If you do not trade your seconds for eternity, you are guaranteed to end in ruin."
+        },
+        {
+          "timecode_display": "01:45 – 03:00",
+          "start_time_sec": 105.0,
+          "end_time_sec": 180.0,
+          "title": "THE FOUR CONDITIONS OF SALVATION",
+          "visual": "A vibrant, living underwater coral reef teeming with schools of yellow and turquoise tropical fish weaving through blooming coral branches in crystal clear water.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Then Allah gives the only exception in verse 3:",
+            "$$\\text{إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ}$$",
+            "Imam ash-Shafi'i famously said: *'If humanity reflected upon this single surah alone, it would be enough for them.'*",
+            "Why? Because it outlines the four non-negotiable anchors: 1. **Iman:** You cannot live on blind autopilot; you must seek authentic knowledge. 2. **Righteous Action:** Knowledge without practice is hypocrisy. 3. **Advising to Truth:** You cannot be a private righteous person who ignores the world; you must stand for integrity and remind others. 4. **Advising to Patience:** Because standing for truth is exhausting, and you need endurance."
+          ],
+          "full_text": "Then Allah gives the only exception in verse 3:\n\n$$\\text{إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ}$$\n\nImam ash-Shafi'i famously said: *'If humanity reflected upon this single surah alone, it would be enough for them.'*\n\nWhy? Because it outlines the four non-negotiable anchors: 1. **Iman:** You cannot live on blind autopilot; you must seek authentic knowledge. 2. **Righteous Action:** Knowledge without practice is hypocrisy. 3. **Advising to Truth:** You cannot be a private righteous person who ignores the world; you must stand for integrity and remind others. 4. **Advising to Patience:** Because standing for truth is exhausting, and you need endurance."
+        },
+        {
+          "timecode_display": "03:00 – 04:00",
+          "start_time_sec": 180.0,
+          "end_time_sec": 240.0,
+          "title": "TADABBUR — WHAT COMPANIONS DID BEFORE SAYING GOODBYE",
+          "visual": "An exquisite Bird of Paradise (Cenderawasih) perched in a lush, misty ancient rainforest canopy, slowly spreading its iridescent emerald and golden plumes in the morning light.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "In an authentic narration in At-Tabarani, Abu Madinah ad-Darimi tells us: Whenever two companions of the Prophet ﷺ met—even for a few minutes—they would never part ways until one of them recited Surah Al-Asr to the other. Then they would say *As-salamu alaykum* and walk away.",
+            "Why? Because they knew how fragile the human mind is. They knew how easily conversations drift into gossip, worldly complaints, and empty boasting. Surah Al-Asr was their compass. It was their way of looking each other in the eye and saying: *'Remember: Our ice is melting. Don't waste your life.'*"
+          ],
+          "full_text": "In an authentic narration in At-Tabarani, Abu Madinah ad-Darimi tells us: Whenever two companions of the Prophet ﷺ met—even for a few minutes—they would never part ways until one of them recited Surah Al-Asr to the other. Then they would say *As-salamu alaykum* and walk away.\n\nWhy? Because they knew how fragile the human mind is. They knew how easily conversations drift into gossip, worldly complaints, and empty boasting. Surah Al-Asr was their compass. It was their way of looking each other in the eye and saying: *'Remember: Our ice is melting. Don't waste your life.'*"
+        },
+        {
+          "timecode_display": "04:00 – 05:00",
+          "start_time_sec": 240.0,
+          "end_time_sec": 300.0,
+          "title": "PRACTICAL ACTION & TODAY'S RESET",
+          "visual": "Epic panoramic view of towering green mountain peaks draped in mist, with cascading waterfalls catching radiant golden sunset rays.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "Before this day closes:",
+            "Look at your screen-time report. Look at how many hours went into scrolling through other people's lives. Then turn your heart back to the Words of your Creator.",
+            "Stop the melting. Take five minutes right now. Read Surah Al-Asr slowly. And text a friend or family member one genuine word of encouragement or truth.",
+            "Be the one who reminds others of patience. Because the clock is not waiting for anyone.",
+            "Read it. Understand it. Live it. And come back tomorrow."
+          ],
+          "full_text": "Before this day closes:\n\nLook at your screen-time report. Look at how many hours went into scrolling through other people's lives. Then turn your heart back to the Words of your Creator.\n\nStop the melting. Take five minutes right now. Read Surah Al-Asr slowly. And text a friend or family member one genuine word of encouragement or truth.\n\nBe the one who reminds others of patience. Because the clock is not waiting for anyone.\n\nRead it. Understand it. Live it. And come back tomorrow."
+        }
+      ]
+    },
+    {
+      "episode_number": 10,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 10,
+      "surah_name": "Yunus",
+      "title": "30 Days From Now, You Could Be Different",
+      "surah_examined": "Surah Yunus",
+      "duration_seconds": 263.58,
+      "duration_display": "4:23",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP10/QURAN-COMEBACK-EP10-FULL-MASTER.mp4",
+      "master_size_mb": 72.0,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP10/QURAN-COMEBACK-EP10-SHORT-001A.mp4",
+      "short_size_mb": 11.2,
+      "audio_url": "11_AUDIO/EP10_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP10_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-010.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:45",
+          "start_time_sec": 0.0,
+          "end_time_sec": 45.0,
+          "title": "LOOKING BACK AT THE JOURNEY",
+          "visual": "A vast, tranquil ocean coastline at golden sunrise, gentle rhythmic pastel blue waves rolling onto clean natural shores, solitary white sea birds gliding effortlessly across an open pastel sky with generous negative space.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Ten episodes ago, we began with a simple, uncomfortable truth: *You don't need another Islamic video. You need the Qur'an.*",
+            "We looked at why we feel distant from Allah. We saw how Allah answers our unspoken anxieties before we even make dua. We shattered the lie that you have to be perfect before opening His Book. We learned that with every single hardship, dual ease is already planted within it. We learned why we beg for guidance seventeen times a day. We remembered that life is like melting ice, and that even ten unhurried minutes a day can soften a stone heart.",
+            "And now, you stand at the crossroads. You can close this tab, return to the endless digital scroll, and let this be just another video you watched. Or you can make today the day you actually returned."
+          ],
+          "full_text": "Ten episodes ago, we began with a simple, uncomfortable truth: *You don't need another Islamic video. You need the Qur'an.*\n\nWe looked at why we feel distant from Allah. We saw how Allah answers our unspoken anxieties before we even make dua. We shattered the lie that you have to be perfect before opening His Book. We learned that with every single hardship, dual ease is already planted within it. We learned why we beg for guidance seventeen times a day. We remembered that life is like melting ice, and that even ten unhurried minutes a day can soften a stone heart.\n\nAnd now, you stand at the crossroads. You can close this tab, return to the endless digital scroll, and let this be just another video you watched. Or you can make today the day you actually returned."
+        },
+        {
+          "timecode_display": "00:45 – 01:55",
+          "start_time_sec": 45.0,
+          "end_time_sec": 115.0,
+          "title": "THE DIVINE PROMISE OF CHANGE",
+          "visual": "Cinematic macro shot of a vibrant green plant sprout emerging gracefully from rich dark earth, morning dew drops glistening on fresh unfurling leaves under warm golden sunbeams.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In Surah Ar-Ra'd, Allah makes an unconditional promise:",
+            "$$\\text{إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ}$$",
+            "We spend years waiting for our circumstances to change: *'When my schedule gets easier... when I get a better job... when my stress goes away... then I will focus on the Qur'an.'*",
+            "Allah says: *The order is the other way around.* You change the state of your heart first. You decide to give Allah ten honest minutes a day. And Allah will re-order your entire universe around that sincerity.",
+            "In an authentic Hadith Qudsi in Sahih al-Bukhari, Allah tells us what happens when you take that step: *'If My servant draws near to Me a hand's span, I draw near to him an arm's length. And if he comes to Me walking, I go to him running.'*",
+            "Think about who is running toward you: The Creator of the galaxies. The Sustainer of the seven heavens. He is waiting for you to simply take the first step."
+          ],
+          "full_text": "In Surah Ar-Ra'd, Allah makes an unconditional promise:\n\n$$\\text{إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ}$$\n\nWe spend years waiting for our circumstances to change: *'When my schedule gets easier... when I get a better job... when my stress goes away... then I will focus on the Qur'an.'*\n\nAllah says: *The order is the other way around.* You change the state of your heart first. You decide to give Allah ten honest minutes a day. And Allah will re-order your entire universe around that sincerity.\n\nIn an authentic Hadith Qudsi in Sahih al-Bukhari, Allah tells us what happens when you take that step: *'If My servant draws near to Me a hand's span, I draw near to him an arm's length. And if he comes to Me walking, I go to him running.'*\n\nThink about who is running toward you: The Creator of the galaxies. The Sustainer of the seven heavens. He is waiting for you to simply take the first step."
+        },
+        {
+          "timecode_display": "01:55 – 03:30",
+          "start_time_sec": 115.0,
+          "end_time_sec": 210.0,
+          "title": "THE PARABLE OF THE GOOD TREE",
+          "visual": "A monumental, ancient olive tree with massive deep roots gripping the earth on a lush green hilltop, vast vibrant green canopy spreading majestically toward an open clear blue sky, warm morning sunlight streaming through leaves.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In Surah Ibrahim, Allah gives the most beautiful metaphor in the entire Qur'an for what your life looks like when it is anchored in revelation:",
+            "$$\\text{أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ (24) تُؤْتِي أُكُلَهَا كُلَّ حِينٍ بِإِذْنِ رَبِّهَا}$$",
+            "Look at that tree. When the summer heat burns everything around it, its deep roots drink from unseen springs. When the autumn winds howl, its trunk does not sway because its foundation is immovable. When winter comes, it bears fruit season after season.",
+            "That tree is the soul that reads the Qur'an with *tadabbur*. When worldly storms hit you—when illness strikes, when relationships crack, when anxiety surges—everyone else is swept away like dead leaves. But you stand firm. Because your roots are drinking from the eternal words of Allah."
+          ],
+          "full_text": "In Surah Ibrahim, Allah gives the most beautiful metaphor in the entire Qur'an for what your life looks like when it is anchored in revelation:\n\n$$\\text{أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ (24) تُؤْتِي أُكُلَهَا كُلَّ حِينٍ بِإِذْنِ رَبِّهَا}$$\n\nLook at that tree. When the summer heat burns everything around it, its deep roots drink from unseen springs. When the autumn winds howl, its trunk does not sway because its foundation is immovable. When winter comes, it bears fruit season after season.\n\nThat tree is the soul that reads the Qur'an with *tadabbur*. When worldly storms hit you—when illness strikes, when relationships crack, when anxiety surges—everyone else is swept away like dead leaves. But you stand firm. Because your roots are drinking from the eternal words of Allah."
+        },
+        {
+          "timecode_display": "03:30 – 04:45",
+          "start_time_sec": 210.0,
+          "end_time_sec": 285.0,
+          "title": "TADABBUR — 30 DAYS FROM NOW",
+          "visual": "High-speed macro slow-motion shot of an iridescent jewel-toned hummingbird hovering gracefully mid-air beside vibrant wild forest flowers, delicate wings beating smoothly in soft morning mist.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "Imagine yourself thirty days from now.",
+            "Thirty days of opening the Qur'an every single morning for ten minutes. Thirty days of reflecting on a single ayah before checking social media. Thirty days of pouring your heart out in sincere, unhurried dua.",
+            "Your problems may not magically disappear. Bills will still need to be paid. Life will still have difficulties. But *you* will not be the same person facing them.",
+            "Your chest will have expanded (*sharh*). Your tongue will be cleansed of backbiting and complaints. Your eyes will see divine wisdom where you once saw chaos. And for the first time in years, when you stand in prayer, your soul will be present."
+          ],
+          "full_text": "Imagine yourself thirty days from now.\n\nThirty days of opening the Qur'an every single morning for ten minutes. Thirty days of reflecting on a single ayah before checking social media. Thirty days of pouring your heart out in sincere, unhurried dua.\n\nYour problems may not magically disappear. Bills will still need to be paid. Life will still have difficulties. But *you* will not be the same person facing them.\n\nYour chest will have expanded (*sharh*). Your tongue will be cleansed of backbiting and complaints. Your eyes will see divine wisdom where you once saw chaos. And for the first time in years, when you stand in prayer, your soul will be present."
+        },
+        {
+          "timecode_display": "04:45 – 06:00",
+          "start_time_sec": 285.0,
+          "end_time_sec": 360.0,
+          "title": "THE COVENANT OF RETURN",
+          "visual": "Ultra-wide panoramic cinematic aerial glide over majestic emerald-green mountain ridges at sunset, dramatic natural waterfalls plunging into crystal clear valley rivers, golden amber light illuminating mist rising from the peaks.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "This was never meant to be just a ten-episode series. This is your invitation to come home.",
+            "If you haven't yet, download the free 7-Day Guide in the description below. Complete Day 1 today. If you want to walk through all 114 surahs with us, our comprehensive guided reflection book is waiting for you.",
+            "Do not let today pass without touching the Book of Allah. Take the Mushaf into your hands. Open it. Read one verse.",
+            "And remember the words that built this entire community: **READ. REFLECT. RETURN.**",
+            "Assalamu alaykum wa rahmatullahi wa barakatuh."
+          ],
+          "full_text": "This was never meant to be just a ten-episode series. This is your invitation to come home.\n\nIf you haven't yet, download the free 7-Day Guide in the description below. Complete Day 1 today. If you want to walk through all 114 surahs with us, our comprehensive guided reflection book is waiting for you.\n\nDo not let today pass without touching the Book of Allah. Take the Mushaf into your hands. Open it. Read one verse.\n\nAnd remember the words that built this entire community: **READ. REFLECT. RETURN.**\n\nAssalamu alaykum wa rahmatullahi wa barakatuh."
+        }
+      ]
+    },
+    {
+      "episode_number": 11,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 11,
+      "surah_name": "Hud",
+      "title": "How to Stand Firm When Everything Around You Is Shaking",
+      "surah_examined": "Surah Hud",
+      "duration_seconds": 234.38,
+      "duration_display": "3:54",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP11/QURAN-COMEBACK-EP11-FULL-MASTER.mp4",
+      "master_size_mb": 48.1,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP11/QURAN-COMEBACK-EP11-SHORT-001A.mp4",
+      "short_size_mb": 10.9,
+      "audio_url": "11_AUDIO/EP11_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP11_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-011.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:45",
+          "start_time_sec": 0.0,
+          "end_time_sec": 45.0,
+          "title": "THE WEIGHT OF HOLDING ON",
+          "visual": "Panoramic cinematic sweep across the ancient green terraces of the Taif mountains in Saudi Arabia, shrouded in shifting morning mist. Sunlight gently penetrates low-hanging clouds over majestic rugged peaks with generous negative space.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever felt so spiritually exhausted that just holding on to your faith felt like holding a burning ember?",
+            "You look around at the world, at the speed of modern life, at the constant noise and distractions pulling your attention in a thousand directions. And quietly, in the privacy of your own chest, you ask: How am I supposed to stay steadfast when everything around me feels like it's collapsing?",
+            "We run from podcast to podcast, seeking a quick fix for the restlessness inside us. But we forget that the One who fashioned this heart sent down a specific anchor for its stability."
+          ],
+          "full_text": "Have you ever felt so spiritually exhausted that just holding on to your faith felt like holding a burning ember?\n\nYou look around at the world, at the speed of modern life, at the constant noise and distractions pulling your attention in a thousand directions. And quietly, in the privacy of your own chest, you ask: How am I supposed to stay steadfast when everything around me feels like it's collapsing?\n\nWe run from podcast to podcast, seeking a quick fix for the restlessness inside us. But we forget that the One who fashioned this heart sent down a specific anchor for its stability."
+        },
+        {
+          "timecode_display": "00:45 – 01:50",
+          "start_time_sec": 45.0,
+          "end_time_sec": 110.0,
+          "title": "THE COMMAND OF ISTIQAMAH",
+          "visual": "Macro slow-motion of golden honeybees working rhythmically and harmoniously on a pristine honeycomb in warm golden sunlight. Deliberate, purposeful movement of living creation obeying divine instinct.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In Surah Hud, Allah reveals a verse that shook the greatest soul that ever walked the earth:",
+            "'So remain on a right course as you have been commanded, you and those who have turned back with you to Allah, and do not transgress. Indeed, He is Seeing of what you do.'",
+            "Listen to the precision of this command: 'Fa-staqim kama umirta' — stand firm as you were commanded, not as your emotions dictate, not according to the shifting trends of society.",
+            "Look at the honeybee. It does not panic when the wind howls. It does not waver in its purpose. It follows the divine inspiration woven into its nature, building sweetness one quiet cell at a time. That is the essence of Istiqamah: quiet, daily constancy in the face of chaos."
+          ],
+          "full_text": "In Surah Hud, Allah reveals a verse that shook the greatest soul that ever walked the earth:\n\n'So remain on a right course as you have been commanded, you and those who have turned back with you to Allah, and do not transgress. Indeed, He is Seeing of what you do.'\n\nListen to the precision of this command: 'Fa-staqim kama umirta' — stand firm as you were commanded, not as your emotions dictate, not according to the shifting trends of society.\n\nLook at the honeybee. It does not panic when the wind howls. It does not waver in its purpose. It follows the divine inspiration woven into its nature, building sweetness one quiet cell at a time. That is the essence of Istiqamah: quiet, daily constancy in the face of chaos."
+        },
+        {
+          "timecode_display": "01:50 – 03:15",
+          "start_time_sec": 110.0,
+          "end_time_sec": 195.0,
+          "title": "WHAT CLASSICAL TAFSIR EXPLAINS",
+          "visual": "A luminous full moon suspended in an infinite night sky filled with millions of sparkling stars, casting cool silver light over the gentle curves of sweeping desert dunes. Deep cosmic stillness and tranquil negative space.",
+          "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.",
+          "paragraphs": [
+            "When the companions asked the Prophet Muhammad, peace be upon him, why grey hairs had appeared in his beard, he replied: 'Surah Hud and its sisters have made my hair grey.'",
+            "Ibn Abbas explained that across the entire Qur'an, no single verse was heavier upon the Messenger of Allah than this command to stand firm. If the most beloved of creation felt the immense gravity of this ayah, how could any of us expect the spiritual path to be effortless?",
+            "Yet immediately after this commanding weight, Allah reveals the gentlest divine relief in verse 114:",
+            "'Indeed, good deeds wipe out evil deeds. That is a reminder for those who remember.'",
+            "Istiqamah was never meant to mean perfection. It does not mean you will never slip, or feel tired, or stumble. It means every single time you fall, you turn back. It means you allow your small, consistent acts of good to wash away the stains of yesterday."
+          ],
+          "full_text": "When the companions asked the Prophet Muhammad, peace be upon him, why grey hairs had appeared in his beard, he replied: 'Surah Hud and its sisters have made my hair grey.'\n\nIbn Abbas explained that across the entire Qur'an, no single verse was heavier upon the Messenger of Allah than this command to stand firm. If the most beloved of creation felt the immense gravity of this ayah, how could any of us expect the spiritual path to be effortless?\n\nYet immediately after this commanding weight, Allah reveals the gentlest divine relief in verse 114:\n\n'Indeed, good deeds wipe out evil deeds. That is a reminder for those who remember.'\n\nIstiqamah was never meant to mean perfection. It does not mean you will never slip, or feel tired, or stumble. It means every single time you fall, you turn back. It means you allow your small, consistent acts of good to wash away the stains of yesterday."
+        },
+        {
+          "timecode_display": "03:15 – 04:30",
+          "start_time_sec": 195.0,
+          "end_time_sec": 270.0,
+          "title": "THE TADABBUR SHIFT & THE 3-DEEDS ANCHOR",
+          "visual": "A magnificent jewel-toned peacock walking gracefully across a tranquil, sun-dappled courtyard garden. Its shimmering emerald and sapphire plumage catches the morning light with unhurried, regal poise.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "Take a slow, deep breath and reflect on your own reality today.",
+            "What would happen if you stopped measuring your faith by impossible standards of perfection? What would change if you realized that Allah does not demand that you never feel weak, but simply that you never stop returning to Him?",
+            "Here is your practical anchor for today: The Three-Good-Deeds Protocol.",
+            "Whenever guilt paralyzes you, or you feel your discipline slipping, do not punish yourself by staying away from Allah. Instead, immediately perform three quiet micro-deeds: give a silent hidden charity, pray two quiet rak'ahs of prayer, or whisper sincere words of gratitude. Let the good actively dissolve the bad."
+          ],
+          "full_text": "Take a slow, deep breath and reflect on your own reality today.\n\nWhat would happen if you stopped measuring your faith by impossible standards of perfection? What would change if you realized that Allah does not demand that you never feel weak, but simply that you never stop returning to Him?\n\nHere is your practical anchor for today: The Three-Good-Deeds Protocol.\n\nWhenever guilt paralyzes you, or you feel your discipline slipping, do not punish yourself by staying away from Allah. Instead, immediately perform three quiet micro-deeds: give a silent hidden charity, pray two quiet rak'ahs of prayer, or whisper sincere words of gratitude. Let the good actively dissolve the bad."
+        },
+        {
+          "timecode_display": "04:30 – 05:25",
+          "start_time_sec": 270.0,
+          "end_time_sec": 325.0,
+          "title": "THE LIVING ACTION & CALL TO RETURN",
+          "visual": "Golden morning light breaking over the sacred architectural skyline and open white marble grounds of Masjid an-Nabawi in Medina. Serene tranquility, gentle morning breeze, the ultimate sanctuary of peace.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "Steadfastness is not an emotional feeling that you wait for. It is a decision you make each morning when you open the Book of Allah.",
+            "Do not let tonight pass without touching the Qur'an. Turn off your screen, sit in the quiet of your room, open Surah Hud, and listen to the voice of your Lord calling you back to steadfast ground.",
+            "You don't need to fix your entire life in one day. You only need to take the next faithful step.",
+            "Read it. Reflect upon it. Return to Him."
+          ],
+          "full_text": "Steadfastness is not an emotional feeling that you wait for. It is a decision you make each morning when you open the Book of Allah.\n\nDo not let tonight pass without touching the Qur'an. Turn off your screen, sit in the quiet of your room, open Surah Hud, and listen to the voice of your Lord calling you back to steadfast ground.\n\nYou don't need to fix your entire life in one day. You only need to take the next faithful step.\n\nRead it. Reflect upon it. Return to Him."
+        }
+      ]
+    },
+    {
+      "episode_number": 12,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 12,
+      "surah_name": "Yusuf",
+      "title": "When Allah's Plan Hurts Before It Heals",
+      "surah_examined": "Surah Yusuf",
+      "duration_seconds": 226.98,
+      "duration_display": "3:46",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP12/QURAN-COMEBACK-EP12-FULL-MASTER.mp4",
+      "master_size_mb": 84.1,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP12/QURAN-COMEBACK-EP12-SHORT-001A.mp4",
+      "short_size_mb": 9.7,
+      "audio_url": "11_AUDIO/EP12_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP12_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-012.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:34",
+          "start_time_sec": 0.0,
+          "end_time_sec": 34.4,
+          "title": "THE DEPTH OF UNSEEN GRIEF",
+          "visual": "Sunbeams penetrating deep azure waters as a shimmering, synchronized school of silver fish glides through the deep ocean current in tranquil unison. Vast oceanic depth and peaceful underwater negative space.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Why do the people closest to you sometimes cause the deepest wounds? And why does Allah allow righteous, sincere souls to endure seasons of profound silence and unseen heartbreak?",
+            "We run from podcast to podcast, from conversation to conversation, searching for someone who truly understands the weight pressing against our chests. But we forget that the One who created this heart sent down a specific sanctuary for its healing.",
+            "You were never meant to carry this loneliness alone."
+          ],
+          "full_text": "Why do the people closest to you sometimes cause the deepest wounds? And why does Allah allow righteous, sincere souls to endure seasons of profound silence and unseen heartbreak?\n\nWe run from podcast to podcast, from conversation to conversation, searching for someone who truly understands the weight pressing against our chests. But we forget that the One who created this heart sent down a specific sanctuary for its healing.\n\nYou were never meant to carry this loneliness alone."
+        },
+        {
+          "timecode_display": "00:34 – 01:22",
+          "start_time_sec": 34.4,
+          "end_time_sec": 82.99,
+          "title": "THE CRY OF YA'QUB",
+          "visual": "Boundless expanse of deep cosmic space where a majestic spiral galaxy rotates smoothly amidst glowing violet and sapphire nebulae and crystalline star clusters. Humbling celestial scale and tranquil negative space.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In Surah Yusuf, when the prophet Ya'qub was consumed by years of grief for his lost son, his own family told him he would destroy himself with sorrow. But listen to his immortal reply in verse 86:",
+            "'He said: I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.'",
+            "Notice how intimate this refuge is. Ya'qub did not broadcast his pain to a heedless world. He did not become bitter or question the wisdom of his Creator. He redirected the entire ocean of his sorrow into a private conversation with Allah.",
+            "He understood that human ears may grow weary of your tears, but the Lord of the heavens and earth draws closer every time you whisper His name."
+          ],
+          "full_text": "In Surah Yusuf, when the prophet Ya'qub was consumed by years of grief for his lost son, his own family told him he would destroy himself with sorrow. But listen to his immortal reply in verse 86:\n\n'He said: I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.'\n\nNotice how intimate this refuge is. Ya'qub did not broadcast his pain to a heedless world. He did not become bitter or question the wisdom of his Creator. He redirected the entire ocean of his sorrow into a private conversation with Allah.\n\nHe understood that human ears may grow weary of your tears, but the Lord of the heavens and earth draws closer every time you whisper His name."
+        },
+        {
+          "timecode_display": "01:22 – 02:21",
+          "start_time_sec": 82.99,
+          "end_time_sec": 141.93,
+          "title": "WHAT CLASSICAL TAFSIR EXPLAINS",
+          "visual": "Macro tracking shot across a vibrant living coral reef, teeming with exotic yellow and turquoise reef fish weaving smoothly through colorful swaying anemones and branching corals under crystal-clear tropical sunlight.",
+          "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.",
+          "paragraphs": [
+            "When the great scholar Ibn al-Qayyim examined the life of Yusuf, peace be upon him, he revealed a breathtaking principle of divine decree.",
+            "Allah's name, Al-Latif—the Subtle, the Most Kind—means that His mercy often moves beneath the surface of apparent disaster.",
+            "Had Yusuf not been thrown into the dark well by his own brothers, he would never have been carried to Egypt. Had he not been falsely accused and cast into prison, he would never have interpreted the king's dream. Every door that slammed shut in his face was not a rejection, but divine redirection guiding him to his ultimate purpose.",
+            "As the Prophet Muhammad, peace be upon him, affirmed in authentic tradition: 'No fatigue, illness, sorrow, or sadness afflicts a Muslim, even the prick of a thorn, except that Allah expiates some of his sins thereby.'",
+            "Nothing in your trial is wasted."
+          ],
+          "full_text": "When the great scholar Ibn al-Qayyim examined the life of Yusuf, peace be upon him, he revealed a breathtaking principle of divine decree.\n\nAllah's name, Al-Latif—the Subtle, the Most Kind—means that His mercy often moves beneath the surface of apparent disaster.\n\nHad Yusuf not been thrown into the dark well by his own brothers, he would never have been carried to Egypt. Had he not been falsely accused and cast into prison, he would never have interpreted the king's dream. Every door that slammed shut in his face was not a rejection, but divine redirection guiding him to his ultimate purpose.\n\nAs the Prophet Muhammad, peace be upon him, affirmed in authentic tradition: 'No fatigue, illness, sorrow, or sadness afflicts a Muslim, even the prick of a thorn, except that Allah expiates some of his sins thereby.'\n\nNothing in your trial is wasted."
+        },
+        {
+          "timecode_display": "02:21 – 03:02",
+          "start_time_sec": 141.93,
+          "end_time_sec": 182.07,
+          "title": "THE TADABBUR SHIFT & BEAUTIFUL PATIENCE",
+          "visual": "An exquisite wild Bird of Paradise perched serenely on a moss-covered branch in a lush misty tropical canopy, displaying its iridescent emerald crest and flowing golden plumes in soft morning sunbeams.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "Take a slow, deep breath and look honestly at your own life today.",
+            "What would change if you stopped measuring Allah's love by your immediate comfort? What would happen if you trusted that the very delay you are mourning is actually Allah protecting you from an outcome you cannot see?",
+            "Ya'qub called his posture 'Sabrun Jamil'—a beautiful patience. It is a patience without resentment, a stillness of the heart that says: My Lord has never failed me before, and He will not abandon me now.",
+            "Your story is not finished. The ink has not dried upon your sorrow."
+          ],
+          "full_text": "Take a slow, deep breath and look honestly at your own life today.\n\nWhat would change if you stopped measuring Allah's love by your immediate comfort? What would happen if you trusted that the very delay you are mourning is actually Allah protecting you from an outcome you cannot see?\n\nYa'qub called his posture 'Sabrun Jamil'—a beautiful patience. It is a patience without resentment, a stillness of the heart that says: My Lord has never failed me before, and He will not abandon me now.\n\nYour story is not finished. The ink has not dried upon your sorrow."
+        },
+        {
+          "timecode_display": "03:02 – 03:46",
+          "start_time_sec": 182.07,
+          "end_time_sec": 226.98,
+          "title": "THE LIVING ACTION & CALL TO RETURN",
+          "visual": "Panoramic cinematic vista of towering emerald-green mountain peaks cloaked in soft morning clouds, with pristine natural waterfalls cascading down rugged rock terraces into a sunlit valley at golden dawn.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "Do not let this reminder pass as mere sentiment. Islam is knowledge accompanied by intentional action.",
+            "Here is your practical anchor for today: The Private Grievance Protocol.",
+            "Whatever betrayal, disappointment, or silent anxiety is keeping you awake at night, refuse to complain to human beings on social media or group chats. Turn off your screen, make wudu, sit in the quiet of your room, and whisper verse 86 of Surah Yusuf directly to Allah alone: 'I only complain of my suffering and my grief to Allah.'",
+            "Open the Qur'an tonight. Sit for five unhurried minutes with Surah Yusuf.",
+            "Read it. Reflect upon it. Return to Him."
+          ],
+          "full_text": "Do not let this reminder pass as mere sentiment. Islam is knowledge accompanied by intentional action.\n\nHere is your practical anchor for today: The Private Grievance Protocol.\n\nWhatever betrayal, disappointment, or silent anxiety is keeping you awake at night, refuse to complain to human beings on social media or group chats. Turn off your screen, make wudu, sit in the quiet of your room, and whisper verse 86 of Surah Yusuf directly to Allah alone: 'I only complain of my suffering and my grief to Allah.'\n\nOpen the Qur'an tonight. Sit for five unhurried minutes with Surah Yusuf.\n\nRead it. Reflect upon it. Return to Him."
+        }
+      ]
+    },
+    {
+      "episode_number": 13,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 13,
+      "surah_name": "Ar-Ra'd",
+      "title": "The Peace You Can't Buy with Money",
+      "surah_examined": "Surah Ar-Ra'd",
+      "duration_seconds": 211.6,
+      "duration_display": "3:31",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP13/QURAN-COMEBACK-EP13-FULL-MASTER.mp4",
+      "master_size_mb": 47.2,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP13/QURAN-COMEBACK-EP13-SHORT-001A.mp4",
+      "short_size_mb": 4.6,
+      "audio_url": "11_AUDIO/EP13_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP13_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-013.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:35",
+          "start_time_sec": 0.0,
+          "end_time_sec": 35.86,
+          "title": "THE PARADOX OF MODERN COMFORT",
+          "visual": "Macro cinematic shot of gentle raindrops trickling down a clear window pane, with a misty green mountain pine forest shrouded in calm overcast morning light. Still, tranquil negative space.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Why is it that our generation has the most comfortable beds, the safest neighborhoods, and yet the highest rates of unexplainable inner panic?",
+            "We surround ourselves with noise, scrolling through endless feeds, trying to drown out the quiet restlessness in our chests. We buy experiences, upgrade our surroundings, and search for peace in human validation.",
+            "Yet late at night, when the screens finally turn off, the ache remains. We forgot that the heart was never engineered to find rest in worldly things."
+          ],
+          "full_text": "Why is it that our generation has the most comfortable beds, the safest neighborhoods, and yet the highest rates of unexplainable inner panic?\n\nWe surround ourselves with noise, scrolling through endless feeds, trying to drown out the quiet restlessness in our chests. We buy experiences, upgrade our surroundings, and search for peace in human validation.\n\nYet late at night, when the screens finally turn off, the ache remains. We forgot that the heart was never engineered to find rest in worldly things."
+        },
+        {
+          "timecode_display": "00:35 – 01:16",
+          "start_time_sec": 35.86,
+          "end_time_sec": 76.44,
+          "title": "THE AYAH OF ITMI'NAN",
+          "visual": "Crystalline mountain spring water rippling gently over smooth river stones and dark pebbles in soft morning daylight. Pure, continuous, unhurried flow of living water.",
+          "soundscape": "Holy Qur'an Arabic recitation with reverent natural acoustic resonance; zero musical instruments (Halal Audio Standard).",
+          "paragraphs": [
+            "In Surah Ar-Ra'd, Allah reveals the single design specification of the human soul:",
+            "'Those who have believed and whose hearts find rest in the remembrance of Allah. Unquestionably, by the remembrance of Allah do hearts find rest.'",
+            "Notice the absolute certainty in the divine word: 'Ala' — unquestionably. There is no alternative route, no secular substitute, no material purchase that can bypass this divine law.",
+            "Just as a mountain stream naturally finds its peace flowing downhill to the sea, the human heart only settles when it remembers the One who created it."
+          ],
+          "full_text": "In Surah Ar-Ra'd, Allah reveals the single design specification of the human soul:\n\n'Those who have believed and whose hearts find rest in the remembrance of Allah. Unquestionably, by the remembrance of Allah do hearts find rest.'\n\nNotice the absolute certainty in the divine word: 'Ala' — unquestionably. There is no alternative route, no secular substitute, no material purchase that can bypass this divine law.\n\nJust as a mountain stream naturally finds its peace flowing downhill to the sea, the human heart only settles when it remembers the One who created it."
+        },
+        {
+          "timecode_display": "01:16 – 02:06",
+          "start_time_sec": 76.44,
+          "end_time_sec": 126.21,
+          "title": "WHAT CLASSICAL TAFSIR EXPLAINS",
+          "visual": "Majestic aerial shot of the meeting of two seas, where emerald-turquoise waters meet deep indigo ocean currents with rolling swells under open skies. Deep, unshakeable equilibrium beneath surface waves.",
+          "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.",
+          "paragraphs": [
+            "Classical scholars of exegesis explain that the word 'Itmi'nan' does not mean temporary relief or a passing feeling of happiness. It means profound, unshakable stability—like an anchor that holds firm no matter how violent the waves become on the surface.",
+            "Ibn al-Qayyim wrote that in the human heart there is a tear that cannot be mended except by turning to Allah, and a loneliness that nothing can cure except companionship with Him.",
+            "The Prophet Muhammad, peace be upon him, gave a striking comparison in authentic tradition: 'The likeness of the one who remembers his Lord and the one who does not is like that of the living and the dead.'",
+            "Without Dhikr, the soul is suffocating—even while the body breathes."
+          ],
+          "full_text": "Classical scholars of exegesis explain that the word 'Itmi'nan' does not mean temporary relief or a passing feeling of happiness. It means profound, unshakable stability—like an anchor that holds firm no matter how violent the waves become on the surface.\n\nIbn al-Qayyim wrote that in the human heart there is a tear that cannot be mended except by turning to Allah, and a loneliness that nothing can cure except companionship with Him.\n\nThe Prophet Muhammad, peace be upon him, gave a striking comparison in authentic tradition: 'The likeness of the one who remembers his Lord and the one who does not is like that of the living and the dead.'\n\nWithout Dhikr, the soul is suffocating—even while the body breathes."
+        },
+        {
+          "timecode_display": "02:06 – 02:50",
+          "start_time_sec": 126.21,
+          "end_time_sec": 170.03,
+          "title": "THE TADABBUR SHIFT & INTERNAL TRANSFORMATION",
+          "visual": "Noble dark Arabian horse grazing peacefully on dewy morning grass in a tranquil desert palm oasis at dawn. Warm morning mist, serene contentment, unhurried presence.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "Take a slow, deep breath and look at how you spend your quiet hours.",
+            "In the same chapter, verse 11, Allah reminds us: 'Indeed, Allah will not change the condition of a people until they change what is in themselves.'",
+            "You cannot expect inner tranquility while feeding your mind twenty-four hours of digital noise, outrage, and comparison. Peace is not an accident. It is the natural fruit of what you cultivate inside your own chest.",
+            "Look at the noble creature in the field. It grazes in complete contentment, trusting the provision of its Maker. What would happen if you brought that same unhurried trust to your soul?"
+          ],
+          "full_text": "Take a slow, deep breath and look at how you spend your quiet hours.\n\nIn the same chapter, verse 11, Allah reminds us: 'Indeed, Allah will not change the condition of a people until they change what is in themselves.'\n\nYou cannot expect inner tranquility while feeding your mind twenty-four hours of digital noise, outrage, and comparison. Peace is not an accident. It is the natural fruit of what you cultivate inside your own chest.\n\nLook at the noble creature in the field. It grazes in complete contentment, trusting the provision of its Maker. What would happen if you brought that same unhurried trust to your soul?"
+        },
+        {
+          "timecode_display": "02:50 – 03:31",
+          "start_time_sec": 170.03,
+          "end_time_sec": 211.59,
+          "title": "THE LIVING ACTION & CALL TO RETURN",
+          "visual": "Low-angle cinematic shot of majestic billowing white cumulus clouds drifting across a vast clear blue sky in morning sunlight. Profound sense of infinite elevation and open space.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "Do not let tonight pass in passive contemplation. Faith is knowledge accompanied by intentional practice.",
+            "Here is your practical anchor for today: The One Hundred Tasbih Digital Detox.",
+            "Tonight, thirty minutes before you sleep, put your phone in another room. Sit in the quiet, breathe deeply, and recite one hundred times: 'Subhan Allah wa bihamdihi' — Glory be to Allah, and His is the praise. Notice how the frantic pulse of the day dissolves into stillness.",
+            "Open Surah Ar-Ra'd. Spend five unhurried minutes with your Lord.",
+            "Read it. Reflect upon it. Return to Him."
+          ],
+          "full_text": "Do not let tonight pass in passive contemplation. Faith is knowledge accompanied by intentional practice.\n\nHere is your practical anchor for today: The One Hundred Tasbih Digital Detox.\n\nTonight, thirty minutes before you sleep, put your phone in another room. Sit in the quiet, breathe deeply, and recite one hundred times: 'Subhan Allah wa bihamdihi' — Glory be to Allah, and His is the praise. Notice how the frantic pulse of the day dissolves into stillness.\n\nOpen Surah Ar-Ra'd. Spend five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."
+        }
+      ]
+    },
+    {
+      "episode_number": 14,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 14,
+      "surah_name": "Ibrahim",
+      "title": "The Secret of Never Losing What You Have",
+      "surah_examined": "Surah Ibrahim",
+      "duration_seconds": 215.98,
+      "duration_display": "3:35",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP14/QURAN-COMEBACK-EP14-FULL-MASTER.mp4",
+      "master_size_mb": 50.9,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP14/QURAN-COMEBACK-EP14-SHORT-001A.mp4",
+      "short_size_mb": 7.8,
+      "audio_url": "11_AUDIO/EP14_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP14_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-014.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:36",
+          "start_time_sec": 0.0,
+          "end_time_sec": 36.36,
+          "title": "THE ANXIETY OF SCARCITY",
+          "visual": "Macro cinematic shot of an ancient gnarled olive tree trunk with massive roots deeply gripping the earth, silver-green leaves gently rustling in warm golden morning sunlight. Stability, endurance, grounded peace.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever looked at a blessing in your life—your health, your family, your livelihood—and felt a sudden, sharp knot of anxiety that one day it might be stripped away?",
+            "We live in a culture driven by scarcity and fear. We hoard our energy, overthink our future, and desperately try to micromanage outcomes we cannot control.",
+            "We search for security in bank accounts, insurance policies, and human promises. But we forget that the One who gave the gift established a specific spiritual fortress to protect it."
+          ],
+          "full_text": "Have you ever looked at a blessing in your life—your health, your family, your livelihood—and felt a sudden, sharp knot of anxiety that one day it might be stripped away?\n\nWe live in a culture driven by scarcity and fear. We hoard our energy, overthink our future, and desperately try to micromanage outcomes we cannot control.\n\nWe search for security in bank accounts, insurance policies, and human promises. But we forget that the One who gave the gift established a specific spiritual fortress to protect it."
+        },
+        {
+          "timecode_display": "00:36 – 01:21",
+          "start_time_sec": 36.36,
+          "end_time_sec": 81.91,
+          "title": "THE DIVINE GUARANTEE",
+          "visual": "An exquisite jewel-toned hummingbird hovering with delicate precision at a vibrant mountain blossom, wings in gentle motion, drinking sweet morning nectar bathed in dawn sunbeams.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In Surah Ibrahim, Allah reveals the ultimate law of spiritual conservation:",
+            "'And remember when your Lord proclaimed: If you are grateful, I will surely increase you in favor. But if you are ungrateful, indeed, My punishment is severe.'",
+            "Look closely at the certainty in this decree: 'La-azīdannakum' — I will unconditionally increase you.",
+            "Look at the hummingbird at the flower. It does not store years of nectar in terror of tomorrow. It arrives each dawn with empty wings, trusting that the blossom has already been prepared. Gratitude is not merely saying thank you; it is recognizing that every breath is an unearned gift from the King of kings."
+          ],
+          "full_text": "In Surah Ibrahim, Allah reveals the ultimate law of spiritual conservation:\n\n'And remember when your Lord proclaimed: If you are grateful, I will surely increase you in favor. But if you are ungrateful, indeed, My punishment is severe.'\n\nLook closely at the certainty in this decree: 'La-azīdannakum' — I will unconditionally increase you.\n\nLook at the hummingbird at the flower. It does not store years of nectar in terror of tomorrow. It arrives each dawn with empty wings, trusting that the blossom has already been prepared. Gratitude is not merely saying thank you; it is recognizing that every breath is an unearned gift from the King of kings."
+        },
+        {
+          "timecode_display": "01:21 – 02:12",
+          "start_time_sec": 81.91,
+          "end_time_sec": 132.61,
+          "title": "WHAT CLASSICAL TAFSIR EXPLAINS",
+          "visual": "Macro slow-motion of golden honeybees systematically building and nurturing a pristine wild honeycomb inside a hollow tree trunk in warm morning light.",
+          "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.",
+          "paragraphs": [
+            "The classical exegete Ibn Kathir recorded that the early scholars described Shukr as two things: the preserver of existing blessings, and the summoner of unseen additions.",
+            "When you thank Allah for what you hold in your hands today, you lock that blessing against decay. And when you remain grateful during hardship, you unlock doors of relief you never knew existed.",
+            "The Prophet Muhammad, peace be upon him, marveled at this inner state in authentic tradition: 'How wonderful is the affair of the believer! For all his affairs are good. If ease comes to him, he is grateful, and that is good for him. And if hardship strikes him, he is patient, and that is good for him.'",
+            "For the grateful soul, there is no such thing as a total loss."
+          ],
+          "full_text": "The classical exegete Ibn Kathir recorded that the early scholars described Shukr as two things: the preserver of existing blessings, and the summoner of unseen additions.\n\nWhen you thank Allah for what you hold in your hands today, you lock that blessing against decay. And when you remain grateful during hardship, you unlock doors of relief you never knew existed.\n\nThe Prophet Muhammad, peace be upon him, marveled at this inner state in authentic tradition: 'How wonderful is the affair of the believer! For all his affairs are good. If ease comes to him, he is grateful, and that is good for him. And if hardship strikes him, he is patient, and that is good for him.'\n\nFor the grateful soul, there is no such thing as a total loss."
+        },
+        {
+          "timecode_display": "02:12 – 02:53",
+          "start_time_sec": 132.61,
+          "end_time_sec": 173.63,
+          "title": "THE TADABBUR SHIFT & THE GOOD TREE",
+          "visual": "A flock of pure white birds soaring freely over a breathtaking turquoise mountain waterfall under a pastel morning sky. Expansive negative space and soaring freedom.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "In the same chapter, Allah gives the parable of the believer's heart:",
+            "'A good word is like a good tree, its root firmly fixed and its branches high in the sky, producing its fruit at all times by permission of its Lord.'",
+            "Take a slow, deep breath and reflect on your own roots.",
+            "Are you anchoring your peace to fragile circumstances that blow away in the wind, or are you rooting your soul in daily recognition of your Lord? A tree with deep roots does not panic during winter. It knows the sap still runs within its trunk, and fruit will return when the appointed time arrives."
+          ],
+          "full_text": "In the same chapter, Allah gives the parable of the believer's heart:\n\n'A good word is like a good tree, its root firmly fixed and its branches high in the sky, producing its fruit at all times by permission of its Lord.'\n\nTake a slow, deep breath and reflect on your own roots.\n\nAre you anchoring your peace to fragile circumstances that blow away in the wind, or are you rooting your soul in daily recognition of your Lord? A tree with deep roots does not panic during winter. It knows the sap still runs within its trunk, and fruit will return when the appointed time arrives."
+        },
+        {
+          "timecode_display": "02:53 – 03:35",
+          "start_time_sec": 173.63,
+          "end_time_sec": 215.98,
+          "title": "THE LIVING ACTION & CALL TO RETURN",
+          "visual": "Sunlight breaking over the white marble colonnades and sacred courtyard arches of Masjid an-Nabawi in Medina. Serene dawn tranquility, golden rays on polished stone.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "Do not let this reminder remain mere sentiment. Faith is knowledge accompanied by deliberate action.",
+            "Here is your practical anchor for today: The Uncounted Blessing Audit.",
+            "Tonight, write down five blessings you currently enjoy that you never once thought to ask for: the rhythm of your beating heart, the clarity of your sight, the quiet air in your lungs, or the unseen harms diverted from your path today. Say 'Alhamdulillah' for each one with conscious presence.",
+            "Open Surah Ibrahim tonight. Sit for five unhurried minutes with your Lord.",
+            "Read it. Reflect upon it. Return to Him."
+          ],
+          "full_text": "Do not let this reminder remain mere sentiment. Faith is knowledge accompanied by deliberate action.\n\nHere is your practical anchor for today: The Uncounted Blessing Audit.\n\nTonight, write down five blessings you currently enjoy that you never once thought to ask for: the rhythm of your beating heart, the clarity of your sight, the quiet air in your lungs, or the unseen harms diverted from your path today. Say 'Alhamdulillah' for each one with conscious presence.\n\nOpen Surah Ibrahim tonight. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."
+        }
+      ]
+    },
+    {
+      "episode_number": 15,
+      "season_number": 1,
+      "season_name": "Season 1: Foundation & Prophetic Origins",
+      "surah_number": 15,
+      "surah_name": "Al-Hijr",
+      "title": "What to Do When Words Wound Your Soul",
+      "surah_examined": "Surah Al-Hijr",
+      "duration_seconds": 221.82,
+      "duration_display": "3:41",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP15/QURAN-COMEBACK-EP15-FULL-MASTER.mp4",
+      "master_size_mb": 45.9,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP15/QURAN-COMEBACK-EP15-SHORT-001A.mp4",
+      "short_size_mb": 6.3,
+      "audio_url": "11_AUDIO/EP15_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP15_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-015.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:39",
+          "start_time_sec": 0.0,
+          "end_time_sec": 39.92,
+          "title": "THE WOUND OF SHARP WORDS",
+          "visual": "Cinematic wide shot of an ocean dawn with cool sea mist rolling gently over calm wild waters in early morning light. Solitary atmosphere, emotional weight, expansive negative space.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever had someone say something so cruel, so dismissive, or so deeply unfair that you felt your entire chest tighten, as if the air was physically being pressed out of your lungs?",
+            "We try to brush it off. We tell ourselves that other people's opinions don't matter, or we fire back with defensive arguments on messaging apps. But inside, the sting lingers for days, replaying in our minds late into the night.",
+            "We search for ways to protect our fragile egos. But we forget that the One who created human speech gave us the exact divine protocol for an aching chest."
+          ],
+          "full_text": "Have you ever had someone say something so cruel, so dismissive, or so deeply unfair that you felt your entire chest tighten, as if the air was physically being pressed out of your lungs?\n\nWe try to brush it off. We tell ourselves that other people's opinions don't matter, or we fire back with defensive arguments on messaging apps. But inside, the sting lingers for days, replaying in our minds late into the night.\n\nWe search for ways to protect our fragile egos. But we forget that the One who created human speech gave us the exact divine protocol for an aching chest."
+        },
+        {
+          "timecode_display": "00:39 – 01:24",
+          "start_time_sec": 39.92,
+          "end_time_sec": 84.04,
+          "title": "THE DIVINE VALIDATION",
+          "visual": "A luminous full moon suspended over pristine, wind-rippled desert sand dunes beneath millions of crystalline stars. Deep cosmic stillness, cool silver luminescence, and peaceful negative space.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In Surah Al-Hijr, Allah speaks directly to the most noble soul that ever lived, acknowledging his silent pain:",
+            "'And We already know that your chest is constrained by what they say. So glorify with praise of your Lord and be of those who prostrate. And worship your Lord until there comes unto you the certainty.'",
+            "Listen to the tenderness of this opening: 'Wa laqad na'lam' — We already know. Allah did not scold the Prophet for feeling hurt. He did not tell him to suppress his emotions or pretend the insults did not wound him.",
+            "He validated the tightness in his chest, and then immediately handed him the celestial cure."
+          ],
+          "full_text": "In Surah Al-Hijr, Allah speaks directly to the most noble soul that ever lived, acknowledging his silent pain:\n\n'And We already know that your chest is constrained by what they say. So glorify with praise of your Lord and be of those who prostrate. And worship your Lord until there comes unto you the certainty.'\n\nListen to the tenderness of this opening: 'Wa laqad na'lam' — We already know. Allah did not scold the Prophet for feeling hurt. He did not tell him to suppress his emotions or pretend the insults did not wound him.\n\nHe validated the tightness in his chest, and then immediately handed him the celestial cure."
+        },
+        {
+          "timecode_display": "01:24 – 02:12",
+          "start_time_sec": 84.04,
+          "end_time_sec": 132.17,
+          "title": "WHAT CLASSICAL TAFSIR EXPLAINS",
+          "visual": "Panoramic cinematic sweep across the resilient stone agricultural terraces of the Taif mountains in Saudi Arabia, shrouded in morning mist. Green foliage rooted firmly against rugged mountain peaks.",
+          "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.",
+          "paragraphs": [
+            "Classical scholars of tafsir noted that when Allah diagnosed the constriction of the chest, He prescribed two specific remedies: Tasbeeh and Sujood.",
+            "Ibn Kathir explains that when human beings insult or betray you, your instinct is to fixate on the creation. Tasbeeh breaks this trap. Saying 'Subhan Allah' elevates your mind above the petty flaws, deceit, and cruelty of people, lifting your gaze to the flawless perfection of your Creator.",
+            "The companion Hudhayfah reported in an authentic tradition: 'Whenever a matter distressed the Prophet Muhammad, peace be upon him, he would immediately hasten to prayer.'",
+            "Prayer was not his duty after the crisis; it was his sanctuary during the storm."
+          ],
+          "full_text": "Classical scholars of tafsir noted that when Allah diagnosed the constriction of the chest, He prescribed two specific remedies: Tasbeeh and Sujood.\n\nIbn Kathir explains that when human beings insult or betray you, your instinct is to fixate on the creation. Tasbeeh breaks this trap. Saying 'Subhan Allah' elevates your mind above the petty flaws, deceit, and cruelty of people, lifting your gaze to the flawless perfection of your Creator.\n\nThe companion Hudhayfah reported in an authentic tradition: 'Whenever a matter distressed the Prophet Muhammad, peace be upon him, he would immediately hasten to prayer.'\n\nPrayer was not his duty after the crisis; it was his sanctuary during the storm."
+        },
+        {
+          "timecode_display": "02:12 – 02:59",
+          "start_time_sec": 132.17,
+          "end_time_sec": 179.42,
+          "title": "THE TADABBUR SHIFT & HEALING IN PROSTRATION",
+          "visual": "A magnificent peacock walking gracefully across sunlit stone flagstones in a quiet garden, trailing its shimmering emerald and sapphire tail feathers in soft morning light.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "Take a slow, deep breath and look at what Sujood truly offers you today.",
+            "When you prostrate, you place the highest part of your physical body—the head that holds your pride, your anxieties, your intellectual overthinking—directly onto the lowest earth. You are physically declaring: I am powerless, but my Lord is Supreme.",
+            "Look at the peacock in the garden. It steps calmly, carrying its breathtaking beauty without self-doubt, unconcerned with the noise around it.",
+            "When you lay your forehead on the carpet in secret, the ground absorbs the weight you were never designed to carry. In Sujood, you whisper your pain into the dust, and it is heard above the seven heavens."
+          ],
+          "full_text": "Take a slow, deep breath and look at what Sujood truly offers you today.\n\nWhen you prostrate, you place the highest part of your physical body—the head that holds your pride, your anxieties, your intellectual overthinking—directly onto the lowest earth. You are physically declaring: I am powerless, but my Lord is Supreme.\n\nLook at the peacock in the garden. It steps calmly, carrying its breathtaking beauty without self-doubt, unconcerned with the noise around it.\n\nWhen you lay your forehead on the carpet in secret, the ground absorbs the weight you were never designed to carry. In Sujood, you whisper your pain into the dust, and it is heard above the seven heavens."
+        },
+        {
+          "timecode_display": "02:59 – 03:41",
+          "start_time_sec": 179.42,
+          "end_time_sec": 221.83,
+          "title": "THE LIVING ACTION & CALL TO RETURN",
+          "visual": "Golden morning sunlight breaking over an expansive ocean coastline, gentle waves rolling smoothly onto natural sand beneath warm pastel skies. Horizon opening up into boundless peace.",
+          "soundscape": "Direct, hopeful and encouraging conversational tone with crisp vocal clarity and grounding presence.",
+          "paragraphs": [
+            "Do not allow the toxicity of other people's words to poison your relationship with Allah.",
+            "Here is your practical anchor for today: The Sajdah of Relief.",
+            "If someone made you feel hurt, insulted, or unappreciated this week, refuse to send an angry message. Instead, perform two quiet rak'ahs of prayer tonight. When you drop into Sujood, stay there for three full minutes. Tell Allah exactly what was said, how it felt, and ask Him to expand your chest with His peace.",
+            "Open Surah Al-Hijr tonight. Sit for five unhurried minutes with your Lord.",
+            "Read it. Reflect upon it. Return to Him."
+          ],
+          "full_text": "Do not allow the toxicity of other people's words to poison your relationship with Allah.\n\nHere is your practical anchor for today: The Sajdah of Relief.\n\nIf someone made you feel hurt, insulted, or unappreciated this week, refuse to send an angry message. Instead, perform two quiet rak'ahs of prayer tonight. When you drop into Sujood, stay there for three full minutes. Tell Allah exactly what was said, how it felt, and ask Him to expand your chest with His peace.\n\nOpen Surah Al-Hijr tonight. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."
+        }
+      ]
+    },
+    {
+      "episode_number": 16,
+      "season_number": 2,
+      "season_name": "Season 2: Honeybees, Night Journey & Sinai",
+      "surah_number": 16,
+      "surah_name": "An-Nahl",
+      "title": "Countless Gifts You Stopped Noticing",
+      "surah_examined": "Surah An-Nahl",
+      "duration_seconds": 216.27,
+      "duration_display": "3:36",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP16/QURAN-COMEBACK-EP16-FULL-MASTER.mp4",
+      "master_size_mb": 64.6,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP16/QURAN-COMEBACK-EP16-SHORT-001A.mp4",
+      "short_size_mb": 11.5,
+      "audio_url": "11_AUDIO/EP16_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP16_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-016.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:47",
+          "start_time_sec": 0.0,
+          "end_time_sec": 47.88,
+          "title": "THE BLINDNESS OF ROUTINE",
+          "visual": "Cinematic tracking shot looking up through a towering mountain forest canopy. Golden morning sunbeams pierce through emerald pine needles and vibrant green leaves, illuminating drifting microscopic mist particles. Deep negative space, tranquil and breathing.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "We complain about the two things that didn't go our way today, while completely ignoring the ten thousand biological miracles that kept us alive since sunrise.",
+            "We obsess over a delayed email, a canceled plan, or a minor financial friction. Yet while we fretted, our heart beat one hundred thousand times without our permission, our lungs absorbed gallons of invisible oxygen, and our optic nerves decoded millions of colors without a single glitch.",
+            "Why is the human mind wired to magnify the missing pebble while walking blind through a palace of gold?",
+            "We search endlessly for gratitude journals and mindfulness apps. But the Qur'an solved this cognitive blindness fourteen centuries ago."
+          ],
+          "full_text": "We complain about the two things that didn't go our way today, while completely ignoring the ten thousand biological miracles that kept us alive since sunrise.\n\nWe obsess over a delayed email, a canceled plan, or a minor financial friction. Yet while we fretted, our heart beat one hundred thousand times without our permission, our lungs absorbed gallons of invisible oxygen, and our optic nerves decoded millions of colors without a single glitch.\n\nWhy is the human mind wired to magnify the missing pebble while walking blind through a palace of gold?\n\nWe search endlessly for gratitude journals and mindfulness apps. But the Qur'an solved this cognitive blindness fourteen centuries ago."
+        },
+        {
+          "timecode_display": "00:47 – 01:30",
+          "start_time_sec": 47.88,
+          "end_time_sec": 90.77,
+          "title": "THE SURAH OF BLESSINGS",
+          "visual": "Cinematic wide underwater shot of a vibrant, pristine living coral reef. Thousands of delicate aquatic creatures move in silent harmony with ocean currents under shimmering shafts of turquoise surface light. Deep tranquility, biological abundance, infinite variety.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In Surah An-Nahl, Allah lays out the ultimate arithmetic of human existence:",
+            "'And if you were to count the blessings of Allah, you could never enumerate them. Indeed, Allah is Forgiving and Merciful.'",
+            "Notice how this verse concludes. You would expect Allah to say: 'You could never count them, therefore you are ungrateful.' But instead, He concludes: 'Indeed, Allah is Forgiving and Merciful.'",
+            "The scholars explain that Allah pardons our inevitable inability to comprehend His favors. He does not expect us to pay back an infinite debt; He simply asks us to stop pretending that we are self-sufficient."
+          ],
+          "full_text": "In Surah An-Nahl, Allah lays out the ultimate arithmetic of human existence:\n\n'And if you were to count the blessings of Allah, you could never enumerate them. Indeed, Allah is Forgiving and Merciful.'\n\nNotice how this verse concludes. You would expect Allah to say: 'You could never count them, therefore you are ungrateful.' But instead, He concludes: 'Indeed, Allah is Forgiving and Merciful.'\n\nThe scholars explain that Allah pardons our inevitable inability to comprehend His favors. He does not expect us to pay back an infinite debt; He simply asks us to stop pretending that we are self-sufficient."
+        },
+        {
+          "timecode_display": "01:30 – 02:18",
+          "start_time_sec": 90.77,
+          "end_time_sec": 138.94,
+          "title": "THE ARCHITECTURE OF THE BEE",
+          "visual": "Cinematic macro close-up of a living community of golden honeybees systematically nurturing honeycomb within hollow tree wood. Golden sunlight illuminates natural beeswax chambers, glowing raw honey, and rhythmic communal movement.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Classical scholars called this entire chapter Surat an-Ni'am—the Surah of Blessings. And at the center of this chapter, Allah commands us to observe the honeybee.",
+            "He inspired the bee to carve dwelling places in mountains, trees, and human structures; to eat from all blossoms; and to produce a liquid of varied colors wherein is healing for people.",
+            "Consider the bee: it takes what is pure, it produces what is sweet, and when it perches upon a slender branch, it never breaks it.",
+            "When you lose gratitude, your soul becomes heavy, breaking everything it touches with resentment. But when you remember divine gifts, your presence becomes like honey—a healing balm to everyone around you."
+          ],
+          "full_text": "Classical scholars called this entire chapter Surat an-Ni'am—the Surah of Blessings. And at the center of this chapter, Allah commands us to observe the honeybee.\n\nHe inspired the bee to carve dwelling places in mountains, trees, and human structures; to eat from all blossoms; and to produce a liquid of varied colors wherein is healing for people.\n\nConsider the bee: it takes what is pure, it produces what is sweet, and when it perches upon a slender branch, it never breaks it.\n\nWhen you lose gratitude, your soul becomes heavy, breaking everything it touches with resentment. But when you remember divine gifts, your presence becomes like honey—a healing balm to everyone around you."
+        },
+        {
+          "timecode_display": "02:18 – 02:58",
+          "start_time_sec": 138.94,
+          "end_time_sec": 178.35,
+          "title": "THE UNCOUNTABLE CURRENCY",
+          "visual": "Close-up cinematic shot of clear mountain spring water rippling gently over smooth river stones and dark pebbles in soft morning daylight. Pure organic movement, crystalline clarity, serene continuous motion.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "The Prophet Muhammad ﷺ gave us the true formula for wealth in a single authentic sentence:",
+            "'Whoever among you wakes up secure in his dwelling, healthy in his body, and possessing his sustenance for the day—it is as though the entire world was gathered for him.'",
+            "Look at your life without the filter of comparison. Do you have bread for today? Is your roof intact? Are you safe from bombs and famine?",
+            "You are not poor. You are living inside answers to prayers that millions of human beings are crying out for at this very second."
+          ],
+          "full_text": "The Prophet Muhammad ﷺ gave us the true formula for wealth in a single authentic sentence:\n\n'Whoever among you wakes up secure in his dwelling, healthy in his body, and possessing his sustenance for the day—it is as though the entire world was gathered for him.'\n\nLook at your life without the filter of comparison. Do you have bread for today? Is your roof intact? Are you safe from bombs and famine?\n\nYou are not poor. You are living inside answers to prayers that millions of human beings are crying out for at this very second."
+        },
+        {
+          "timecode_display": "02:58 – 03:36",
+          "start_time_sec": 178.35,
+          "end_time_sec": 216.26,
+          "title": "THE NATURAL SIGHT WALK",
+          "visual": "Golden dawn illuminating the sacred courtyard colonnades and soaring marble arches of the holy sanctuary, bathed in ethereal morning mist with open skies above. Infinite majesty, grounded presence, boundless spiritual peace.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Here is your practical anchor for today: The Natural Sight Walk.",
+            "Step outside today for just ten minutes without your phone and without headphones. Look at the leaves absorbing light. Feel the cool air entering your nostrils. Touch the bark of a tree or the stone under your feet.",
+            "Speak this truth aloud: 'O Allah, I see Your gifts. Forgive me for being blind to them.'",
+            "Turn off the noise tonight. Open Surah An-Nahl. Sit for five unhurried minutes with your Lord.",
+            "Read it. Reflect upon it. Return to Him."
+          ],
+          "full_text": "Here is your practical anchor for today: The Natural Sight Walk.\n\nStep outside today for just ten minutes without your phone and without headphones. Look at the leaves absorbing light. Feel the cool air entering your nostrils. Touch the bark of a tree or the stone under your feet.\n\nSpeak this truth aloud: 'O Allah, I see Your gifts. Forgive me for being blind to them.'\n\nTurn off the noise tonight. Open Surah An-Nahl. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."
+        }
+      ]
+    },
+    {
+      "episode_number": 17,
+      "season_number": 2,
+      "season_name": "Season 2: Honeybees, Night Journey & Sinai",
+      "surah_number": 17,
+      "surah_name": "Al-Isra",
+      "title": "The Two People Who Deserve Your Gentle Voice",
+      "surah_examined": "Surah Al-Isra",
+      "duration_seconds": 212.15,
+      "duration_display": "3:32",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP17/QURAN-COMEBACK-EP17-FULL-MASTER.mp4",
+      "master_size_mb": 52.4,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP17/QURAN-COMEBACK-EP17-SHORT-001A.mp4",
+      "short_size_mb": 8.5,
+      "audio_url": "11_AUDIO/EP17_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP17_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-017.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:39",
+          "start_time_sec": 0.0,
+          "end_time_sec": 39.79,
+          "title": "THE SHARP TONGUE AT HOME",
+          "visual": "Cinematic wide shot of a calm, solitary mountain lake at twilight reflecting crystalline stars and pre-dawn morning mist. Solitary atmosphere, emotional stillness, expansive negative space.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Why is it that we can speak with infinite patience to colleagues, strangers, and clients on the phone, yet unleash our shortest tempers on the aging parents who raised us?",
+            "When an outsider asks for our time, we smile politely. But when a mother asks a simple question for the third time, our tone sharpens. When an aging father struggles with technology, an audible sigh slips from our lips.",
+            "We convince ourselves that we are just tired or stressed. But inside, that sharp tone leaves a hollow ache—a quiet guilt that sits in the chest long after the door has closed."
+          ],
+          "full_text": "Why is it that we can speak with infinite patience to colleagues, strangers, and clients on the phone, yet unleash our shortest tempers on the aging parents who raised us?\n\nWhen an outsider asks for our time, we smile politely. But when a mother asks a simple question for the third time, our tone sharpens. When an aging father struggles with technology, an audible sigh slips from our lips.\n\nWe convince ourselves that we are just tired or stressed. But inside, that sharp tone leaves a hollow ache—a quiet guilt that sits in the chest long after the door has closed."
+        },
+        {
+          "timecode_display": "00:39 – 01:24",
+          "start_time_sec": 39.79,
+          "end_time_sec": 84.72,
+          "title": "THE SACRED CHARTER OF PARENTS",
+          "visual": "Cinematic wide view of an infinite spiral galaxy slowly rotating in deep cosmic space beneath billions of brilliant stars. Vast cosmic order, timeless perspective, profound humility.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In Surah Al-Isra, Allah places kindness to parents directly beside the highest commandment of monotheism:",
+            "'And your Lord has decreed that you worship none but Him, and to parents, excellence in treatment. Whether one or both of them reach old age with you, say not to them so much as uff, and do not repel them, but speak to them a noble word.'",
+            "Look at the divine pairing. Worship Allah alone, and treat parents with Ihsan.",
+            "Allah did not say: treat them well if they were perfect. He said: treat them with excellence when they reach old age—at the very moment they are most frail, most repetitive, and most vulnerable to your neglect."
+          ],
+          "full_text": "In Surah Al-Isra, Allah places kindness to parents directly beside the highest commandment of monotheism:\n\n'And your Lord has decreed that you worship none but Him, and to parents, excellence in treatment. Whether one or both of them reach old age with you, say not to them so much as uff, and do not repel them, but speak to them a noble word.'\n\nLook at the divine pairing. Worship Allah alone, and treat parents with Ihsan.\n\nAllah did not say: treat them well if they were perfect. He said: treat them with excellence when they reach old age—at the very moment they are most frail, most repetitive, and most vulnerable to your neglect."
+        },
+        {
+          "timecode_display": "01:24 – 02:09",
+          "start_time_sec": 84.72,
+          "end_time_sec": 129.33,
+          "title": "THE PROHIBITION OF A SIGH",
+          "visual": "Dark noble Arabian horse resting peacefully in a dewy palm grove oasis in early pre-dawn light. Dewdrops glisten on grass blades; absolute calmness, strength, and quiet dignity.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Classical scholars noticed something startling about this verse. Allah prohibited the smallest word in the human language: *Uff*—an exasperated sigh.",
+            "If Allah forbade the sound of air escaping your lungs in frustration, what does that say about raising your voice, rolling your eyes, or ignoring their messages for days?",
+            "The Prophet Muhammad ﷺ warned us with utmost clarity: your paradise lies beneath her feet, and the father is the middle gate of Jannah.",
+            "You can accumulate degrees, build businesses, and amass wealth. But if you break the heart of the mother who carried you, you are holding ashes in your hands."
+          ],
+          "full_text": "Classical scholars noticed something startling about this verse. Allah prohibited the smallest word in the human language: *Uff*—an exasperated sigh.\n\nIf Allah forbade the sound of air escaping your lungs in frustration, what does that say about raising your voice, rolling your eyes, or ignoring their messages for days?\n\nThe Prophet Muhammad ﷺ warned us with utmost clarity: your paradise lies beneath her feet, and the father is the middle gate of Jannah.\n\nYou can accumulate degrees, build businesses, and amass wealth. But if you break the heart of the mother who carried you, you are holding ashes in your hands."
+        },
+        {
+          "timecode_display": "02:09 – 02:48",
+          "start_time_sec": 129.33,
+          "end_time_sec": 168.61,
+          "title": "THE SANCTUARY OF TAHAJJUD & SHIFA'",
+          "visual": "A rare Bird of Paradise (Cenderawasih) perched gracefully on an emerald rainforest branch in early dawn light. Its exquisite iridescent plumage gleams softly, untroubled by the world.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Later in this same surah, Allah gives the remedy for a burdened soul:",
+            "'And from the night, arise from sleep for prayer as an additional devotion for you; perhaps your Lord will resurrect you to a praised station.'",
+            "And He reminds us: 'And We send down of the Qur'an that which is healing and mercy for the believers.'",
+            "When the house goes quiet and everyone is asleep, stand before Allah in the darkness of Tahajjud. In that solitary hour, ask Allah to soften your tongue, to heal old family wounds, and to grant your parents His boundless mercy."
+          ],
+          "full_text": "Later in this same surah, Allah gives the remedy for a burdened soul:\n\n'And from the night, arise from sleep for prayer as an additional devotion for you; perhaps your Lord will resurrect you to a praised station.'\n\nAnd He reminds us: 'And We send down of the Qur'an that which is healing and mercy for the believers.'\n\nWhen the house goes quiet and everyone is asleep, stand before Allah in the darkness of Tahajjud. In that solitary hour, ask Allah to soften your tongue, to heal old family wounds, and to grant your parents His boundless mercy."
+        },
+        {
+          "timecode_display": "02:48 – 03:32",
+          "start_time_sec": 168.61,
+          "end_time_sec": 212.16,
+          "title": "THE LOWERED WING CALL",
+          "visual": "Golden dawn light illuminating the soaring marble colonnades and sacred courtyard arches of the Prophet's sanctuary in Medina. Peaceful morning sky, pure architectural serenity, timeless tranquility.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Here is your practical anchor for today: The Lowered Wing Call.",
+            "If your parents are alive, call them today with zero agenda. Do not ask for favors. Just ask how their morning was. Lower the wing of humility to them in your cadence. Speak gently, listen patiently, and let them talk.",
+            "And if they have already returned to Allah, perform two quiet rak'ahs tonight and make this Qur'anic du'a: 'My Lord, have mercy upon them as they brought me up when I was small.'",
+            "Turn off the noise tonight. Open Surah Al-Isra. Sit for five unhurried minutes with your Lord.",
+            "Read it. Reflect upon it. Return to Him."
+          ],
+          "full_text": "Here is your practical anchor for today: The Lowered Wing Call.\n\nIf your parents are alive, call them today with zero agenda. Do not ask for favors. Just ask how their morning was. Lower the wing of humility to them in your cadence. Speak gently, listen patiently, and let them talk.\n\nAnd if they have already returned to Allah, perform two quiet rak'ahs tonight and make this Qur'anic du'a: 'My Lord, have mercy upon them as they brought me up when I was small.'\n\nTurn off the noise tonight. Open Surah Al-Isra. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."
+        }
+      ]
+    },
+    {
+      "episode_number": 18,
+      "season_number": 2,
+      "season_name": "Season 2: Honeybees, Night Journey & Sinai",
+      "surah_number": 18,
+      "surah_name": "Al-Kahf",
+      "title": "When You Feel Out of Place in the Modern World",
+      "surah_examined": "Surah Al-Kahf",
+      "duration_seconds": 205.75,
+      "duration_display": "3:25",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP18/QURAN-COMEBACK-EP18-FULL-MASTER.mp4",
+      "master_size_mb": 46.8,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP18/QURAN-COMEBACK-EP18-SHORT-001A.mp4",
+      "short_size_mb": 9.0,
+      "audio_url": "11_AUDIO/EP18_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP18_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-018.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:37",
+          "start_time_sec": 0.0,
+          "end_time_sec": 37.54,
+          "title": "THE MODERN EXILE",
+          "visual": "Cinematic tracking shot through an ancient, mist-laden pine forest. Soft sunbeams filter through towering dark trunks and evergreen canopy, illuminating drifting woodland fog. Quiet solitude, deep stillness, sanctuary.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Do you ever look at modern culture—with its relentless digital noise, its worship of materialism, and its endless pressure to compromise your values—and feel like a complete stranger?",
+            "You sit in conversations where gossip and superficiality are celebrated. You scroll through social feeds where worldly status is the only metric of success. And deep in your chest, a quiet voice whispers: I do not belong here.",
+            "If you feel this loneliness, you are not broken. You are walking in the exact footsteps of the Young Men of the Cave."
+          ],
+          "full_text": "Do you ever look at modern culture—with its relentless digital noise, its worship of materialism, and its endless pressure to compromise your values—and feel like a complete stranger?\n\nYou sit in conversations where gossip and superficiality are celebrated. You scroll through social feeds where worldly status is the only metric of success. And deep in your chest, a quiet voice whispers: I do not belong here.\n\nIf you feel this loneliness, you are not broken. You are walking in the exact footsteps of the Young Men of the Cave."
+        },
+        {
+          "timecode_display": "00:37 – 01:22",
+          "start_time_sec": 37.54,
+          "end_time_sec": 82.71,
+          "title": "THE SANCTUARY OF MERCY",
+          "visual": "Aerial cinematic view of towering snow-capped mountain peaks piercing through a massive sea of rolling white cloud inversion under a crystal blue sky. Majestic height, untouchable purity, cosmic sanctuary.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Fourteen centuries before modern burnout, Allah preserved the story of young people who retreated from a corrupt society to preserve their faith:",
+            "'When the youths retreated to the cave and said: Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance.'",
+            "Notice what they asked for first. They did not ask for victory, wealth, or revenge against the tyrant. Their very first plea was *Rahmah*—divine mercy.",
+            "When the outside world feels toxic and overwhelming, you do not need to fight every cultural current. You need to seek the cave of Allah's presence, where His mercy wraps around your soul like a shield."
+          ],
+          "full_text": "Fourteen centuries before modern burnout, Allah preserved the story of young people who retreated from a corrupt society to preserve their faith:\n\n'When the youths retreated to the cave and said: Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance.'\n\nNotice what they asked for first. They did not ask for victory, wealth, or revenge against the tyrant. Their very first plea was *Rahmah*—divine mercy.\n\nWhen the outside world feels toxic and overwhelming, you do not need to fight every cultural current. You need to seek the cave of Allah's presence, where His mercy wraps around your soul like a shield."
+        },
+        {
+          "timecode_display": "01:22 – 02:03",
+          "start_time_sec": 82.71,
+          "end_time_sec": 123.28,
+          "title": "THE TRANSIENCE OF GLITTER",
+          "visual": "Cinematic medium tracking shot of an ancient gnarled olive tree. Massive roots cling deeply to the earth while silver-green leaves gently rustle in golden morning light. Timeless grounded stability.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In this same surah, Allah shatters the illusions that consume human ambition:",
+            "'Wealth and children are but an adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for hope.'",
+            "Look around you. The towers we build will crumble. The cars we desire will rust. The accounts we stress over will be divided among heirs who forget our names.",
+            "Classical scholars taught that this world is like a shadow: if you chase it, you will never catch it; but if you turn your back to it and walk toward Allah, the shadow follows you."
+          ],
+          "full_text": "In this same surah, Allah shatters the illusions that consume human ambition:\n\n'Wealth and children are but an adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for hope.'\n\nLook around you. The towers we build will crumble. The cars we desire will rust. The accounts we stress over will be divided among heirs who forget our names.\n\nClassical scholars taught that this world is like a shadow: if you chase it, you will never catch it; but if you turn your back to it and walk toward Allah, the shadow follows you."
+        },
+        {
+          "timecode_display": "02:03 – 02:43",
+          "start_time_sec": 123.28,
+          "end_time_sec": 163.26,
+          "title": "THE UNBURDENED FLIGHT",
+          "visual": "A flock of pure white birds soaring freely and effortlessly over a majestic turquoise mountain waterfall beneath open twilight skies. Absolute liberation, effortless trust, soaring spiritual elevation.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look at the white birds gliding above the waterfall. They do not store grain for forty years. They do not burn out from anxiety over next year's weather. They take flight with empty wings, trusting the air and the currents provided by their Lord.",
+            "When you withdraw into the spiritual cave—whether in solitary prayer, in the pages of the Qur'an, or in quiet Dhikr—you release the exhausting weight of trying to impress a world that will never be satisfied with you.",
+            "In the cave of faith, your worth is not defined by what you produce. It is defined by Whom you worship."
+          ],
+          "full_text": "Look at the white birds gliding above the waterfall. They do not store grain for forty years. They do not burn out from anxiety over next year's weather. They take flight with empty wings, trusting the air and the currents provided by their Lord.\n\nWhen you withdraw into the spiritual cave—whether in solitary prayer, in the pages of the Qur'an, or in quiet Dhikr—you release the exhausting weight of trying to impress a world that will never be satisfied with you.\n\nIn the cave of faith, your worth is not defined by what you produce. It is defined by Whom you worship."
+        },
+        {
+          "timecode_display": "02:43 – 03:25",
+          "start_time_sec": 163.26,
+          "end_time_sec": 205.76,
+          "title": "THE FRIDAY ANCHOR",
+          "visual": "The green dome and towering minarets of the Prophet's sanctuary in Medina silhouetted softly against a rich violet and twilight sky. Lanterns glow peacefully; pure sanctuary and timeless tranquility.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Here is your practical anchor for today: The Friday Cave Reflection.",
+            "The Prophet Muhammad ﷺ said that whoever recites Surah Al-Kahf on Friday will have a divine light illuminating him between the two Fridays.",
+            "Do not merely rush through the verses for speed. When you read of the cave, the gardens, and the ship of Khidr, remember: what looks like a setback in your life is often Allah's mercy shielding you from an unseen storm.",
+            "Turn off the noise tonight. Open Surah Al-Kahf. Sit for five unhurried minutes with your Lord.",
+            "Read it. Reflect upon it. Return to Him."
+          ],
+          "full_text": "Here is your practical anchor for today: The Friday Cave Reflection.\n\nThe Prophet Muhammad ﷺ said that whoever recites Surah Al-Kahf on Friday will have a divine light illuminating him between the two Fridays.\n\nDo not merely rush through the verses for speed. When you read of the cave, the gardens, and the ship of Khidr, remember: what looks like a setback in your life is often Allah's mercy shielding you from an unseen storm.\n\nTurn off the noise tonight. Open Surah Al-Kahf. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."
+        }
+      ]
+    },
+    {
+      "episode_number": 19,
+      "season_number": 2,
+      "season_name": "Season 2: Honeybees, Night Journey & Sinai",
+      "surah_number": 19,
+      "surah_name": "Maryam",
+      "title": "The Miracles Born from Broken Places",
+      "surah_examined": "Surah Maryam",
+      "duration_seconds": 203.84,
+      "duration_display": "3:23",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP19/QURAN-COMEBACK-EP19-FULL-MASTER.mp4",
+      "master_size_mb": 47.2,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP19/QURAN-COMEBACK-EP19-SHORT-001A.mp4",
+      "short_size_mb": 5.8,
+      "audio_url": "11_AUDIO/EP19_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP19_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-019.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:38",
+          "start_time_sec": 0.0,
+          "end_time_sec": 38.31,
+          "title": "THE MATHEMATICAL DEAD END",
+          "visual": "Cinematic wide shot of an ocean dawn with cool, dense sea mist drifting softly over calm wild waters. Solitary atmosphere, vast negative space, emotional weight, deep quietude.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever arrived at a place in your life where the math simply does not add up?",
+            "A diagnosis that offers no medical path forward. A financial debt that your salary can never cover. A broken relationship where every bridge has been burned. Or a dream that biology and age insist is permanently out of reach.",
+            "When logic and probability shut every door, the human heart begins to suffocate in despair.",
+            "We search for legal loopholes and worldly favors. But we forget that the One who created natural laws is never bound by them."
+          ],
+          "full_text": "Have you ever arrived at a place in your life where the math simply does not add up?\n\nA diagnosis that offers no medical path forward. A financial debt that your salary can never cover. A broken relationship where every bridge has been burned. Or a dream that biology and age insist is permanently out of reach.\n\nWhen logic and probability shut every door, the human heart begins to suffocate in despair.\n\nWe search for legal loopholes and worldly favors. But we forget that the One who created natural laws is never bound by them."
+        },
+        {
+          "timecode_display": "00:38 – 01:27",
+          "start_time_sec": 38.31,
+          "end_time_sec": 87.37,
+          "title": "THE SECRET WHISPER",
+          "visual": "Cinematic tracking shot across towering desert canyon rock formations beneath an expansive blue sky. Rugged stone carved by timeless wind, enduring stillness, raw natural majesty.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In Surah Maryam, Allah opens the curtain on an elderly prophet whose hair was white and whose bones were frail:",
+            "'When he called upon his Lord a private, secret supplication. He said: My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been, in my supplication to You, my Lord, unblessed.'",
+            "Zakariya did not scream his grief. He whispered it in the sanctuary (*Nida'an Khafiyya*) so no cynic could mock his impossible hope.",
+            "And when the angel announced that a child would be born, Zakariya asked in astonishment how it could be. And Allah answered with four words that shatter all human calculations:",
+            "'He said: Thus your Lord says, It is easy for Me.'"
+          ],
+          "full_text": "In Surah Maryam, Allah opens the curtain on an elderly prophet whose hair was white and whose bones were frail:\n\n'When he called upon his Lord a private, secret supplication. He said: My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been, in my supplication to You, my Lord, unblessed.'\n\nZakariya did not scream his grief. He whispered it in the sanctuary (*Nida'an Khafiyya*) so no cynic could mock his impossible hope.\n\nAnd when the angel announced that a child would be born, Zakariya asked in astonishment how it could be. And Allah answered with four words that shatter all human calculations:\n\n'He said: Thus your Lord says, It is easy for Me.'"
+        },
+        {
+          "timecode_display": "01:27 – 02:13",
+          "start_time_sec": 87.37,
+          "end_time_sec": 133.5,
+          "title": "THE WITHERED PALM TRUNK",
+          "visual": "Cinematic close-up of golden wheat and tall wild grasses swaying gently in morning wind under soft sunlight. Subtle natural motion, dewy golden tones, quiet resilience.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "A few verses later, we find Maryam, alone in the desert, experiencing the agony of childbirth. In the depths of physical pain and social dread, she cries out:",
+            "'Oh, I wish I had died before this and was in oblivion, forgotten!'",
+            "Look at the vulnerability of this righteous woman. The Qur'an does not sanitize human grief.",
+            "And what does Allah tell her? 'And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates.'",
+            "A woman in labor cannot shake a massive date palm. Allah did not need her physical strength; He merely wanted her to take one tiny, humble action so His divine provision could shower down upon her."
+          ],
+          "full_text": "A few verses later, we find Maryam, alone in the desert, experiencing the agony of childbirth. In the depths of physical pain and social dread, she cries out:\n\n'Oh, I wish I had died before this and was in oblivion, forgotten!'\n\nLook at the vulnerability of this righteous woman. The Qur'an does not sanitize human grief.\n\nAnd what does Allah tell her? 'And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates.'\n\nA woman in labor cannot shake a massive date palm. Allah did not need her physical strength; He merely wanted her to take one tiny, humble action so His divine provision could shower down upon her."
+        },
+        {
+          "timecode_display": "02:13 – 02:46",
+          "start_time_sec": 133.5,
+          "end_time_sec": 166.98,
+          "title": "UNSEEN PROVISION IN THE DEEP",
+          "visual": "Cinematic wide underwater shot of deep ocean waters. A vast shimmering school of silver fish glides through turquoise blue currents in silent, perfect unison. Weightless grace, effortless sustenance.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look at the schools of fish in the deep ocean. Millions of living beings moving through dark depths, neither planting crops nor storing reserves, yet every single one is nourished daily by the Sustainer.",
+            "When you feel that your situation is hopeless, remember: Allah does not consult your circumstances before He decrees a blessing.",
+            "He does not need a medical explanation to heal. He does not need a logical sequence to provide. He merely commands: 'Be'—and it is."
+          ],
+          "full_text": "Look at the schools of fish in the deep ocean. Millions of living beings moving through dark depths, neither planting crops nor storing reserves, yet every single one is nourished daily by the Sustainer.\n\nWhen you feel that your situation is hopeless, remember: Allah does not consult your circumstances before He decrees a blessing.\n\nHe does not need a medical explanation to heal. He does not need a logical sequence to provide. He merely commands: 'Be'—and it is."
+        },
+        {
+          "timecode_display": "02:46 – 03:23",
+          "start_time_sec": 166.98,
+          "end_time_sec": 203.84,
+          "title": "THE IMPOSSIBLE DUA",
+          "visual": "Golden sunrise breaking over an ocean shoreline with gentle waves rolling onto the sand and a coastal mosque silhouetted against pastel dawn skies. Sea birds gliding peacefully in open air.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Here is your practical anchor for today: The Secret Whisper.",
+            "Tonight, wake up ten minutes before Fajr. Stand in solitary prayer and bring to Allah the one issue you have given up on because human logic labeled it impossible.",
+            "Recite His divine promise: *Huwa 'alayya hayyin*—'It is easy for Me.'",
+            "Whisper your ache directly into the dust.",
+            "Turn off the noise tonight. Open Surah Maryam. Sit for five unhurried minutes with your Lord.",
+            "Read it. Reflect upon it. Return to Him."
+          ],
+          "full_text": "Here is your practical anchor for today: The Secret Whisper.\n\nTonight, wake up ten minutes before Fajr. Stand in solitary prayer and bring to Allah the one issue you have given up on because human logic labeled it impossible.\n\nRecite His divine promise: *Huwa 'alayya hayyin*—'It is easy for Me.'\n\nWhisper your ache directly into the dust.\n\nTurn off the noise tonight. Open Surah Maryam. Sit for five unhurried minutes with your Lord.\n\nRead it. Reflect upon it. Return to Him."
+        }
+      ]
+    },
+    {
+      "episode_number": 20,
+      "season_number": 2,
+      "season_name": "Season 2: Honeybees, Night Journey & Sinai",
+      "surah_number": 20,
+      "surah_name": "Ta-Ha",
+      "title": "The Qur'an Was Not Sent to Break You",
+      "surah_examined": "Surah Ta-Ha",
+      "duration_seconds": 189.37,
+      "duration_display": "3:09",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP20/QURAN-COMEBACK-EP20-FULL-MASTER.mp4",
+      "master_size_mb": 32.1,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP20/QURAN-COMEBACK-EP20-SHORT-001A.mp4",
+      "short_size_mb": 4.7,
+      "audio_url": "11_AUDIO/EP20_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP20_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-020.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:38",
+          "start_time_sec": 0.0,
+          "end_time_sec": 38.31,
+          "title": "THE CRIPPLING WEIGHT OF RELIGIOUS BURNOUT",
+          "visual": "Cinematic macro shot of rain trickling down a clear glass pane overlooking a misty pine forest at twilight. Calm rain audio, cool organic gray-green light, spacious negative space, peaceful breathing room.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Why do so many sincere believers carry an invisible weight of spiritual guilt, feeling as if religion is an impossible list of rules designed to break their spirits?",
+            "You try your best, but you fall short. You miss a prayer, your heart feels numb during recitation, and a toxic inner voice whispers: You are a hypocrite; Allah does not want you.",
+            "So you avoid the Qur'an entirely, because opening it feels like facing your own failures.",
+            "If this is how you feel, listen closely to the very first opening declaration of Surah Ta-Ha."
+          ],
+          "full_text": "Why do so many sincere believers carry an invisible weight of spiritual guilt, feeling as if religion is an impossible list of rules designed to break their spirits?\n\nYou try your best, but you fall short. You miss a prayer, your heart feels numb during recitation, and a toxic inner voice whispers: You are a hypocrite; Allah does not want you.\n\nSo you avoid the Qur'an entirely, because opening it feels like facing your own failures.\n\nIf this is how you feel, listen closely to the very first opening declaration of Surah Ta-Ha."
+        },
+        {
+          "timecode_display": "00:38 – 01:18",
+          "start_time_sec": 38.31,
+          "end_time_sec": 78.86,
+          "title": "NOT SENT TO CAUSE DISTRESS",
+          "visual": "A luminous full moon suspended over pristine, wind-rippled desert dunes beneath millions of crystalline stars. Deep cosmic stillness, cool silver luminescence, and peaceful negative space.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Allah speaks directly to the Prophet Muhammad ﷺ and to every weary soul:",
+            "'Ta-Ha. We have not sent down the Qur'an upon you that you should be distressed, but only as a reminder for those who revere.'",
+            "Look at the word Allah chose: *Li-tashqa*—that you should suffer, burn out, or be crushed by misery.",
+            "The Qur'an was not sent as an emotional prison. It was sent as an oxygen tank for a drowning soul.",
+            "It does not demand that you be angelic; it demands that when you stumble in the mud, you turn around and walk back toward the light."
+          ],
+          "full_text": "Allah speaks directly to the Prophet Muhammad ﷺ and to every weary soul:\n\n'Ta-Ha. We have not sent down the Qur'an upon you that you should be distressed, but only as a reminder for those who revere.'\n\nLook at the word Allah chose: *Li-tashqa*—that you should suffer, burn out, or be crushed by misery.\n\nThe Qur'an was not sent as an emotional prison. It was sent as an oxygen tank for a drowning soul.\n\nIt does not demand that you be angelic; it demands that when you stumble in the mud, you turn around and walk back toward the light."
+        },
+        {
+          "timecode_display": "01:18 – 01:58",
+          "start_time_sec": 78.86,
+          "end_time_sec": 118.5,
+          "title": "MUSA'S CHEST EXPANSION",
+          "visual": "Ultra-slow-motion cinematic capture of an emerald and jewel-toned hummingbird hovering weightlessly beside vibrant mountain blossoms in soft morning sunlight. Effortless flight, lightness, ease, and expansive breath.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "When Allah commanded Prophet Musa to face Pharaoh—the most brutal tyrant on earth—Musa did not ask for an army, a shield, or weapons of iron.",
+            "He made a single, desperate plea for his inner state:",
+            "'My Lord, expand for me my chest, and ease for me my task, and untie the knot from my tongue, that they may understand my speech.'",
+            "Musa knew that if the chest is constricted with anxiety and dread, even the smallest obstacle feels insurmountable. But when Allah expands your chest (*Sharh as-Sadr*), even the confrontation with an empire becomes light."
+          ],
+          "full_text": "When Allah commanded Prophet Musa to face Pharaoh—the most brutal tyrant on earth—Musa did not ask for an army, a shield, or weapons of iron.\n\nHe made a single, desperate plea for his inner state:\n\n'My Lord, expand for me my chest, and ease for me my task, and untie the knot from my tongue, that they may understand my speech.'\n\nMusa knew that if the chest is constricted with anxiety and dread, even the smallest obstacle feels insurmountable. But when Allah expands your chest (*Sharh as-Sadr*), even the confrontation with an empire becomes light."
+        },
+        {
+          "timecode_display": "01:58 – 02:33",
+          "start_time_sec": 118.5,
+          "end_time_sec": 153.24,
+          "title": "GENTLE STRENGTH & DIGNITY",
+          "visual": "Magnificent peacock stepping calmly across stone courtyard flags, displaying its iridescent emerald and sapphire plumage in soft morning daylight. Dignified, unhurried, untroubled by external noise.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "And what was Allah's instruction to Musa and Harun when facing this tyrant?",
+            "'And speak to him with gentle speech, that perhaps he may be reminded or fear.'",
+            "Look at the peacock stepping gracefully through the garden. It does not screech to prove its existence. Its beauty and calm presence command reverence without anger.",
+            "Gentleness is not weakness; it is the ultimate proof of inner mastery. When your heart is rooted in Allah, you no longer need to scream to be heard."
+          ],
+          "full_text": "And what was Allah's instruction to Musa and Harun when facing this tyrant?\n\n'And speak to him with gentle speech, that perhaps he may be reminded or fear.'\n\nLook at the peacock stepping gracefully through the garden. It does not screech to prove its existence. Its beauty and calm presence command reverence without anger.\n\nGentleness is not weakness; it is the ultimate proof of inner mastery. When your heart is rooted in Allah, you no longer need to scream to be heard."
+        },
+        {
+          "timecode_display": "02:33 – 03:09",
+          "start_time_sec": 153.24,
+          "end_time_sec": 189.37,
+          "title": "THE LIVING COVENANT OF RETURN",
+          "visual": "Dramatic aerial shot of the meeting of two seas (Majma' al-Bahrayn), where turquoise shallows meet deep indigo ocean currents with rolling swells beneath a vast open sky. Boundary of peace, infinite expanse.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "This completes the second season of our journey: Come Back to the Qur'an.",
+            "From Surah Hud to Surah Ta-Ha, the message has been one: your Creator never designed you to carry the weight of this world on your own shoulders.",
+            "Here is your permanent anchor: Whenever your chest tightens, recite Musa's prayer: *Rabbi-shrah li sadri, wa yassir li amri*.",
+            "Do not leave the Qur'an closed on a high shelf. It is your breathing room. It is your home.",
+            "Read it. Reflect upon it. Return to Him."
+          ],
+          "full_text": "This completes the second season of our journey: Come Back to the Qur'an.\n\nFrom Surah Hud to Surah Ta-Ha, the message has been one: your Creator never designed you to carry the weight of this world on your own shoulders.\n\nHere is your permanent anchor: Whenever your chest tightens, recite Musa's prayer: *Rabbi-shrah li sadri, wa yassir li amri*.\n\nDo not leave the Qur'an closed on a high shelf. It is your breathing room. It is your home.\n\nRead it. Reflect upon it. Return to Him."
+        }
+      ]
+    },
+    {
+      "episode_number": 21,
+      "season_number": 3,
+      "season_name": "Season 3: Prophetic Trials, Light & Criterion",
+      "surah_number": 21,
+      "surah_name": "Al-Anbiya",
+      "title": "Light in the Deepest Dark",
+      "surah_examined": "Surah Al-Anbiya",
+      "duration_seconds": 167.29,
+      "duration_display": "2:47",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP21/QURAN-COMEBACK-EP21-FULL-MASTER.mp4",
+      "master_size_mb": 43.8,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP21/QURAN-COMEBACK-EP21-SHORT-001A.mp4",
+      "short_size_mb": 9.2,
+      "audio_url": "11_AUDIO/EP21_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP21_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-021.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:41",
+          "start_time_sec": 0.0,
+          "end_time_sec": 41.18,
+          "title": "THE WEIGHT OF THE TRIPLE DARKNESS",
+          "visual": "Submerged camera skimming 2 meters beneath dark midnight ocean swells. Deep indigo shadows, solitary pale moonlight shaft penetrating downward into the abyss. Represents Yunus trapped in the triple darkness of night, ocean, and whale (21:87). Pure contemplative silence.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever felt trapped in a situation so suffocating that no amount of human advice could reach you?",
+            "A mistake you made that unravelled your life. A grief so heavy that waking up in the morning feels like drowning. A quiet realization that you are utterly alone with your pain.",
+            "Thousands of years ago, a Prophet of Allah found himself in what classical scholars call the 'Triple Darkness': the darkness of a raging night, the darkness of the stormy sea, and the darkness of the belly of a whale.",
+            "He had no phone, no escape, no human leverage. He had only a single prayer."
+          ],
+          "full_text": "Have you ever felt trapped in a situation so suffocating that no amount of human advice could reach you?\n\nA mistake you made that unravelled your life. A grief so heavy that waking up in the morning feels like drowning. A quiet realization that you are utterly alone with your pain.\n\nThousands of years ago, a Prophet of Allah found himself in what classical scholars call the 'Triple Darkness': the darkness of a raging night, the darkness of the stormy sea, and the darkness of the belly of a whale.\n\nHe had no phone, no escape, no human leverage. He had only a single prayer."
+        },
+        {
+          "timecode_display": "00:41 – 01:24",
+          "start_time_sec": 41.18,
+          "end_time_sec": 84.03,
+          "title": "THE CRY OF DHUN-NUN",
+          "visual": "Expansive starry cosmic panorama, transitioning down through parting clouds to ancient rugged mountains as gentle, heavy rain begins falling on dry stone.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "From the depths of that abyss, Prophet Yunus cried out:",
+            "'There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.'",
+            "Notice what he did not do. He did not bargain. He did not blame circumstance. He stripped away all ego, acknowledged his human weakness, and placed his entire trust in the absolute majesty of his Creator.",
+            "And what did Allah declare in response?"
+          ],
+          "full_text": "From the depths of that abyss, Prophet Yunus cried out:\n\n'There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.'\n\nNotice what he did not do. He did not bargain. He did not blame circumstance. He stripped away all ego, acknowledged his human weakness, and placed his entire trust in the absolute majesty of his Creator.\n\nAnd what did Allah declare in response?"
+        },
+        {
+          "timecode_display": "01:24 – 02:01",
+          "start_time_sec": 84.03,
+          "end_time_sec": 121.77,
+          "title": "THE PROMISE FOR EVERY BELIEVER",
+          "visual": "Macro close-up of an ancient granite cliff face. In a razor-thin fissure of the dark stone, a tiny vibrant green seedling sprouts, damp with morning dew.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "If the story ended there, it would simply be an ancient miracle of a bygone Prophet.",
+            "But Allah immediately added a divine guarantee that echoes down to this very hour:",
+            "This was not a private privilege reserved only for Prophets. It is an unbreakable divine precedent.",
+            "When your heart feels swallowed whole by grief, anxiety, or regret—the confession of Yunus is your lifeline. No darkness is too deep for Allah's hearing."
+          ],
+          "full_text": "If the story ended there, it would simply be an ancient miracle of a bygone Prophet.\n\nBut Allah immediately added a divine guarantee that echoes down to this very hour:\n\nThis was not a private privilege reserved only for Prophets. It is an unbreakable divine precedent.\n\nWhen your heart feels swallowed whole by grief, anxiety, or regret—the confession of Yunus is your lifeline. No darkness is too deep for Allah's hearing."
+        },
+        {
+          "timecode_display": "02:01 – 02:29",
+          "start_time_sec": 121.77,
+          "end_time_sec": 149.79,
+          "title": "THE WATER OF LIFE",
+          "visual": "Slow-motion footage of pure mountain spring water cascading over smooth dark river pebbles, sunlight filtering through green foliage creating dancing golden caustics.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In this same Surah, Allah reminds us: *«Wa ja'alnā mina al-mā'i kulla shay'in ḥayy»*—'And We made from water every living thing.'",
+            "Just as dead dry earth is commanded to burst with fresh springs, your soul was engineered to be revived by revelation.",
+            "You were never meant to carry your burdens alone. Lay them down in humility, and watch how life returns to what felt dead."
+          ],
+          "full_text": "In this same Surah, Allah reminds us: *«Wa ja'alnā mina al-mā'i kulla shay'in ḥayy»*—'And We made from water every living thing.'\n\nJust as dead dry earth is commanded to burst with fresh springs, your soul was engineered to be revived by revelation.\n\nYou were never meant to carry your burdens alone. Lay them down in humility, and watch how life returns to what felt dead."
+        },
+        {
+          "timecode_display": "02:29 – 02:47",
+          "start_time_sec": 149.79,
+          "end_time_sec": 167.28,
+          "title": "THE LIVING RETURN",
+          "visual": "A hand-carved walnut rihal holding an open Qur'an in an ancient stone arched alcove. Golden morning dawn washes over misty hills outside. A cool breeze turns a single page.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Do not let the darkness convince you that you are forgotten.",
+            "Open the Book today. Read with an honest heart. Let the words of your Lord wash away the suffocating noise of this world.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "Do not let the darkness convince you that you are forgotten.\n\nOpen the Book today. Read with an honest heart. Let the words of your Lord wash away the suffocating noise of this world.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 22,
+      "season_number": 3,
+      "season_name": "Season 3: Prophetic Trials, Light & Criterion",
+      "surah_number": 22,
+      "surah_name": "Al-Hajj",
+      "title": "Reviving What Was Dead",
+      "surah_examined": "Surah Al-Hajj",
+      "duration_seconds": 163.06,
+      "duration_display": "2:43",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP22/QURAN-COMEBACK-EP22-FULL-MASTER.mp4",
+      "master_size_mb": 38.5,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP22/QURAN-COMEBACK-EP22-SHORT-001A.mp4",
+      "short_size_mb": 7.3,
+      "audio_url": "11_AUDIO/EP22_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP22_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-022.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:35",
+          "start_time_sec": 0.0,
+          "end_time_sec": 35.43,
+          "title": "THE CRACKED SOIL OF THE HEART",
+          "visual": "Low-angle macro shot of sun-baked cracked clay soil in an arid desert. Shimmering heat haze, dry dust motes, total stillness and desolation.",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "There are seasons in life where your heart feels completely dry.",
+            "You hear an ayah that used to make you weep, but now you feel nothing. You stand in prayer, but your mind is thousands of miles away. You look inward, and where there was once vibrant faith, there seems to be only cracked, exhausted soil.",
+            "You begin to wonder: Can a dead heart ever truly come back to life?",
+            "Surah Al-Hajj gives you the answer not through abstract philosophy, but through the ground beneath your feet."
+          ],
+          "full_text": "There are seasons in life where your heart feels completely dry.\n\nYou hear an ayah that used to make you weep, but now you feel nothing. You stand in prayer, but your mind is thousands of miles away. You look inward, and where there was once vibrant faith, there seems to be only cracked, exhausted soil.\n\nYou begin to wonder: Can a dead heart ever truly come back to life?\n\nSurah Al-Hajj gives you the answer not through abstract philosophy, but through the ground beneath your feet."
+        },
+        {
+          "timecode_display": "00:35 – 01:23",
+          "start_time_sec": 35.43,
+          "end_time_sec": 83.13,
+          "title": "THE QUIVERING EARTH",
+          "visual": "Ultra slow-motion close-up of heavy rain drops impacting cracked earth. Moisture blooming into rich dark soil, dormant seeds beginning to stir.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look at how Allah describes the miracle of creation:",
+            "'And you see the earth barren, but when We send down upon it rain, it quivers and swells and sprouts every kind of joyous growth.'",
+            "Notice the word *ihtazzat*—it quivers, it trembles with excitement.",
+            "The earth did not create the water. It simply stayed in place, opened its cracks, and received the mercy descending from the sky.",
+            "Your heart is no different. You do not have to generate the faith yourself—you only have to place your heart beneath the rain of the Qur'an."
+          ],
+          "full_text": "Look at how Allah describes the miracle of creation:\n\n'And you see the earth barren, but when We send down upon it rain, it quivers and swells and sprouts every kind of joyous growth.'\n\nNotice the word *ihtazzat*—it quivers, it trembles with excitement.\n\nThe earth did not create the water. It simply stayed in place, opened its cracks, and received the mercy descending from the sky.\n\nYour heart is no different. You do not have to generate the faith yourself—you only have to place your heart beneath the rain of the Qur'an."
+        },
+        {
+          "timecode_display": "01:23 – 02:04",
+          "start_time_sec": 83.13,
+          "end_time_sec": 124.1,
+          "title": "THE CALL ACROSS THE MOUNTAINS",
+          "visual": "Wide cinematic aerial shot of ancient winding stone caravan trail passing through vast sandstone canyons and mountain gorges at sunrise.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Thousands of years ago, in an empty, unpopulated valley of Makkah, Prophet Ibrahim was commanded:",
+            "He asked: 'O Lord, how can my voice reach them when these mountains are so high and the valley is empty?'",
+            "Allah replied: 'Yours is the call; Ours is the delivery.'",
+            "Today, millions journey from every corner of the earth in answer to that ancient whisper.",
+            "When Allah decrees that something shall live, neither distance nor stone nor centuries can prevent it."
+          ],
+          "full_text": "Thousands of years ago, in an empty, unpopulated valley of Makkah, Prophet Ibrahim was commanded:\n\nHe asked: 'O Lord, how can my voice reach them when these mountains are so high and the valley is empty?'\n\nAllah replied: 'Yours is the call; Ours is the delivery.'\n\nToday, millions journey from every corner of the earth in answer to that ancient whisper.\n\nWhen Allah decrees that something shall live, neither distance nor stone nor centuries can prevent it."
+        },
+        {
+          "timecode_display": "02:04 – 02:26",
+          "start_time_sec": 124.1,
+          "end_time_sec": 146.68,
+          "title": "THE MEADOW OF RETURN",
+          "visual": "Smooth tracking shot skimming over a lush green meadow of wild clover and grass swaying in a fresh morning wind, dew droplets glistening in golden light.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "The same Sovereign Lord who clothes the barren desert in emerald flowers overnight is watching you right now.",
+            "Your numbness is not permanent. Your spiritual winter is simply the soil resting before the spring.",
+            "Do not despair of the One who resurrects whole landscapes with a single cloud."
+          ],
+          "full_text": "The same Sovereign Lord who clothes the barren desert in emerald flowers overnight is watching you right now.\n\nYour numbness is not permanent. Your spiritual winter is simply the soil resting before the spring.\n\nDo not despair of the One who resurrects whole landscapes with a single cloud."
+        },
+        {
+          "timecode_display": "02:26 – 02:43",
+          "start_time_sec": 146.68,
+          "end_time_sec": 163.07,
+          "title": "THE LIVING RETURN",
+          "visual": "A quiet stone fountain basin overflowing gently with clear water, reflecting a peach and gold sunrise sky in an empty tranquil courtyard.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Bring your cracked, tired heart to the Qur'an today.",
+            "Do not wait until you feel perfect. Sit in silence. Listen to the verses. Let the descending mercy do its work.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "Bring your cracked, tired heart to the Qur'an today.\n\nDo not wait until you feel perfect. Sit in silence. Listen to the verses. Let the descending mercy do its work.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 23,
+      "season_number": 3,
+      "season_name": "Season 3: Prophetic Trials, Light & Criterion",
+      "surah_number": 23,
+      "surah_name": "Al-Mu'minun",
+      "title": "The Architecture of a Quiet Heart",
+      "surah_examined": "Surah Al-Mu'minun",
+      "duration_seconds": 171.76,
+      "duration_display": "2:51",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP23/QURAN-COMEBACK-EP23-FULL-MASTER.mp4",
+      "master_size_mb": 42.0,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP23/QURAN-COMEBACK-EP23-SHORT-001A.mp4",
+      "short_size_mb": 9.4,
+      "audio_url": "11_AUDIO/EP23_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP23_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-023.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:42",
+          "start_time_sec": 0.0,
+          "end_time_sec": 42.14,
+          "title": "THE EPIDEMIC OF THE SCATTERED MIND",
+          "visual": "Autumn wind violently scattering dried brown leaves across a dark slate stone pathway. Rapid, chaotic motion, moody natural lighting, raw elemental tension.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "We live in the loudest, most fragmented century in human history.",
+            "From the second your alarm rings, your attention is hijacked by notifications, deadlines, financial worries, and endless digital noise. Your mind is like dry leaves caught in an erratic gale—pulled in twenty directions at once.",
+            "Even when you finally stand on the prayer mat, your body is still, but your mind is sprinting.",
+            "You ask yourself: What does real peace look like? How do I stop this storm inside my chest?",
+            "Listen to the foundational architecture revealed in the opening words of Surah Al-Mu'minun."
+          ],
+          "full_text": "We live in the loudest, most fragmented century in human history.\n\nFrom the second your alarm rings, your attention is hijacked by notifications, deadlines, financial worries, and endless digital noise. Your mind is like dry leaves caught in an erratic gale—pulled in twenty directions at once.\n\nEven when you finally stand on the prayer mat, your body is still, but your mind is sprinting.\n\nYou ask yourself: What does real peace look like? How do I stop this storm inside my chest?\n\nListen to the foundational architecture revealed in the opening words of Surah Al-Mu'minun."
+        },
+        {
+          "timecode_display": "00:42 – 01:24",
+          "start_time_sec": 42.14,
+          "end_time_sec": 84.6,
+          "title": "THE ANCHOR OF KHUSHU'",
+          "visual": "Sudden shift to deep silence. A majestic, ancient gnarled olive tree rooted deep into fractured mountain stone, heavy with green fruit under a calm, peaceful blue sky.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Allah opens the Surah with a past-tense declaration of absolute certainty:",
+            "'Already successful are the believers: those who are humble in their prayers.'",
+            "In Arabic, *khushū'* is not merely closing your eyes or lowering your head. Linguistically, it refers to land that is still, solemn, and unmoving.",
+            "It is the inner anchor that prevents you from swaying when the worldly storm blows. It is the realization that in front of the King of the Universe, all your earthly deadlines and panics are microscopic."
+          ],
+          "full_text": "Allah opens the Surah with a past-tense declaration of absolute certainty:\n\n'Already successful are the believers: those who are humble in their prayers.'\n\nIn Arabic, *khushū'* is not merely closing your eyes or lowering your head. Linguistically, it refers to land that is still, solemn, and unmoving.\n\nIt is the inner anchor that prevents you from swaying when the worldly storm blows. It is the realization that in front of the King of the Universe, all your earthly deadlines and panics are microscopic."
+        },
+        {
+          "timecode_display": "01:24 – 02:08",
+          "start_time_sec": 84.6,
+          "end_time_sec": 128.76,
+          "title": "THE BLESSED TREE OF SINAI",
+          "visual": "Macro shot of pure, luminous green-gold virgin olive oil pouring smoothly from a clay spout into a stone dish, viscous and unbroken in warm daylight.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Later in the Surah, Allah draws our attention to a physical sign of this inner stability:",
+            "'And a tree producing oil that grows on Mount Sinai, providing oil and condiment for those who eat.'",
+            "The olive tree does not rush. It takes decades to sink its roots into solid rock, but once anchored, it survives droughts, frosts, and scorching summers, yielding pure golden fuel for generations.",
+            "A believer anchored in Salah is like the olive tree: quiet, rooted, producing enduring fruit no matter how violent the season."
+          ],
+          "full_text": "Later in the Surah, Allah draws our attention to a physical sign of this inner stability:\n\n'And a tree producing oil that grows on Mount Sinai, providing oil and condiment for those who eat.'\n\nThe olive tree does not rush. It takes decades to sink its roots into solid rock, but once anchored, it survives droughts, frosts, and scorching summers, yielding pure golden fuel for generations.\n\nA believer anchored in Salah is like the olive tree: quiet, rooted, producing enduring fruit no matter how violent the season."
+        },
+        {
+          "timecode_display": "02:08 – 02:34",
+          "start_time_sec": 128.76,
+          "end_time_sec": 154.46,
+          "title": "THE STILL WATERS",
+          "visual": "Slow-motion footage of a crystal-clear, mirror-like forest pool. A single green olive leaf falls softly and rests upon the water surface without a splash.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "When water is agitated by wind, it reflects only distorted shadows. But when the water becomes still, it reflects the sky with crystal perfection.",
+            "Your heart cannot reflect the beauty of Allah when it is constantly agitated by anxiety.",
+            "You need the daily pause. You need to step away from the noise and stand before your Lord in stillness."
+          ],
+          "full_text": "When water is agitated by wind, it reflects only distorted shadows. But when the water becomes still, it reflects the sky with crystal perfection.\n\nYour heart cannot reflect the beauty of Allah when it is constantly agitated by anxiety.\n\nYou need the daily pause. You need to step away from the noise and stand before your Lord in stillness."
+        },
+        {
+          "timecode_display": "02:34 – 02:51",
+          "start_time_sec": 154.46,
+          "end_time_sec": 171.76,
+          "title": "THE LIVING RETURN",
+          "visual": "A simple natural woven palm prayer mat unrolled upon cool stone flagstones of an open veranda, overlooking a serene dawn horizon filled with golden morning mist.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Do not rush through your prayer today as if it is an chore to check off.",
+            "Treat it as your shelter. Step onto the mat, breathe slowly, and leave the weight of the world behind you.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "Do not rush through your prayer today as if it is an chore to check off.\n\nTreat it as your shelter. Step onto the mat, breathe slowly, and leave the weight of the world behind you.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 24,
+      "season_number": 3,
+      "season_name": "Season 3: Prophetic Trials, Light & Criterion",
+      "surah_number": 24,
+      "surah_name": "An-Nur",
+      "title": "The Niche of Divine Light",
+      "surah_examined": "Surah An-Nur",
+      "duration_seconds": 197.75,
+      "duration_display": "3:17",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP24/QURAN-COMEBACK-EP24-FULL-MASTER.mp4",
+      "master_size_mb": 45.4,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP24/QURAN-COMEBACK-EP24-SHORT-001A.mp4",
+      "short_size_mb": 11.3,
+      "audio_url": "11_AUDIO/EP24_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP24_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-024.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:54",
+          "start_time_sec": 0.0,
+          "end_time_sec": 54.68,
+          "title": "THE BLINDNESS OF THE VOID",
+          "visual": "Dark turbulent ocean waves at midnight in a heavy storm. Deep black water swells crashing over deep layers, cold monochrome navy shadows, absolute visceral darkness.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever walked through life feeling as though a thick fog has settled over your eyes?",
+            "You have a career, a routine, a home, perhaps a degree—yet inwardly, you feel completely in the dark. Decisions paralyze you. Questions of purpose keep you awake at two in the morning. You wonder: Why does everything around me feel so meaningless?",
+            "Surah An-Nur describes this precise existential numbness:",
+            "'Or like layers of darkness in a deep sea, covered by a wave upon which is another wave, over which is a cloud—darkness piled upon darkness.'",
+            "When humanity cuts itself off from divine revelation, even the sharpest intellect wanders in pitch-black water."
+          ],
+          "full_text": "Have you ever walked through life feeling as though a thick fog has settled over your eyes?\n\nYou have a career, a routine, a home, perhaps a degree—yet inwardly, you feel completely in the dark. Decisions paralyze you. Questions of purpose keep you awake at two in the morning. You wonder: Why does everything around me feel so meaningless?\n\nSurah An-Nur describes this precise existential numbness:\n\n'Or like layers of darkness in a deep sea, covered by a wave upon which is another wave, over which is a cloud—darkness piled upon darkness.'\n\nWhen humanity cuts itself off from divine revelation, even the sharpest intellect wanders in pitch-black water."
+        },
+        {
+          "timecode_display": "00:54 – 01:40",
+          "start_time_sec": 54.68,
+          "end_time_sec": 100.27,
+          "title": "THE PARABLE OF LIGHT",
+          "visual": "Sudden transition into an ancient stone sanctuary. A carved limestone wall niche holding a clear glass lamp glowing with radiant golden amber warmth like a sparkling planet.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "And then, right in the center of the Surah, Allah reveals the most breathtaking parable in the entire Qur'an:",
+            "'Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp; the lamp is within a glass; the glass is as if it were a brilliant star.'",
+            "Classical scholars of tafsir explain: The niche is your chest. The glass is your pure, transparent heart. And the lamp is the light of revelation placed within you by your Creator."
+          ],
+          "full_text": "And then, right in the center of the Surah, Allah reveals the most breathtaking parable in the entire Qur'an:\n\n'Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp; the lamp is within a glass; the glass is as if it were a brilliant star.'\n\nClassical scholars of tafsir explain: The niche is your chest. The glass is your pure, transparent heart. And the lamp is the light of revelation placed within you by your Creator."
+        },
+        {
+          "timecode_display": "01:40 – 02:30",
+          "start_time_sec": 100.27,
+          "end_time_sec": 150.42,
+          "title": "THE OIL THAT ALMOST GLOWS",
+          "visual": "Volumetric morning sunbeams streaming through a high stone geometric mashrabiya, casting sharp tessellations of light and shadow across a cool white marble floor.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look at how Allah describes the fuel of that lamp:",
+            "'Kindled from a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire.'",
+            "Your primordial nature—the *Fitrah*—is already primed for truth. It is like pure fuel waiting for a spark.",
+            "When the revelation of the Qur'an touches the purity of your soul, the result is:",
+            "Everything suddenly makes sense. The fog lifts. You know who you are, where you came from, and where you are going."
+          ],
+          "full_text": "Look at how Allah describes the fuel of that lamp:\n\n'Kindled from a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire.'\n\nYour primordial nature—the *Fitrah*—is already primed for truth. It is like pure fuel waiting for a spark.\n\nWhen the revelation of the Qur'an touches the purity of your soul, the result is:\n\nEverything suddenly makes sense. The fog lifts. You know who you are, where you came from, and where you are going."
+        },
+        {
+          "timecode_display": "02:30 – 03:01",
+          "start_time_sec": 150.42,
+          "end_time_sec": 181.99,
+          "title": "THE PRAISE OF THE BIRDS",
+          "visual": "Slow-motion footage of a flock of pure white doves gliding gracefully across a pristine morning sky above ancient stone arches, wings catching golden rim light.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In the very next passage, Allah directs our eyes upward:",
+            "'Do you not see that Allah is glorified by all who are in the heavens and the earth, and the birds with wings outspread?'",
+            "Every single creature knows its prayer and its praise. Creation is not silent; it is an orchestra of worship waiting for you to join."
+          ],
+          "full_text": "In the very next passage, Allah directs our eyes upward:\n\n'Do you not see that Allah is glorified by all who are in the heavens and the earth, and the birds with wings outspread?'\n\nEvery single creature knows its prayer and its praise. Creation is not silent; it is an orchestra of worship waiting for you to join."
+        },
+        {
+          "timecode_display": "03:01 – 03:18",
+          "start_time_sec": 181.99,
+          "end_time_sec": 198.5,
+          "title": "THE LIVING RETURN",
+          "visual": "Atmospheric wide shot of the stone alcove, flooded with warm golden dawn sunlight that dissolves all shadows. A serene, quiet peace fills the space.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Do not remain in the dark when the Light of the heavens and the earth has been revealed for you.",
+            "Open the Qur'an today. Let its illumination settle inside your chest.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "Do not remain in the dark when the Light of the heavens and the earth has been revealed for you.\n\nOpen the Qur'an today. Let its illumination settle inside your chest.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 25,
+      "season_number": 3,
+      "season_name": "Season 3: Prophetic Trials, Light & Criterion",
+      "surah_number": 25,
+      "surah_name": "Al-Furqan",
+      "title": "Walking Gently on the Earth",
+      "surah_examined": "Surah Al-Furqan",
+      "duration_seconds": 178.62,
+      "duration_display": "2:58",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP25/QURAN-COMEBACK-EP25-FULL-MASTER.mp4",
+      "master_size_mb": 41.6,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP25/QURAN-COMEBACK-EP25-SHORT-001A.mp4",
+      "short_size_mb": 9.7,
+      "audio_url": "11_AUDIO/EP25_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP25_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-025.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:40",
+          "start_time_sec": 0.0,
+          "end_time_sec": 40.91,
+          "title": "THE CULTURE OF HARSHNESS",
+          "visual": "Powerful stormy ocean breakers smashing violently against dark jagged sea cliffs at twilight. Exploding white spray in cold air, turbulent, abrasive natural force.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Modern culture rewards aggression.",
+            "Online, the loudest, harshest voices win the algorithm. In daily life, we are pressured to be defensive, cynical, and quick to assert our egos. We shout to be heard, we posture to feel important, and we treat gentleness as weakness.",
+            "Yet, deep down, this constant friction exhausts the soul. You end your day with a clenched jaw and a tired spirit.",
+            "Is there another way to live? What does true human strength look like in the sight of the Creator?",
+            "Surah Al-Furqan gives us the portrait of those whom Allah calls His own."
+          ],
+          "full_text": "Modern culture rewards aggression.\n\nOnline, the loudest, harshest voices win the algorithm. In daily life, we are pressured to be defensive, cynical, and quick to assert our egos. We shout to be heard, we posture to feel important, and we treat gentleness as weakness.\n\nYet, deep down, this constant friction exhausts the soul. You end your day with a clenched jaw and a tired spirit.\n\nIs there another way to live? What does true human strength look like in the sight of the Creator?\n\nSurah Al-Furqan gives us the portrait of those whom Allah calls His own."
+        },
+        {
+          "timecode_display": "00:40 – 01:28",
+          "start_time_sec": 40.91,
+          "end_time_sec": 88.87,
+          "title": "THE CONFLUENCE OF TWO SEAS",
+          "visual": "High aerial drone shot looking straight down where a crystal-clear turquoise freshwater river empties into the deep navy ocean, separated by a pristine, visible boundary line.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "First, Allah points our eyes to the natural world:",
+            "'And it is He who has merged the two seas: this one sweet and fresh, and this one salty and bitter; and He set between them an unseen barrier and a forbidding partition.'",
+            "Notice how these two vast bodies of water touch, yet each maintains its essential nature without violence. The sweet water does not corrupt the salt; the bitter sea does not overwhelm the river.",
+            "A true believer possesses that same inner boundary: firm in principle, but entirely gentle in contact."
+          ],
+          "full_text": "First, Allah points our eyes to the natural world:\n\n'And it is He who has merged the two seas: this one sweet and fresh, and this one salty and bitter; and He set between them an unseen barrier and a forbidding partition.'\n\nNotice how these two vast bodies of water touch, yet each maintains its essential nature without violence. The sweet water does not corrupt the salt; the bitter sea does not overwhelm the river.\n\nA true believer possesses that same inner boundary: firm in principle, but entirely gentle in contact."
+        },
+        {
+          "timecode_display": "01:28 – 02:12",
+          "start_time_sec": 88.87,
+          "end_time_sec": 132.14,
+          "title": "WALKING WITH HUMILITY",
+          "visual": "Smooth low tracking shot gliding along a peaceful stone path winding through a misty pine forest at sunrise. Dewdrops undisturbed on mossy rocks beside the trail.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "And then Allah describes the elite of humanity—*'Ibād ar-Raḥmān*—the Servants of the Most Merciful:",
+            "'And the servants of the Most Merciful are those who walk upon the earth gently, and when the ignorant address them harshly, they say words of peace.'",
+            "They do not stomp across the earth with arrogance. They do not need to prove themselves in every petty argument. Their dignity comes from who they belong to, so when insults are hurled at them, their only response is peace."
+          ],
+          "full_text": "And then Allah describes the elite of humanity—*'Ibād ar-Raḥmān*—the Servants of the Most Merciful:\n\n'And the servants of the Most Merciful are those who walk upon the earth gently, and when the ignorant address them harshly, they say words of peace.'\n\nThey do not stomp across the earth with arrogance. They do not need to prove themselves in every petty argument. Their dignity comes from who they belong to, so when insults are hurled at them, their only response is peace."
+        },
+        {
+          "timecode_display": "02:12 – 02:43",
+          "start_time_sec": 132.14,
+          "end_time_sec": 163.33,
+          "title": "THE LESSON OF THE SHADOWS",
+          "visual": "Time-lapse of golden hour on rolling hills. The long, elegant shadows of ancient cypress trees stretch slowly and peacefully across the amber fields as evening settles.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look at how Allah describes the setting of the day:",
+            "Even the shadow submits to its Creator without resistance, elongating peacefully as the sun commands it.",
+            "When you surrender your ego to Allah, you stop fighting life. You walk through this world with grace, leaving peace wherever your footsteps fall."
+          ],
+          "full_text": "Look at how Allah describes the setting of the day:\n\nEven the shadow submits to its Creator without resistance, elongating peacefully as the sun commands it.\n\nWhen you surrender your ego to Allah, you stop fighting life. You walk through this world with grace, leaving peace wherever your footsteps fall."
+        },
+        {
+          "timecode_display": "02:43 – 02:59",
+          "start_time_sec": 163.33,
+          "end_time_sec": 179.24,
+          "title": "THE LIVING RETURN",
+          "visual": "An open Qur'an on a carved wooden rihal beside an arched stone window overlooking the sea at sunset. A calm evening breeze turns a single page into the twilight.",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "You do not need to shout to be significant.",
+            "Step onto the path of the Qur'an today. Let its wisdom soften your tone, quiet your pride, and guide your steps.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "You do not need to shout to be significant.\n\nStep onto the path of the Qur'an today. Let its wisdom soften your tone, quiet your pride, and guide your steps.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 26,
+      "season_number": 4,
+      "season_name": "Season 4: Poets, Ants & Cosmic Victory",
+      "surah_number": 26,
+      "surah_name": "Ash-Shu'ara",
+      "title": "The Sound Heart",
+      "surah_examined": "Surah Ash-Shu'ara",
+      "duration_seconds": 212.33,
+      "duration_display": "3:32",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP26/QURAN-COMEBACK-EP26-FULL-MASTER.mp4",
+      "master_size_mb": 51.2,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP26/QURAN-COMEBACK-EP26-SHORT-001A.mp4",
+      "short_size_mb": 8.0,
+      "audio_url": "11_AUDIO/EP26_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP26_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-026.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:51",
+          "start_time_sec": 0.0,
+          "end_time_sec": 51.61,
+          "title": "STANDING BEFORE THE IMPASSIBLE SEA",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "There are moments in every life where all earthly exits close.",
+            "Behind you is the pressure of your past, your anxieties, or circumstances you cannot outrun. Before you lies a vast, impossible sea with no bridge and no boat.",
+            "When the followers of Musa stood trapped between Pharaoh's army and the Red Sea, they cried out in sheer panic: «Inna la-mudrakūn»—'We are surely overtaken!'",
+            "Musa looked at the roaring water and uttered the words of ultimate certainty:",
+            "«Kallā! Inna ma'iya rabbī sa-yahdīn.»",
+            "'Never! Indeed, with me is my Lord; He will guide me.'",
+            "True faith is not the absence of the storm. True faith is knowing that the One who created the sea can part it with a single command."
+          ],
+          "full_text": "There are moments in every life where all earthly exits close.\n\nBehind you is the pressure of your past, your anxieties, or circumstances you cannot outrun. Before you lies a vast, impossible sea with no bridge and no boat.\n\nWhen the followers of Musa stood trapped between Pharaoh's army and the Red Sea, they cried out in sheer panic: «Inna la-mudrakūn»—'We are surely overtaken!'\n\nMusa looked at the roaring water and uttered the words of ultimate certainty:\n\n«Kallā! Inna ma'iya rabbī sa-yahdīn.»\n\n'Never! Indeed, with me is my Lord; He will guide me.'\n\nTrue faith is not the absence of the storm. True faith is knowing that the One who created the sea can part it with a single command."
+        },
+        {
+          "timecode_display": "00:51 – 01:31",
+          "start_time_sec": 51.61,
+          "end_time_sec": 91.55,
+          "title": "THE REBIRTH OF THE PARCHED EARTH",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE03.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Notice how Allah calls us to observe the soil beneath our feet:",
+            "«A-wa-lam yaraw ilā al-arḍi kam anbatnā fīhā min kulli zawjin karīm.»",
+            "'Have they not looked at the earth—how much We have produced therein of every noble kind?'",
+            "Even the dryest, most forgotten dirt holds dormant seeds waiting for mercy. A single downpour of rain breaks through the crust, bringing forth lush green life in perfect balance.",
+            "If Allah can revive a dead, barren landscape without human effort, He can revive any withered heart that turns back to Him."
+          ],
+          "full_text": "Notice how Allah calls us to observe the soil beneath our feet:\n\n«A-wa-lam yaraw ilā al-arḍi kam anbatnā fīhā min kulli zawjin karīm.»\n\n'Have they not looked at the earth—how much We have produced therein of every noble kind?'\n\nEven the dryest, most forgotten dirt holds dormant seeds waiting for mercy. A single downpour of rain breaks through the crust, bringing forth lush green life in perfect balance.\n\nIf Allah can revive a dead, barren landscape without human effort, He can revive any withered heart that turns back to Him."
+        },
+        {
+          "timecode_display": "01:31 – 02:14",
+          "start_time_sec": 91.55,
+          "end_time_sec": 134.39,
+          "title": "THE INTIMATE LITANY OF HEALING",
+          "visual": "File: `10_VIDEO/renders/EP05_SCENE03.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look at how Ibrahim spoke to his Creator when surrounded by idols of stone and bronze:",
+            "«Alladhī khalaqanī fa-huwa yahdīn. Walladhī huwa yuṭ'imunī wa yasqīn. Wa idhā mariḍtu fa-huwa yashfīn.»",
+            "'It is He who created me, and He guides me. And it is He who feeds me and gives me drink. And when I am ill, it is He who heals me.'",
+            "Observe his manners with Allah: he did not say 'when He makes me sick.' He said, 'when I become ill, He alone is the Healer.'",
+            "Every meal, every breath, every recovery from grief or pain is an intimate gift from the One who sustains your existence."
+          ],
+          "full_text": "Look at how Ibrahim spoke to his Creator when surrounded by idols of stone and bronze:\n\n«Alladhī khalaqanī fa-huwa yahdīn. Walladhī huwa yuṭ'imunī wa yasqīn. Wa idhā mariḍtu fa-huwa yashfīn.»\n\n'It is He who created me, and He guides me. And it is He who feeds me and gives me drink. And when I am ill, it is He who heals me.'\n\nObserve his manners with Allah: he did not say 'when He makes me sick.' He said, 'when I become ill, He alone is the Healer.'\n\nEvery meal, every breath, every recovery from grief or pain is an intimate gift from the One who sustains your existence."
+        },
+        {
+          "timecode_display": "02:14 – 03:00",
+          "start_time_sec": 134.39,
+          "end_time_sec": 180.81,
+          "title": "THE SOUND HEART (QALB SALIM)",
+          "visual": "File: `10_VIDEO/renders/ep24_scene03.mp4`",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "And then Ibrahim unveils the ultimate standard of human valuation:",
+            "«Yawma lā yanfa'u mālun wa lā banūn, illā man atā Allāha bi-qalbin salīm.»",
+            "'The Day when neither wealth nor children will benefit, except one who comes to Allah with a sound heart.'",
+            "What is a sound heart?",
+            "It is a heart that is not poisoned by envy, not hardened by arrogance, and not hollowed out by resentment. It is a heart that holds no malice toward creation, because it is filled with reliance upon the Creator.",
+            "On that final Day, bank accounts and social status evaporate. The only currency that counts is the purity of what you carried inside."
+          ],
+          "full_text": "And then Ibrahim unveils the ultimate standard of human valuation:\n\n«Yawma lā yanfa'u mālun wa lā banūn, illā man atā Allāha bi-qalbin salīm.»\n\n'The Day when neither wealth nor children will benefit, except one who comes to Allah with a sound heart.'\n\nWhat is a sound heart?\n\nIt is a heart that is not poisoned by envy, not hardened by arrogance, and not hollowed out by resentment. It is a heart that holds no malice toward creation, because it is filled with reliance upon the Creator.\n\nOn that final Day, bank accounts and social status evaporate. The only currency that counts is the purity of what you carried inside."
+        },
+        {
+          "timecode_display": "03:00 – 03:33",
+          "start_time_sec": 180.81,
+          "end_time_sec": 213.14,
+          "title": "THE RETURN TO AL-'AZEEZ AR-RAHEEM",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE01.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Eight times throughout Surah Ash-Shu'ara, Allah repeats a single consoling rhythm:",
+            "«Wa inna rabbaka la-huwa al-'Azīzu ar-Raḥīm.»",
+            "'And indeed, your Lord—He is the Almighty, the Entirely Merciful.'",
+            "He is mighty enough to part oceans and shatter tyrants, yet merciful enough to mend a broken spirit in the dark.",
+            "Put down your grudges today. Let the sea part before you.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "Eight times throughout Surah Ash-Shu'ara, Allah repeats a single consoling rhythm:\n\n«Wa inna rabbaka la-huwa al-'Azīzu ar-Raḥīm.»\n\n'And indeed, your Lord—He is the Almighty, the Entirely Merciful.'\n\nHe is mighty enough to part oceans and shatter tyrants, yet merciful enough to mend a broken spirit in the dark.\n\nPut down your grudges today. Let the sea part before you.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 27,
+      "season_number": 4,
+      "season_name": "Season 4: Poets, Ants & Cosmic Victory",
+      "surah_number": 27,
+      "surah_name": "An-Naml",
+      "title": "The Praise of All Creation",
+      "surah_examined": "Surah An-Naml",
+      "duration_seconds": 231.12,
+      "duration_display": "3:51",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP27/QURAN-COMEBACK-EP27-FULL-MASTER.mp4",
+      "master_size_mb": 62.9,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP27/QURAN-COMEBACK-EP27-SHORT-001A.mp4",
+      "short_size_mb": 14.1,
+      "audio_url": "11_AUDIO/EP27_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP27_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-027.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:57",
+          "start_time_sec": 0.0,
+          "end_time_sec": 57.2,
+          "title": "THE LISTENING KING & THE SPEECH OF CREATION",
+          "visual": "File: `10_VIDEO/renders/EP09_SCENE04.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "We imagine that human beings are the only conscious creatures upon this earth.",
+            "Yet the Qur'an reveals a living, communicative cosmos where every bird, ant, and cloud is engaged in continuous divine glorification.",
+            "When Prophet Sulayman was given dominion over kings and armies, his greatest gift was not military might. It was the sensitivity to pause and listen to the speech of creation:",
+            "«Rabbi awzi'nī an ashkura ni'mataka allatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu...»",
+            "'My Lord, inspire and restrain me, that I may be grateful for Your favor which You have bestowed upon me and upon my parents, and that I may do righteous deeds that please You.'",
+            "Notice the word: *Awzi'nī*. Gather my scattered thoughts. Restrain my arrogance. Make gratitude my default state."
+          ],
+          "full_text": "We imagine that human beings are the only conscious creatures upon this earth.\n\nYet the Qur'an reveals a living, communicative cosmos where every bird, ant, and cloud is engaged in continuous divine glorification.\n\nWhen Prophet Sulayman was given dominion over kings and armies, his greatest gift was not military might. It was the sensitivity to pause and listen to the speech of creation:\n\n«Rabbi awzi'nī an ashkura ni'mataka allatī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu...»\n\n'My Lord, inspire and restrain me, that I may be grateful for Your favor which You have bestowed upon me and upon my parents, and that I may do righteous deeds that please You.'\n\nNotice the word: *Awzi'nī*. Gather my scattered thoughts. Restrain my arrogance. Make gratitude my default state."
+        },
+        {
+          "timecode_display": "00:57 – 01:39",
+          "start_time_sec": 57.2,
+          "end_time_sec": 99.04,
+          "title": "GARDENS OF DELIGHT & LIVING MERCY",
+          "visual": "File: `10_VIDEO/renders/EP04_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look around at the sustaining earth:",
+            "«Am-man khalaqa as-samāwāti wal-arḍa wa anzala lakum minas-samā'i mā'an fa-anbatnā bihī ḥadā'iqa dhāta bahjah...»",
+            "'Is He not best who created the heavens and the earth, and sent down for you rain from the sky, causing to grow thereby beautiful gardens of delight?'",
+            "You could never grow a single tree from the dust on your own. You cannot order a cloud to gather or command a seed to crack open into a blossom.",
+            "Every fruit you taste, every garden that cools your eyes, is a direct provision from the Lord of the Throne."
+          ],
+          "full_text": "Look around at the sustaining earth:\n\n«Am-man khalaqa as-samāwāti wal-arḍa wa anzala lakum minas-samā'i mā'an fa-anbatnā bihī ḥadā'iqa dhāta bahjah...»\n\n'Is He not best who created the heavens and the earth, and sent down for you rain from the sky, causing to grow thereby beautiful gardens of delight?'\n\nYou could never grow a single tree from the dust on your own. You cannot order a cloud to gather or command a seed to crack open into a blossom.\n\nEvery fruit you taste, every garden that cools your eyes, is a direct provision from the Lord of the Throne."
+        },
+        {
+          "timecode_display": "01:39 – 02:29",
+          "start_time_sec": 99.04,
+          "end_time_sec": 149.89,
+          "title": "THE PLANETARY BALLET — MOUNTAINS LIKE CLOUDS",
+          "visual": "File: `10_VIDEO/renders/EP09_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Then Allah draws our attention to the immense geological foundations of the earth:",
+            "«Wa tara al-jibāla taḥsabuhā jām неприятatan wa hiya tamurru marra as-saḥāb, ṣun'a Allāhi alladhī atqana kulla shay'.»",
+            "'And you see the mountains, thinking them solid and still, while they pass by like the passing of clouds. It is the craftsmanship of Allah, who perfected all things.'",
+            "Centuries before modern geology discovered plate tectonics and planetary rotation, the Qur'an described the solid bedrock of the earth moving with the fluid grace of vapor.",
+            "The One who moves mountains with such effortless perfection has not lost control of your life. What feels immovable in your path can shift in an instant."
+          ],
+          "full_text": "Then Allah draws our attention to the immense geological foundations of the earth:\n\n«Wa tara al-jibāla taḥsabuhā jām неприятatan wa hiya tamurru marra as-saḥāb, ṣun'a Allāhi alladhī atqana kulla shay'.»\n\n'And you see the mountains, thinking them solid and still, while they pass by like the passing of clouds. It is the craftsmanship of Allah, who perfected all things.'\n\nCenturies before modern geology discovered plate tectonics and planetary rotation, the Qur'an described the solid bedrock of the earth moving with the fluid grace of vapor.\n\nThe One who moves mountains with such effortless perfection has not lost control of your life. What feels immovable in your path can shift in an instant."
+        },
+        {
+          "timecode_display": "02:29 – 03:20",
+          "start_time_sec": 149.89,
+          "end_time_sec": 200.06,
+          "title": "THE LIFELINE OF THE DESPERATE",
+          "visual": "File: `10_VIDEO/renders/Mountain_stream_flowing_over_stones_202609080917.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "And when your personal strength fails completely, Allah asks the ultimate question:",
+            "«Am-man yujību al-muḍṭarra idhā da'āhu wa yakshifu as-sū'... A-ilāhun ma'allāh?»",
+            "'Who is it that answers the desperate soul when he cries out to Him, and removes his distress? Is there any deity alongside Allah?'",
+            "The *muḍṭarr* is the one who has reached absolute rock bottom. Every door is locked, every friend has moved on, and all worldly strategies have collapsed.",
+            "In that very moment of total helplessness, your du'a is pure. You are no longer relying on your bank account, your connections, or your intellect. You are holding solely onto the rope of Allah—and He never turns away the desperate heart."
+          ],
+          "full_text": "And when your personal strength fails completely, Allah asks the ultimate question:\n\n«Am-man yujību al-muḍṭarra idhā da'āhu wa yakshifu as-sū'... A-ilāhun ma'allāh?»\n\n'Who is it that answers the desperate soul when he cries out to Him, and removes his distress? Is there any deity alongside Allah?'\n\nThe *muḍṭarr* is the one who has reached absolute rock bottom. Every door is locked, every friend has moved on, and all worldly strategies have collapsed.\n\nIn that very moment of total helplessness, your du'a is pure. You are no longer relying on your bank account, your connections, or your intellect. You are holding solely onto the rope of Allah—and He never turns away the desperate heart."
+        },
+        {
+          "timecode_display": "03:20 – 03:51",
+          "start_time_sec": 200.06,
+          "end_time_sec": 231.97,
+          "title": "SIGNS ON THE HORIZON",
+          "visual": "File: `10_VIDEO/renders/Sunrise_over_ocean_coastline_20260910203049.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Surah An-Naml concludes with a solemn promise:",
+            "«Wa quli al-ḥamdu lillāhi sayurīkum āyātihī fata'rifūnahā.»",
+            "'And say: Praise belongs to Allah. He will show you His signs, and you will recognize them.'",
+            "Look closely at your day. The signs are not hidden; our attention is simply scattered.",
+            "Listen to the birds. Soften your step. Return to the One who answers.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "Surah An-Naml concludes with a solemn promise:\n\n«Wa quli al-ḥamdu lillāhi sayurīkum āyātihī fata'rifūnahā.»\n\n'And say: Praise belongs to Allah. He will show you His signs, and you will recognize them.'\n\nLook closely at your day. The signs are not hidden; our attention is simply scattered.\n\nListen to the birds. Soften your step. Return to the One who answers.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 28,
+      "season_number": 4,
+      "season_name": "Season 4: Poets, Ants & Cosmic Victory",
+      "surah_number": 28,
+      "surah_name": "Al-Qasas",
+      "title": "The Well of Madyan",
+      "surah_examined": "Surah Al-Qasas",
+      "duration_seconds": 269.79,
+      "duration_display": "4:29",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP28/QURAN-COMEBACK-EP28-FULL-MASTER.mp4",
+      "master_size_mb": 78.8,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP28/QURAN-COMEBACK-EP28-SHORT-001A.mp4",
+      "short_size_mb": 12.7,
+      "audio_url": "11_AUDIO/EP28_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP28_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-028.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:03",
+          "start_time_sec": 0.0,
+          "end_time_sec": 63.21,
+          "title": "THE CRADLE ON THE WATER & THE EMPTIED HEART",
+          "visual": "File: `10_VIDEO/renders/Rain_falling_on_stone_basin_20260910203041.mp4`",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "There are seasons in life where holding on causes far more damage than letting go.",
+            "When the soldiers of Pharaoh searched house by house for newborn boys, Allah gave the mother of Musa an instruction that defied all human maternal instinct:",
+            "«Wa awḥaynā ilā ummi Mūsā an arḍi'īh, fa-idhā khifti 'alayhi fa-alqīhi fī al-yammi wa lā takhāfī wa lā taḥzanī...»",
+            "'And We inspired the mother of Musa: Suckle him; but when you fear for him, cast him into the river and do not fear, nor grieve.'",
+            "How could placing an infant in a wooden box upon a rushing river protect him from death?",
+            "Because the river has no power to drown unless the Lord of the river commands it. And the enemy's palace cannot kill what Allah has decreed to preserve.",
+            "When your heart feels completely emptied by grief or panic, remember: the One who guarded the cradle upon the Nile is watching over you."
+          ],
+          "full_text": "There are seasons in life where holding on causes far more damage than letting go.\n\nWhen the soldiers of Pharaoh searched house by house for newborn boys, Allah gave the mother of Musa an instruction that defied all human maternal instinct:\n\n«Wa awḥaynā ilā ummi Mūsā an arḍi'īh, fa-idhā khifti 'alayhi fa-alqīhi fī al-yammi wa lā takhāfī wa lā taḥzanī...»\n\n'And We inspired the mother of Musa: Suckle him; but when you fear for him, cast him into the river and do not fear, nor grieve.'\n\nHow could placing an infant in a wooden box upon a rushing river protect him from death?\n\nBecause the river has no power to drown unless the Lord of the river commands it. And the enemy's palace cannot kill what Allah has decreed to preserve.\n\nWhen your heart feels completely emptied by grief or panic, remember: the One who guarded the cradle upon the Nile is watching over you."
+        },
+        {
+          "timecode_display": "01:03 – 02:08",
+          "start_time_sec": 63.21,
+          "end_time_sec": 128.69,
+          "title": "THE SHADE OF MADYAN & THE PRAYER OF THE DESTITUTE",
+          "visual": "File: `10_VIDEO/renders/EP04_SCENE03.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Years later, Musa found himself in total exile.",
+            "Once a royal prince, he was now a fleeing fugitive: penniless, homeless, starving, with blistered feet after walking eight days across the desert into the land of Madyan.",
+            "He arrived at a well and saw two young women waiting patiently while aggressive shepherds pushed their way forward. Despite his overwhelming exhaustion, Musa stepped forward, drew the water for their flock, and expected nothing in return.",
+            "He walked into the shade of a tree, sat down in the dust, and whispered:",
+            "«Rabbi innī limā anzalta ilayya min khayrin faqīr.»",
+            "'My Lord, indeed I am in absolute need of whatever good You send down upon me.'",
+            "He did not demand a palace or specify his desires. He declared himself a complete beggar before the Almighty, open to whatever grace Allah chose to send.",
+            "And within hours, Allah provided him with shelter, food, honest work, and a family."
+          ],
+          "full_text": "Years later, Musa found himself in total exile.\n\nOnce a royal prince, he was now a fleeing fugitive: penniless, homeless, starving, with blistered feet after walking eight days across the desert into the land of Madyan.\n\nHe arrived at a well and saw two young women waiting patiently while aggressive shepherds pushed their way forward. Despite his overwhelming exhaustion, Musa stepped forward, drew the water for their flock, and expected nothing in return.\n\nHe walked into the shade of a tree, sat down in the dust, and whispered:\n\n«Rabbi innī limā anzalta ilayya min khayrin faqīr.»\n\n'My Lord, indeed I am in absolute need of whatever good You send down upon me.'\n\nHe did not demand a palace or specify his desires. He declared himself a complete beggar before the Almighty, open to whatever grace Allah chose to send.\n\nAnd within hours, Allah provided him with shelter, food, honest work, and a family."
+        },
+        {
+          "timecode_display": "02:08 – 03:00",
+          "start_time_sec": 128.69,
+          "end_time_sec": 180.82,
+          "title": "THE BLESSED VALLEY & THE SACRED VOICE",
+          "visual": "File: `10_VIDEO/renders/Stone_pathway_through_olive_grove_202609080940.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "After ten years of quiet shepherd life in the wilderness, Musa traveled through the cold desert night with his family and saw a fire on the mountain:",
+            "«Falammā atāhā nūdiya min shāṭi'i al-wādi al-aymani fī al-buq'ati al-mubārakati mina ash-shajarati an yā Mūsā innī anā Allāh...»",
+            "'And when he reached it, he was called from the right side of the valley in the blessed spot from the tree: O Musa, indeed I am Allah, the Lord of the worlds.'",
+            "Notice the divine orchestration: the river, the exile, the well, and the sheep were not accidents. They were the crucible that prepared his soul to hear the speech of the Creator.",
+            "The wilderness you are walking through right now is not your punishment; it is your training ground."
+          ],
+          "full_text": "After ten years of quiet shepherd life in the wilderness, Musa traveled through the cold desert night with his family and saw a fire on the mountain:\n\n«Falammā atāhā nūdiya min shāṭi'i al-wādi al-aymani fī al-buq'ati al-mubārakati mina ash-shajarati an yā Mūsā innī anā Allāh...»\n\n'And when he reached it, he was called from the right side of the valley in the blessed spot from the tree: O Musa, indeed I am Allah, the Lord of the worlds.'\n\nNotice the divine orchestration: the river, the exile, the well, and the sheep were not accidents. They were the crucible that prepared his soul to hear the speech of the Creator.\n\nThe wilderness you are walking through right now is not your punishment; it is your training ground."
+        },
+        {
+          "timecode_display": "03:00 – 03:47",
+          "start_time_sec": 180.82,
+          "end_time_sec": 227.85,
+          "title": "THE DELUSION OF QARUN & THE COLLAPSE OF PRIDE",
+          "visual": "File: `10_VIDEO/renders/EP05_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In contrast to Musa's humble beggary, Surah Al-Qasas presents the tragedy of Qarun—a man whose wealth was so vast that a band of strong men could barely lift the keys to his vaults.",
+            "When the righteous reminded him to use his riches for the Hereafter, his arrogant response was:",
+            "«Qāla innamā ūtītuhu 'alā 'ilmin 'indī...»",
+            "'He said: I was only given this because of the knowledge I possess!'",
+            "The myth of the self-made man. The delusion that your talent, your hustle, and your intelligence belong to you rather than being unearned divine trust.",
+            "And in a single moment, the earth opened beneath him and swallowed his palaces whole."
+          ],
+          "full_text": "In contrast to Musa's humble beggary, Surah Al-Qasas presents the tragedy of Qarun—a man whose wealth was so vast that a band of strong men could barely lift the keys to his vaults.\n\nWhen the righteous reminded him to use his riches for the Hereafter, his arrogant response was:\n\n«Qāla innamā ūtītuhu 'alā 'ilmin 'indī...»\n\n'He said: I was only given this because of the knowledge I possess!'\n\nThe myth of the self-made man. The delusion that your talent, your hustle, and your intelligence belong to you rather than being unearned divine trust.\n\nAnd in a single moment, the earth opened beneath him and swallowed his palaces whole."
+        },
+        {
+          "timecode_display": "03:47 – 04:30",
+          "start_time_sec": 227.85,
+          "end_time_sec": 270.9,
+          "title": "THE FACE THAT REMAINS",
+          "visual": "File: `10_VIDEO/renders/EP04_SCENE02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Surah Al-Qasas ends by stripping away all worldly illusions:",
+            "«Wa lā tad'u ma'allāhi ilāhan ākhar, lā ilāha illā huwa, kullu shay'in hālikun illā wajhah...»",
+            "'And do not call with Allah any other deity. There is no deity except Him. Everything will perish except His Face. To Him belongs all judgment, and to Him you will be returned.'",
+            "Every empire, every fortune, every heartbreak will dissolve like dust. The only thing that endures is what was done for the Eternal.",
+            "Put your basket in the water. Sit in the shade. Say the prayer of Musa.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "Surah Al-Qasas ends by stripping away all worldly illusions:\n\n«Wa lā tad'u ma'allāhi ilāhan ākhar, lā ilāha illā huwa, kullu shay'in hālikun illā wajhah...»\n\n'And do not call with Allah any other deity. There is no deity except Him. Everything will perish except His Face. To Him belongs all judgment, and to Him you will be returned.'\n\nEvery empire, every fortune, every heartbreak will dissolve like dust. The only thing that endures is what was done for the Eternal.\n\nPut your basket in the water. Sit in the shade. Say the prayer of Musa.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 29,
+      "season_number": 4,
+      "season_name": "Season 4: Poets, Ants & Cosmic Victory",
+      "surah_number": 29,
+      "surah_name": "Al-'Ankabut",
+      "title": "The Fragile Shelter",
+      "surah_examined": "Surah Al-'Ankabut",
+      "duration_seconds": 322.17,
+      "duration_display": "5:22",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP29/QURAN-COMEBACK-EP29-FULL-MASTER.mp4",
+      "master_size_mb": 82.7,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP29/QURAN-COMEBACK-EP29-SHORT-001A.mp4",
+      "short_size_mb": 14.4,
+      "audio_url": "11_AUDIO/EP29_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP29_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-029.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:02",
+          "start_time_sec": 0.0,
+          "end_time_sec": 62.79,
+          "title": "THE CRUCIBLE OF CONVICTION",
+          "visual": "File: `10_VIDEO/renders/Mountain_pathway_winding_upward_…_202609080942.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "We often assume that having faith means living a life protected from turbulence.",
+            "When sudden trials shake our plans, when grief tests our resolve, a quiet whisper asks: 'If I am sincere, why is this happening to me?'",
+            "Surah Al-Ankabut confronts this human illusion at its very beginning:",
+            "«A-hasiba an-nāsu an yutrakū an yaqūlū āmannā wa hum lā yuftanūn?»",
+            "'Do people think that they will be left to say, \"We believe,\" and they will not be tested?'",
+            "In Arabic, the word *fitnah* comes from the ancient practice of the goldsmith: placing raw, mined ore into searing fire to burn away impurities, until only pure, unyielding gold remains.",
+            "The trial is not abandonment. It is the crucible that reveals who you truly are.",
+            "Faith is not an easy sentiment spoken in fair weather. It is the steadfast resolve that walks the steep, windswept ridge toward the summit."
+          ],
+          "full_text": "We often assume that having faith means living a life protected from turbulence.\n\nWhen sudden trials shake our plans, when grief tests our resolve, a quiet whisper asks: 'If I am sincere, why is this happening to me?'\n\nSurah Al-Ankabut confronts this human illusion at its very beginning:\n\n«A-hasiba an-nāsu an yutrakū an yaqūlū āmannā wa hum lā yuftanūn?»\n\n'Do people think that they will be left to say, \"We believe,\" and they will not be tested?'\n\nIn Arabic, the word *fitnah* comes from the ancient practice of the goldsmith: placing raw, mined ore into searing fire to burn away impurities, until only pure, unyielding gold remains.\n\nThe trial is not abandonment. It is the crucible that reveals who you truly are.\n\nFaith is not an easy sentiment spoken in fair weather. It is the steadfast resolve that walks the steep, windswept ridge toward the summit."
+        },
+        {
+          "timecode_display": "01:02 – 02:13",
+          "start_time_sec": 62.79,
+          "end_time_sec": 133.81,
+          "title": "THE HOUSE OF GOSSAMER",
+          "visual": "File: `10_VIDEO/renders/EP08_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Where do we seek our security when the world feels uncertain?",
+            "We place our trust in worldly titles, bank balances, approval from people, or the fortress of our own cleverness.",
+            "Yet the Qur'an presents an unforgettable parable of false sanctuaries:",
+            "«Mathalu alladhīna ittakhadhū min dūnillāhi awliyā'a ka-mathali al-'ankabūti ittakhadhat baytā... wa inna awhana al-buyūti la-baytu al-'ankabūt...»",
+            "'The example of those who take allies and protectors besides Allah is like that of the spider who builds a house. And indeed, the flimsiest of all houses is the house of the spider, if they only knew.'",
+            "A spider weaves its web with intricate geometric precision. To the spider, it seems like a masterwork. But a single gust of desert wind, a single falling leaf, sweeps it into nothingness.",
+            "Every shelter constructed apart from Allah is gossamer threads.",
+            "It cannot shelter your heart from sorrow. It cannot protect your soul from eternity. Only the Uncreated Creator is an immovable refuge."
+          ],
+          "full_text": "Where do we seek our security when the world feels uncertain?\n\nWe place our trust in worldly titles, bank balances, approval from people, or the fortress of our own cleverness.\n\nYet the Qur'an presents an unforgettable parable of false sanctuaries:\n\n«Mathalu alladhīna ittakhadhū min dūnillāhi awliyā'a ka-mathali al-'ankabūti ittakhadhat baytā... wa inna awhana al-buyūti la-baytu al-'ankabūt...»\n\n'The example of those who take allies and protectors besides Allah is like that of the spider who builds a house. And indeed, the flimsiest of all houses is the house of the spider, if they only knew.'\n\nA spider weaves its web with intricate geometric precision. To the spider, it seems like a masterwork. But a single gust of desert wind, a single falling leaf, sweeps it into nothingness.\n\nEvery shelter constructed apart from Allah is gossamer threads.\n\nIt cannot shelter your heart from sorrow. It cannot protect your soul from eternity. Only the Uncreated Creator is an immovable refuge."
+        },
+        {
+          "timecode_display": "02:13 – 03:16",
+          "start_time_sec": 133.81,
+          "end_time_sec": 196.0,
+          "title": "THE SUSTENANCE OF THE HELPLESS",
+          "visual": "File: `10_VIDEO/renders/EP09_SCENE02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look down into the silent depths of the ocean.",
+            "Millions of living creatures glide through endless waters. They build no barns. They hold no savings accounts. They carry no provisions for tomorrow:",
+            "«Wa ka-ayyin min dābbatin lā tahmilu rizqahā, Allāhu yarzuquhā wa iyyākum, wa huwa as-Samī'u al-'Alīm.»",
+            "'And how many a creature carries not its own provision! Allah provides for it and for you. And He is the All-Hearing, the All-Knowing.'",
+            "Every day, the microscopic plankton and the giant whale find their measured nourishment in the dark expanse of water, sustained by a subtle, ceaseless mercy.",
+            "Why then does anxiety consume your nights?",
+            "The One who guides the schools of fish through the crushing deeps has not forgotten your sustenance, your health, or your future.",
+            "You carry the duty of striving; Allah carries the guarantee of provision."
+          ],
+          "full_text": "Look down into the silent depths of the ocean.\n\nMillions of living creatures glide through endless waters. They build no barns. They hold no savings accounts. They carry no provisions for tomorrow:\n\n«Wa ka-ayyin min dābbatin lā tahmilu rizqahā, Allāhu yarzuquhā wa iyyākum, wa huwa as-Samī'u al-'Alīm.»\n\n'And how many a creature carries not its own provision! Allah provides for it and for you. And He is the All-Hearing, the All-Knowing.'\n\nEvery day, the microscopic plankton and the giant whale find their measured nourishment in the dark expanse of water, sustained by a subtle, ceaseless mercy.\n\nWhy then does anxiety consume your nights?\n\nThe One who guides the schools of fish through the crushing deeps has not forgotten your sustenance, your health, or your future.\n\nYou carry the duty of striving; Allah carries the guarantee of provision."
+        },
+        {
+          "timecode_display": "03:16 – 04:21",
+          "start_time_sec": 196.0,
+          "end_time_sec": 261.68,
+          "title": "THE STRIVING HEART & CLEAR PATHS",
+          "visual": "File: `10_VIDEO/renders/ep21_scene03.mp4`",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "When the way forward seems shrouded in mist, we often wait for complete certainty before taking a single step.",
+            "We say: 'Once I understand everything, then I will change. Once the fog clears, then I will commit.'",
+            "But divine guidance does not reveal the end of the journey to a stagnant heart:",
+            "«Wa-lladhīna jāhadū fīnā la-nahdiyannahum subulanā, wa inna Allāha la-ma'a al-muḥsinīn.»",
+            "'And those who strive for Us — We will surely guide them to Our ways. And indeed, Allah is with the doers of good.'",
+            "Notice: the striving comes first. *Jāhadū* — they struggled against their complacency, their fears, and their doubts.",
+            "And the response is immediate: *La-nahdiyannahum subulanā*. Not just one single path, but multiple pathways of light opening before them.",
+            "You do not need to see miles ahead through the mist. You only need to take the next sincere step for Allah, and the path will reveal itself."
+          ],
+          "full_text": "When the way forward seems shrouded in mist, we often wait for complete certainty before taking a single step.\n\nWe say: 'Once I understand everything, then I will change. Once the fog clears, then I will commit.'\n\nBut divine guidance does not reveal the end of the journey to a stagnant heart:\n\n«Wa-lladhīna jāhadū fīnā la-nahdiyannahum subulanā, wa inna Allāha la-ma'a al-muḥsinīn.»\n\n'And those who strive for Us — We will surely guide them to Our ways. And indeed, Allah is with the doers of good.'\n\nNotice: the striving comes first. *Jāhadū* — they struggled against their complacency, their fears, and their doubts.\n\nAnd the response is immediate: *La-nahdiyannahum subulanā*. Not just one single path, but multiple pathways of light opening before them.\n\nYou do not need to see miles ahead through the mist. You only need to take the next sincere step for Allah, and the path will reveal itself."
+        },
+        {
+          "timecode_display": "04:21 – 05:23",
+          "start_time_sec": 261.68,
+          "end_time_sec": 323.4,
+          "title": "THE SANCTUARY OF REMEMBRANCE",
+          "visual": "File: `10_VIDEO/renders/EP07_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In a world where human constructions collapse like spiderwebs, where can the weary soul find rest?",
+            "Surah Al-Ankabut hands us the eternal prescription:",
+            "«Utlu mā ūḥiya ilayka min al-kitābi wa aqimi aṣ-ṣalāh... wa ladhikru Allāhi akbar, wa-llāhu ya'lamu mā taṣna'ūn.»",
+            "'Recite what has been revealed to you of the Book, and establish prayer... and surely the remembrance of Allah is greatest. And Allah knows what you do.'",
+            "When worldly worries overwhelm your thoughts, step onto your prayer rug.",
+            "Open the Qur'an and let its timeless words wash over your distress. Stand before the Sovereign of the universe in quiet stillness.",
+            "For in the presence of Allah, every fear shrinks, every false shelter dissolves, and the soul returns to its true, eternal home.",
+            "Come back to the Qur'an.",
+            "Read it. Understand it. Live it."
+          ],
+          "full_text": "In a world where human constructions collapse like spiderwebs, where can the weary soul find rest?\n\nSurah Al-Ankabut hands us the eternal prescription:\n\n«Utlu mā ūḥiya ilayka min al-kitābi wa aqimi aṣ-ṣalāh... wa ladhikru Allāhi akbar, wa-llāhu ya'lamu mā taṣna'ūn.»\n\n'Recite what has been revealed to you of the Book, and establish prayer... and surely the remembrance of Allah is greatest. And Allah knows what you do.'\n\nWhen worldly worries overwhelm your thoughts, step onto your prayer rug.\n\nOpen the Qur'an and let its timeless words wash over your distress. Stand before the Sovereign of the universe in quiet stillness.\n\nFor in the presence of Allah, every fear shrinks, every false shelter dissolves, and the soul returns to its true, eternal home.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."
+        }
+      ]
+    },
+    {
+      "episode_number": 30,
+      "season_number": 4,
+      "season_name": "Season 4: Poets, Ants & Cosmic Victory",
+      "surah_number": 30,
+      "surah_name": "Ar-Rum",
+      "title": "The Living Horizon",
+      "surah_examined": "Surah Ar-Rum",
+      "duration_seconds": 289.92,
+      "duration_display": "4:49",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP30/QURAN-COMEBACK-EP30-FULL-MASTER.mp4",
+      "master_size_mb": 70.4,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP30/QURAN-COMEBACK-EP30-SHORT-001A.mp4",
+      "short_size_mb": 13.1,
+      "audio_url": "11_AUDIO/EP30_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP30_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-030.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:02",
+          "start_time_sec": 0.0,
+          "end_time_sec": 62.78,
+          "title": "THE TASTE OF DISCORD & RETURNING HOME",
+          "visual": "File: `10_VIDEO/renders/ep23_scene01.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look at the world around us.",
+            "We witness crises across ecological systems, mental exhaustion across generations, and fractures in our social fabric.",
+            "Fourteen centuries ago, the Qur'an diagnosed this universal malaise with profound precision:",
+            "«Zahara al-fasādu fī al-barri wa al-baḥri bimā kasabat aydī an-nās... li-yudhīqahum ba'ḍa alladhī 'amilū la'allahum yarji'ūn.»",
+            "'Corruption has appeared throughout the land and sea because of what the hands of people have earned, that He may let them taste part of what they have done, so that perhaps they will return.'",
+            "Notice: Allah does not allow discord to destroy us in vengeance.",
+            "He allows us to taste the bitter consequences of our own heedlessness as a divine alarm bell.",
+            "The ache in our chest, the imbalance on earth, is a merciful call: Stop. Awaken. Return to your Creator before the final hour."
+          ],
+          "full_text": "Look at the world around us.\n\nWe witness crises across ecological systems, mental exhaustion across generations, and fractures in our social fabric.\n\nFourteen centuries ago, the Qur'an diagnosed this universal malaise with profound precision:\n\n«Zahara al-fasādu fī al-barri wa al-baḥri bimā kasabat aydī an-nās... li-yudhīqahum ba'ḍa alladhī 'amilū la'allahum yarji'ūn.»\n\n'Corruption has appeared throughout the land and sea because of what the hands of people have earned, that He may let them taste part of what they have done, so that perhaps they will return.'\n\nNotice: Allah does not allow discord to destroy us in vengeance.\n\nHe allows us to taste the bitter consequences of our own heedlessness as a divine alarm bell.\n\nThe ache in our chest, the imbalance on earth, is a merciful call: Stop. Awaken. Return to your Creator before the final hour."
+        },
+        {
+          "timecode_display": "01:02 – 01:59",
+          "start_time_sec": 62.78,
+          "end_time_sec": 119.9,
+          "title": "THE CANVAS OF THE COSMOS",
+          "visual": "File: `10_VIDEO/renders/EP04_SCENE04.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Lift your eyes above the trivial chatter of the day.",
+            "Look into the vast blue dome above your head, and look across the diverse mosaic of humanity:",
+            "«Wa min āyātihi khalqu as-samāwāti wa al-arḍi wa-khtilāfu alsinatikum wa alwānikum... inna fī dhālika la-āyātin lil-'ālimīn.»",
+            "'And of His signs is the creation of the heavens and the earth and the diversity of your languages and your colors. Indeed in that are signs for those of knowledge.'",
+            "Difference was never meant to be a cause for hatred or tribal arrogance.",
+            "The variety of our voices, our origins, and our cultures is an intentional divine masterpiece, just like the shifting constellations and passing clouds.",
+            "When you see a fellow human being, you are looking at a living sign of Allah's limitless creative power."
+          ],
+          "full_text": "Lift your eyes above the trivial chatter of the day.\n\nLook into the vast blue dome above your head, and look across the diverse mosaic of humanity:\n\n«Wa min āyātihi khalqu as-samāwāti wa al-arḍi wa-khtilāfu alsinatikum wa alwānikum... inna fī dhālika la-āyātin lil-'ālimīn.»\n\n'And of His signs is the creation of the heavens and the earth and the diversity of your languages and your colors. Indeed in that are signs for those of knowledge.'\n\nDifference was never meant to be a cause for hatred or tribal arrogance.\n\nThe variety of our voices, our origins, and our cultures is an intentional divine masterpiece, just like the shifting constellations and passing clouds.\n\nWhen you see a fellow human being, you are looking at a living sign of Allah's limitless creative power."
+        },
+        {
+          "timecode_display": "01:59 – 02:59",
+          "start_time_sec": 119.9,
+          "end_time_sec": 179.75,
+          "title": "THE AWAKENING OF PARCHED EARTH",
+          "visual": "File: `10_VIDEO/renders/EP06_SCENE01.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever walked across cracked, sun-baked earth after months of drought?",
+            "It seems completely dead, barren, incapable of life.",
+            "Then lightning flashes across the horizon, carrying both reverence and hope:",
+            "«Wa min āyātihi yurīkumu al-barqa khawfan wa ṭama'ā, wa yunazzilu mina as-samā'i mā'an fa-yuḥyī bihi al-arḍa ba'da mawtihā...»",
+            "'And of His signs is that He shows you the lightning, causing fear and hope, and sends down water from the sky and with it revives the earth after its death.'",
+            "In a single afternoon, dead soil softens. Dormant seeds burst through the crust. Green shoots claim the barren land.",
+            "If Allah can revive a dead, forgotten desert in an instant, can He not revive your tired heart?",
+            "No matter how dry your spiritual life feels, divine mercy is only one sincere prayer away."
+          ],
+          "full_text": "Have you ever walked across cracked, sun-baked earth after months of drought?\n\nIt seems completely dead, barren, incapable of life.\n\nThen lightning flashes across the horizon, carrying both reverence and hope:\n\n«Wa min āyātihi yurīkumu al-barqa khawfan wa ṭama'ā, wa yunazzilu mina as-samā'i mā'an fa-yuḥyī bihi al-arḍa ba'da mawtihā...»\n\n'And of His signs is that He shows you the lightning, causing fear and hope, and sends down water from the sky and with it revives the earth after its death.'\n\nIn a single afternoon, dead soil softens. Dormant seeds burst through the crust. Green shoots claim the barren land.\n\nIf Allah can revive a dead, forgotten desert in an instant, can He not revive your tired heart?\n\nNo matter how dry your spiritual life feels, divine mercy is only one sincere prayer away."
+        },
+        {
+          "timecode_display": "02:59 – 03:57",
+          "start_time_sec": 179.75,
+          "end_time_sec": 237.84,
+          "title": "WINDS OF MERCY & OCEAN PATHWAYS",
+          "visual": "File: `10_VIDEO/renders/EP06_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Consider the gentle winds that stir the open ocean.",
+            "Invisible to the eye, yet powerful enough to propel massive wooden ships across uncharted waters:",
+            "«Wa min āyātihi an yursila ar-riyāḥa mubashshirātin wa li-yudhīqakum min raḥmatihi, wa li-tajriya al-fulku bi-amrihi... wa la'allakum tashkurūn.»",
+            "'And of His signs is that He sends the winds as bringers of good tidings and to let you taste of His mercy, and that the ships may sail by His command... and that you may be grateful.'",
+            "We navigate the currents of life believing our own strength turns the wheel.",
+            "Yet every breath in your lungs, every fortunate circumstance, every invisible grace that carries your vessel through turbulent waters is commanded by Him.",
+            "Gratitude is realizing that without His wind, no ship ever leaves the shore."
+          ],
+          "full_text": "Consider the gentle winds that stir the open ocean.\n\nInvisible to the eye, yet powerful enough to propel massive wooden ships across uncharted waters:\n\n«Wa min āyātihi an yursila ar-riyāḥa mubashshirātin wa li-yudhīqakum min raḥmatihi, wa li-tajriya al-fulku bi-amrihi... wa la'allakum tashkurūn.»\n\n'And of His signs is that He sends the winds as bringers of good tidings and to let you taste of His mercy, and that the ships may sail by His command... and that you may be grateful.'\n\nWe navigate the currents of life believing our own strength turns the wheel.\n\nYet every breath in your lungs, every fortunate circumstance, every invisible grace that carries your vessel through turbulent waters is commanded by Him.\n\nGratitude is realizing that without His wind, no ship ever leaves the shore."
+        },
+        {
+          "timecode_display": "03:57 – 04:51",
+          "start_time_sec": 237.84,
+          "end_time_sec": 291.01,
+          "title": "THE RETURNING SOUL & THE PRIMORDIAL FITRAH",
+          "visual": "File: `10_VIDEO/renders/ep21_scene05.mp4`",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "At the core of every human soul lies an ancient, unalterable design:",
+            "«Fa-aqim wajhaka lid-dīni ḥanīfā, fiṭrata Allāhi allatī faṭara an-nāsa 'alayhā... lā tabdīla li-khalqi Allāh...»",
+            "'So direct your face toward the religion in uprightness — the natural fitrah of Allah upon which He has created humanity. There is no altering the creation of Allah.'",
+            "Deep within you, beneath the clutter of modern distractions, lies an innate recognition of the One.",
+            "Your soul was created to find peace only in His remembrance.",
+            "When you open this Book, you are not learning a foreign tongue. You are returning to your original, primordial home.",
+            "Come back to the Qur'an.",
+            "Read it. Understand it. Live it."
+          ],
+          "full_text": "At the core of every human soul lies an ancient, unalterable design:\n\n«Fa-aqim wajhaka lid-dīni ḥanīfā, fiṭrata Allāhi allatī faṭara an-nāsa 'alayhā... lā tabdīla li-khalqi Allāh...»\n\n'So direct your face toward the religion in uprightness — the natural fitrah of Allah upon which He has created humanity. There is no altering the creation of Allah.'\n\nDeep within you, beneath the clutter of modern distractions, lies an innate recognition of the One.\n\nYour soul was created to find peace only in His remembrance.\n\nWhen you open this Book, you are not learning a foreign tongue. You are returning to your original, primordial home.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."
+        }
+      ]
+    },
+    {
+      "episode_number": 31,
+      "season_number": 5,
+      "season_name": "Season 5: Wisdom, Sheba & The Originator",
+      "surah_number": 31,
+      "surah_name": "Luqman",
+      "title": "The Architecture of Wisdom",
+      "surah_examined": "Surah Luqman",
+      "duration_seconds": 337.71,
+      "duration_display": "5:37",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP31/QURAN-COMEBACK-EP31-FULL-MASTER.mp4",
+      "master_size_mb": 108.1,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP31/QURAN-COMEBACK-EP31-SHORT-001A.mp4",
+      "short_size_mb": 24.9,
+      "audio_url": "11_AUDIO/EP31_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP31_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-031.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:16",
+          "start_time_sec": 0.0,
+          "end_time_sec": 76.07,
+          "title": "THE MUSTARD SEED IN THE ROCK",
+          "visual": "File: `10_VIDEO/renders/ep23_scene02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "We live in a world obsessed with visibility.",
+            "We measure our worth by what others notice, what gets recorded, and what receives praise.",
+            "Yet in the quiet counsel of a loving father to his son, Surah Luqman reminds us of a completely different standard of reality:",
+            "«Yā bunayya innahā in taku mithqāla ḥabbatin min khardalin fatakun fī ṣakhratin aw fī as-samāwāti aw fī al-arḍi ya'ti bihā Allāh... inna Allāha Laṭīfun Khabīr.»",
+            "'O my dear son, indeed if it should be the weight of a mustard seed and should be inside a solid rock, or anywhere in the heavens or in the earth, Allah will bring it forth. Indeed, Allah is Subtle and Aware.'",
+            "Consider that image: a microscopic mustard seed buried inside the dense heart of an immovable mountain boulder.",
+            "No satellite can scan it. No human explorer can reach it.",
+            "Yet Allah knows its precise weight, its quiet pulse, and its destiny.",
+            "Never imagine that your hidden struggles go unnoticed. No silent tear swallowed in secret, no unseen sacrifice of patience, is ever lost before Al-Latif, the Subtle."
+          ],
+          "full_text": "We live in a world obsessed with visibility.\n\nWe measure our worth by what others notice, what gets recorded, and what receives praise.\n\nYet in the quiet counsel of a loving father to his son, Surah Luqman reminds us of a completely different standard of reality:\n\n«Yā bunayya innahā in taku mithqāla ḥabbatin min khardalin fatakun fī ṣakhratin aw fī as-samāwāti aw fī al-arḍi ya'ti bihā Allāh... inna Allāha Laṭīfun Khabīr.»\n\n'O my dear son, indeed if it should be the weight of a mustard seed and should be inside a solid rock, or anywhere in the heavens or in the earth, Allah will bring it forth. Indeed, Allah is Subtle and Aware.'\n\nConsider that image: a microscopic mustard seed buried inside the dense heart of an immovable mountain boulder.\n\nNo satellite can scan it. No human explorer can reach it.\n\nYet Allah knows its precise weight, its quiet pulse, and its destiny.\n\nNever imagine that your hidden struggles go unnoticed. No silent tear swallowed in secret, no unseen sacrifice of patience, is ever lost before Al-Latif, the Subtle."
+        },
+        {
+          "timecode_display": "01:16 – 02:24",
+          "start_time_sec": 76.07,
+          "end_time_sec": 144.46,
+          "title": "THE INEXHAUSTIBLE WORDS",
+          "visual": "File: `10_VIDEO/renders/EP04_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "When human beings write books, our vocabularies are limited, our knowledge is borrowed, and our perspectives are narrow.",
+            "Then the Qur'an opens our gaze to the boundless speech of the Divine:",
+            "«Wa law annamā fī al-arḍi min shajaratin aqlāmun wa al-baḥru yamudduhu min ba'dihi sab'atu abḥurin mā nafidat kalimātu Allāh...»",
+            "'And if whatever trees upon the earth were pens, and the sea was replenished thereafter by seven more seas, the words of Allah would not be exhausted.'",
+            "Imagine every forest from the ancient taiga to the equatorial tropics carved into quills.",
+            "Imagine every ocean from the Atlantic to the Pacific turned to dark ink, supplemented by seven more fathomless seas.",
+            "The ink would dry, the quills would splinter into dust, but the knowledge, decrees, and wisdom of Allah would remain unexhausted.",
+            "Why do we measure divine mercy with the tiny spoons of our personal anxiety, when His generosity is an infinite, shoreless ocean?"
+          ],
+          "full_text": "When human beings write books, our vocabularies are limited, our knowledge is borrowed, and our perspectives are narrow.\n\nThen the Qur'an opens our gaze to the boundless speech of the Divine:\n\n«Wa law annamā fī al-arḍi min shajaratin aqlāmun wa al-baḥru yamudduhu min ba'dihi sab'atu abḥurin mā nafidat kalimātu Allāh...»\n\n'And if whatever trees upon the earth were pens, and the sea was replenished thereafter by seven more seas, the words of Allah would not be exhausted.'\n\nImagine every forest from the ancient taiga to the equatorial tropics carved into quills.\n\nImagine every ocean from the Atlantic to the Pacific turned to dark ink, supplemented by seven more fathomless seas.\n\nThe ink would dry, the quills would splinter into dust, but the knowledge, decrees, and wisdom of Allah would remain unexhausted.\n\nWhy do we measure divine mercy with the tiny spoons of our personal anxiety, when His generosity is an infinite, shoreless ocean?"
+        },
+        {
+          "timecode_display": "02:24 – 03:30",
+          "start_time_sec": 144.46,
+          "end_time_sec": 210.87,
+          "title": "THE MERGING OF NIGHT INTO DAY",
+          "visual": "File: `10_VIDEO/renders/EP05_SCENE04.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever watched how the night transitions into day?",
+            "It does not shatter with sudden violence. The darkness does not break like glass:",
+            "«A-lam tara anna Allāha yūliju al-layla fī an-nahāri wa yūliju an-nahāra fī al-layli wa sakhkhara ash-shamsa wa al-qamar...»",
+            "'Do you not see that Allah causes the night to enter the day and causes the day to enter the night, and has subjected the sun and the moon, each running its course for a specified term?'",
+            "Notice the Arabic verb: *Yūlij*. He weaves them together. Millimeter by millimeter, ray by ray, the dawn enters the heart of the darkness.",
+            "This is the divine pedagogy of life.",
+            "Allah does not always heal our pain in an instant flash. He guides us through seasons. He weaves relief into our hardship gently, quietly, so that the eyes do not blind from the sudden light.",
+            "Trust the One who turns the cosmic wheel; your morning is already being drawn from the dark."
+          ],
+          "full_text": "Have you ever watched how the night transitions into day?\n\nIt does not shatter with sudden violence. The darkness does not break like glass:\n\n«A-lam tara anna Allāha yūliju al-layla fī an-nahāri wa yūliju an-nahāra fī al-layli wa sakhkhara ash-shamsa wa al-qamar...»\n\n'Do you not see that Allah causes the night to enter the day and causes the day to enter the night, and has subjected the sun and the moon, each running its course for a specified term?'\n\nNotice the Arabic verb: *Yūlij*. He weaves them together. Millimeter by millimeter, ray by ray, the dawn enters the heart of the darkness.\n\nThis is the divine pedagogy of life.\n\nAllah does not always heal our pain in an instant flash. He guides us through seasons. He weaves relief into our hardship gently, quietly, so that the eyes do not blind from the sudden light.\n\nTrust the One who turns the cosmic wheel; your morning is already being drawn from the dark."
+        },
+        {
+          "timecode_display": "03:30 – 04:36",
+          "start_time_sec": 210.87,
+          "end_time_sec": 276.37,
+          "title": "THE PILLARS OF MORAL COURAGE",
+          "visual": "File: `10_VIDEO/renders/ep23_scene05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Wisdom is not merely intellectual contemplation. In the Qur'an, wisdom is lived courage:",
+            "«Yā bunayya aqimi aṣ-ṣalāta wa'mur bil-ma'rūfi wa-nha 'ani al-munkari wa-ṣbir 'alā mā aṣābak... inna dhālika min 'azmi al-umūr.»",
+            "'O my dear son, establish prayer, enjoin what is good, forbid what is wrong, and be patient over whatever befalls you. Indeed, that is of the matters requiring firm determination.'",
+            "Look at this sequence of character:",
+            "First, establish prayer. Without standing before Allah five times a day, your ego will rule your actions.",
+            "Second, stand for goodness and oppose corruption. A person of wisdom cannot remain a passive bystander in a broken world.",
+            "And third, expect hardship, and meet it with patience: *Wa-ṣbir 'alā mā aṣābak*.",
+            "Whenever you stand for truth, you will face resistance. But patience is not weakness; it is the spiritual resolve that outlasts the storm."
+          ],
+          "full_text": "Wisdom is not merely intellectual contemplation. In the Qur'an, wisdom is lived courage:\n\n«Yā bunayya aqimi aṣ-ṣalāta wa'mur bil-ma'rūfi wa-nha 'ani al-munkari wa-ṣbir 'alā mā aṣābak... inna dhālika min 'azmi al-umūr.»\n\n'O my dear son, establish prayer, enjoin what is good, forbid what is wrong, and be patient over whatever befalls you. Indeed, that is of the matters requiring firm determination.'\n\nLook at this sequence of character:\n\nFirst, establish prayer. Without standing before Allah five times a day, your ego will rule your actions.\n\nSecond, stand for goodness and oppose corruption. A person of wisdom cannot remain a passive bystander in a broken world.\n\nAnd third, expect hardship, and meet it with patience: *Wa-ṣbir 'alā mā aṣābak*.\n\nWhenever you stand for truth, you will face resistance. But patience is not weakness; it is the spiritual resolve that outlasts the storm."
+        },
+        {
+          "timecode_display": "04:36 – 05:38",
+          "start_time_sec": 276.37,
+          "end_time_sec": 338.98,
+          "title": "WALKING WITH UNHURRIED DIGNITY",
+          "visual": "File: `10_VIDEO/renders/Stone_pathway_through_olive_grove_202609080940.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "How do you walk upon this earth?",
+            "The arrogant strut with heavy footsteps, shouting and puffing their chests to command attention.",
+            "Surah Luqman closes its ethical testament with breathtaking simplicity:",
+            "«Waqṣid fī mashyika waghḍuḍ min ṣawtik... inna ankara al-aṣwāti la-ṣawtu al-ḥamīr.»",
+            "'And be moderate in your pace, and lower your voice; indeed, the most disagreeable of all sounds is the voice of donkeys.'",
+            "Walk with purpose, but walk with modesty. Do not rush in frantic greed; do not stomp in pride.",
+            "Lower your voice. True authority does not need to shout. True wisdom speaks in measured, tranquil tones.",
+            "You are walking upon the very earth that will one day shelter your body in the grave. Walk upon it with humility, reverence, and gratitude.",
+            "Come back to the Qur'an.",
+            "Read it. Understand it. Live it."
+          ],
+          "full_text": "How do you walk upon this earth?\n\nThe arrogant strut with heavy footsteps, shouting and puffing their chests to command attention.\n\nSurah Luqman closes its ethical testament with breathtaking simplicity:\n\n«Waqṣid fī mashyika waghḍuḍ min ṣawtik... inna ankara al-aṣwāti la-ṣawtu al-ḥamīr.»\n\n'And be moderate in your pace, and lower your voice; indeed, the most disagreeable of all sounds is the voice of donkeys.'\n\nWalk with purpose, but walk with modesty. Do not rush in frantic greed; do not stomp in pride.\n\nLower your voice. True authority does not need to shout. True wisdom speaks in measured, tranquil tones.\n\nYou are walking upon the very earth that will one day shelter your body in the grave. Walk upon it with humility, reverence, and gratitude.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."
+        }
+      ]
+    },
+    {
+      "episode_number": 32,
+      "season_number": 5,
+      "season_name": "Season 5: Wisdom, Sheba & The Originator",
+      "surah_number": 32,
+      "surah_name": "As-Sajdah",
+      "title": "The Honour of the Forehead",
+      "surah_examined": "Surah As-Sajdah",
+      "duration_seconds": 307.46,
+      "duration_display": "5:07",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP32/QURAN-COMEBACK-EP32-FULL-MASTER.mp4",
+      "master_size_mb": 63.3,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP32/QURAN-COMEBACK-EP32-SHORT-001A.mp4",
+      "short_size_mb": 9.7,
+      "audio_url": "11_AUDIO/EP32_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP32_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-032.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:01",
+          "start_time_sec": 0.0,
+          "end_time_sec": 61.62,
+          "title": "THE ORIGIN OF DIGNITY",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Where does the dignity of a human being begin?",
+            "The modern world tells us that our value is determined by our productivity, our net worth, or our physical allure.",
+            "Surah As-Sajdah takes us back to the silence of primordial creation:",
+            "«Alladhī aḥsana kulla shay'in khalaqahu wa bada'a khalqa al-insāni min ṭīn...»",
+            "'Who perfected everything which He created, and began the creation of man from clay.'",
+            "You are not an accidental collision of blind molecules in an indifferent universe.",
+            "Every curve of your anatomy, every beat of your heart, every faculty of hearing, sight, and feeling was crafted with intentional divine beauty.",
+            "From humble earth and flowing water, Allah breathed of His spirit into you.",
+            "When you remember where you came from, pride melts into humble gratitude, and your soul recognizes its sacred origin."
+          ],
+          "full_text": "Where does the dignity of a human being begin?\n\nThe modern world tells us that our value is determined by our productivity, our net worth, or our physical allure.\n\nSurah As-Sajdah takes us back to the silence of primordial creation:\n\n«Alladhī aḥsana kulla shay'in khalaqahu wa bada'a khalqa al-insāni min ṭīn...»\n\n'Who perfected everything which He created, and began the creation of man from clay.'\n\nYou are not an accidental collision of blind molecules in an indifferent universe.\n\nEvery curve of your anatomy, every beat of your heart, every faculty of hearing, sight, and feeling was crafted with intentional divine beauty.\n\nFrom humble earth and flowing water, Allah breathed of His spirit into you.\n\nWhen you remember where you came from, pride melts into humble gratitude, and your soul recognizes its sacred origin."
+        },
+        {
+          "timecode_display": "01:01 – 02:01",
+          "start_time_sec": 61.62,
+          "end_time_sec": 121.94,
+          "title": "FORSAKING BEDS IN THE NIGHT",
+          "visual": "File: `10_VIDEO/renders/Sunbeams_through_mosque_stone_ar…_20260910203025.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "While the rest of the world is lost in deep sleep, wrapped in warm blankets and dreams, a different kind of longing stirs in certain hearts:",
+            "«Tatajāfā junūbuhum 'ani al-maḍāji'i yad'ūna rabbahum khawfan wa ṭama'an... wa mimmā razaqnāhum yunfiqūn.»",
+            "'Their sides forsake their comfortable beds; they invoke their Lord in reverent awe and yearning hope, and from what We have provided them, they spend.'",
+            "Notice the phrase: *Tatajāfā junūbuhum*. Their sides refuse to stay resting.",
+            "It is not an unbearable burden; it is the magnetic pull of love.",
+            "When you rise in the quiet hours of the night, when all the artificial noise of society is silenced, you enter an intimate sanctuary where nobody sees you except your Creator.",
+            "In that quiet stillness, every whispered prayer reaches the throne of the Almighty without obstruction."
+          ],
+          "full_text": "While the rest of the world is lost in deep sleep, wrapped in warm blankets and dreams, a different kind of longing stirs in certain hearts:\n\n«Tatajāfā junūbuhum 'ani al-maḍāji'i yad'ūna rabbahum khawfan wa ṭama'an... wa mimmā razaqnāhum yunfiqūn.»\n\n'Their sides forsake their comfortable beds; they invoke their Lord in reverent awe and yearning hope, and from what We have provided them, they spend.'\n\nNotice the phrase: *Tatajāfā junūbuhum*. Their sides refuse to stay resting.\n\nIt is not an unbearable burden; it is the magnetic pull of love.\n\nWhen you rise in the quiet hours of the night, when all the artificial noise of society is silenced, you enter an intimate sanctuary where nobody sees you except your Creator.\n\nIn that quiet stillness, every whispered prayer reaches the throne of the Almighty without obstruction."
+        },
+        {
+          "timecode_display": "02:01 – 03:02",
+          "start_time_sec": 121.94,
+          "end_time_sec": 182.29,
+          "title": "DELIGHTS CONCEALED FOR THE EYES",
+          "visual": "File: `10_VIDEO/renders/Open_Qur'an_on_desk_202609080935.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "What is the ultimate reward for those who worship Allah in secret?",
+            "Surah As-Sajdah reveals one of the most breathtaking verses in the entire Book:",
+            "«Fa-lā ta'lamu nafsun mā ukhfiya lahum min qurrati a'yunin jazā'an bimā kānū ya'malūn.»",
+            "'And no soul knows what has been hidden for them of the comfort of the eyes as a reward for what they used to do.'",
+            "Notice the divine reciprocity:",
+            "Because you hid your good deeds from people's eyes in the dark of the night, Allah has hidden a reward for you that no human mind can conceive.",
+            "Whatever worldly delight you gave up for Allah, He will replace it with eternal comfort that surpasses all imagination."
+          ],
+          "full_text": "What is the ultimate reward for those who worship Allah in secret?\n\nSurah As-Sajdah reveals one of the most breathtaking verses in the entire Book:\n\n«Fa-lā ta'lamu nafsun mā ukhfiya lahum min qurrati a'yunin jazā'an bimā kānū ya'malūn.»\n\n'And no soul knows what has been hidden for them of the comfort of the eyes as a reward for what they used to do.'\n\nNotice the divine reciprocity:\n\nBecause you hid your good deeds from people's eyes in the dark of the night, Allah has hidden a reward for you that no human mind can conceive.\n\nWhatever worldly delight you gave up for Allah, He will replace it with eternal comfort that surpasses all imagination."
+        },
+        {
+          "timecode_display": "03:02 – 04:05",
+          "start_time_sec": 182.29,
+          "end_time_sec": 245.41,
+          "title": "WATER DRIVEN TO BARREN EARTH",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE03.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Do you ever look at your heart and feel as though it is parched, hard, and barren?",
+            "Surah As-Sajdah commands us to observe the physical earth:",
+            "«A-wa-lam yaraw annā nasūqu al-mā'a ilā al-arḍi al-juruzi fa-nukhriju bihi zar'an... a-fa-lā yubṣirūn?»",
+            "'Have they not seen that We drive the clouds of water to the barren, parched earth, and bring forth thereby crops from which their livestock and they themselves eat? Will they not then see?'",
+            "Look at the word: *Al-Arḍ al-juruz*. Land so thoroughly desiccated that not a single blade of grass survives.",
+            "Yet Allah does not merely let rain fall; He *drives* the clouds with deliberate precision across mountain ranges to nourish that specific piece of forgotten soil.",
+            "The God who navigates rain across continents to soften parched stone can surely navigate grace to soften your heart.",
+            "Never despair of His revival."
+          ],
+          "full_text": "Do you ever look at your heart and feel as though it is parched, hard, and barren?\n\nSurah As-Sajdah commands us to observe the physical earth:\n\n«A-wa-lam yaraw annā nasūqu al-mā'a ilā al-arḍi al-juruzi fa-nukhriju bihi zar'an... a-fa-lā yubṣirūn?»\n\n'Have they not seen that We drive the clouds of water to the barren, parched earth, and bring forth thereby crops from which their livestock and they themselves eat? Will they not then see?'\n\nLook at the word: *Al-Arḍ al-juruz*. Land so thoroughly desiccated that not a single blade of grass survives.\n\nYet Allah does not merely let rain fall; He *drives* the clouds with deliberate precision across mountain ranges to nourish that specific piece of forgotten soil.\n\nThe God who navigates rain across continents to soften parched stone can surely navigate grace to soften your heart.\n\nNever despair of His revival."
+        },
+        {
+          "timecode_display": "04:05 – 05:08",
+          "start_time_sec": 245.41,
+          "end_time_sec": 308.67,
+          "title": "THE HONOUR OF PROSTRATION",
+          "visual": "File: `10_VIDEO/renders/EP07_SCENE01.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Time flows like sand through the hourglass. Every hour that passes brings us closer to meeting our Maker.",
+            "Who are the true believers when the signs of Allah are recited?",
+            "«Innamā yu'minu bi-āyātinā alladhīna idhā dhukkirū bihā kharrū sujjadan wa sabbaḥū bi-ḥamdi rabbihim wa hum lā yastakbirūn.»",
+            "'Only those truly believe in Our signs who, when they are reminded by them, fall down in prostration, and hymn the praise of their Lord, and they are not arrogant.'",
+            "They do not argue. They do not debate out of pride. They fall down: *Kharrū sujjadā*.",
+            "When your forehead touches the earth in sincere prostration, you are at the lowest physical point, yet you are at the closest spiritual station to your Lord.",
+            "The forehead that bows to Allah is never enslaved by any worldly master.",
+            "Come back to the Qur'an.",
+            "Read it. Understand it. Live it."
+          ],
+          "full_text": "Time flows like sand through the hourglass. Every hour that passes brings us closer to meeting our Maker.\n\nWho are the true believers when the signs of Allah are recited?\n\n«Innamā yu'minu bi-āyātinā alladhīna idhā dhukkirū bihā kharrū sujjadan wa sabbaḥū bi-ḥamdi rabbihim wa hum lā yastakbirūn.»\n\n'Only those truly believe in Our signs who, when they are reminded by them, fall down in prostration, and hymn the praise of their Lord, and they are not arrogant.'\n\nThey do not argue. They do not debate out of pride. They fall down: *Kharrū sujjadā*.\n\nWhen your forehead touches the earth in sincere prostration, you are at the lowest physical point, yet you are at the closest spiritual station to your Lord.\n\nThe forehead that bows to Allah is never enslaved by any worldly master.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."
+        }
+      ]
+    },
+    {
+      "episode_number": 33,
+      "season_number": 5,
+      "season_name": "Season 5: Wisdom, Sheba & The Originator",
+      "surah_number": 33,
+      "surah_name": "Al-Ahzab",
+      "title": "The Cosmic Trust",
+      "surah_examined": "Surah Al-Ahzab",
+      "duration_seconds": 319.08,
+      "duration_display": "5:19",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP33/QURAN-COMEBACK-EP33-FULL-MASTER.mp4",
+      "master_size_mb": 74.4,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP33/QURAN-COMEBACK-EP33-SHORT-001A.mp4",
+      "short_size_mb": 15.6,
+      "audio_url": "11_AUDIO/EP33_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP33_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-033.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:10",
+          "start_time_sec": 0.0,
+          "end_time_sec": 70.08,
+          "title": "THE SIEGE & THE UNSEEN WIND",
+          "visual": "File: `10_VIDEO/renders/EP05_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever felt surrounded?",
+            "When financial worries, personal heartbreak, and external pressures converge from every direction until your chest constricts?",
+            "In the Battle of the Trench, the believers were besieged by ten thousand allied warriors in freezing cold. Hearts reached the throats, and minds were overwhelmed with thoughts.",
+            "Then Surah Al-Ahzab commands them to remember:",
+            "«Yā ayyuhā alladhīna āmanū udhkurū ni'mata Allāhi 'alaykum idh jā'atkum junūdun fa-arsalnā 'alayhim rīḥan wa junūdan lam tarawhā...»",
+            "'O you who have believed, remember the favor of Allah upon you when armies came against you, and We sent upon them a wind and soldiers you could not see.'",
+            "Allah did not need a military armada to break the siege. He sent a single bitter gale that blew out their fires, overturned their tents, and scattered their resolve.",
+            "Never underestimate the unseen armies of your Lord. When you feel powerless, divine help can arrive in the whisper of a breeze."
+          ],
+          "full_text": "Have you ever felt surrounded?\n\nWhen financial worries, personal heartbreak, and external pressures converge from every direction until your chest constricts?\n\nIn the Battle of the Trench, the believers were besieged by ten thousand allied warriors in freezing cold. Hearts reached the throats, and minds were overwhelmed with thoughts.\n\nThen Surah Al-Ahzab commands them to remember:\n\n«Yā ayyuhā alladhīna āmanū udhkurū ni'mata Allāhi 'alaykum idh jā'atkum junūdun fa-arsalnā 'alayhim rīḥan wa junūdan lam tarawhā...»\n\n'O you who have believed, remember the favor of Allah upon you when armies came against you, and We sent upon them a wind and soldiers you could not see.'\n\nAllah did not need a military armada to break the siege. He sent a single bitter gale that blew out their fires, overturned their tents, and scattered their resolve.\n\nNever underestimate the unseen armies of your Lord. When you feel powerless, divine help can arrive in the whisper of a breeze."
+        },
+        {
+          "timecode_display": "01:10 – 02:17",
+          "start_time_sec": 70.08,
+          "end_time_sec": 137.31,
+          "title": "THE ANCHOR OF THE PROPHETIC PARADIGM",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE-04.mp4`",
+          "soundscape": "Contemplative, scholarly narration delivered with measured cadence and tranquil atmospheric stillness.",
+          "paragraphs": [
+            "In the darkest hour of the siege, cold and starving with stones tied to his stomach to suppress hunger, Prophet Muhammad ﷺ picked up the pickaxe and struck the rock, radiating optimism and certainty:",
+            "«Laqad kāna lakum fī rasūli Allāhi uswatun ḥasanatun liman kāna yarjū Allāha wa al-yawma al-ākhira wa dhakara Allāha kathīrā.»",
+            "'There has certainly been for you in the Messenger of Allah an excellent example for anyone whose hope is in Allah and the Last Day, and who remembers Allah often.'",
+            "Notice the qualification:",
+            "The prophetic model is not for the passive spectator. It is unlocked by two qualities: hoping in Allah and the Last Day, and remembering Allah often.",
+            "When the storms of life hit you, do not search for answers in secular philosophies.",
+            "Look at the Messenger who smiled through grief, who forgave his persecutors, and who stood firm when mountains trembled. He is the eternal compass for the stormy soul."
+          ],
+          "full_text": "In the darkest hour of the siege, cold and starving with stones tied to his stomach to suppress hunger, Prophet Muhammad ﷺ picked up the pickaxe and struck the rock, radiating optimism and certainty:\n\n«Laqad kāna lakum fī rasūli Allāhi uswatun ḥasanatun liman kāna yarjū Allāha wa al-yawma al-ākhira wa dhakara Allāha kathīrā.»\n\n'There has certainly been for you in the Messenger of Allah an excellent example for anyone whose hope is in Allah and the Last Day, and who remembers Allah often.'\n\nNotice the qualification:\n\nThe prophetic model is not for the passive spectator. It is unlocked by two qualities: hoping in Allah and the Last Day, and remembering Allah often.\n\nWhen the storms of life hit you, do not search for answers in secular philosophies.\n\nLook at the Messenger who smiled through grief, who forgave his persecutors, and who stood firm when mountains trembled. He is the eternal compass for the stormy soul."
+        },
+        {
+          "timecode_display": "02:17 – 03:16",
+          "start_time_sec": 137.31,
+          "end_time_sec": 196.25,
+          "title": "THE MEDICINE OF ABUNDANT REMEMBRANCE",
+          "visual": "File: `10_VIDEO/renders/EP04_SCENE02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In a world that drowns our senses with notifications, endless news cycles, and commercial noise, our hearts become fractured and weary.",
+            "Surah Al-Ahzab prescribes the singular antidote:",
+            "«Yā ayyuhā alladhīna āmanū udhkurū Allāha dhikran kathīrā... wa sabbiḥūhu bukratan wa aṣīlā.»",
+            "'O you who have believed, remember Allah with abundant remembrance, and glorify Him morning and afternoon.'",
+            "Notice: Allah did not simply say 'remember.' He specified: *Dhikran kathīrā* — abundant, ceaseless remembrance.",
+            "In the morning before the rush of the day begins; in the evening when the shadows lengthen.",
+            "SubhanAllah. Alhamdulillah. La ilaha illa Allah. Allahu Akbar.",
+            "When your tongue is moist with the praise of Allah, the chaos of the world cannot penetrate the quiet citadel of your heart."
+          ],
+          "full_text": "In a world that drowns our senses with notifications, endless news cycles, and commercial noise, our hearts become fractured and weary.\n\nSurah Al-Ahzab prescribes the singular antidote:\n\n«Yā ayyuhā alladhīna āmanū udhkurū Allāha dhikran kathīrā... wa sabbiḥūhu bukratan wa aṣīlā.»\n\n'O you who have believed, remember Allah with abundant remembrance, and glorify Him morning and afternoon.'\n\nNotice: Allah did not simply say 'remember.' He specified: *Dhikran kathīrā* — abundant, ceaseless remembrance.\n\nIn the morning before the rush of the day begins; in the evening when the shadows lengthen.\n\nSubhanAllah. Alhamdulillah. La ilaha illa Allah. Allahu Akbar.\n\nWhen your tongue is moist with the praise of Allah, the chaos of the world cannot penetrate the quiet citadel of your heart."
+        },
+        {
+          "timecode_display": "03:16 – 04:17",
+          "start_time_sec": 196.25,
+          "end_time_sec": 257.96,
+          "title": "THE SACRED COSMIC TRUST",
+          "visual": "File: `10_VIDEO/renders/Ep21_scene02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Consider the staggering weight of human responsibility:",
+            "«Innā 'araḍnā al-amānata 'alā as-samāwāti wa al-arḍi wa al-jibāli fa-abayna an yaḥmilnahā wa ashfaqna minhā wa ḥamalahā al-insān...»",
+            "'Indeed, We offered the Trust to the heavens and the earth and the mountains, and they declined to bear it and feared it; but man undertook it.'",
+            "Think of the colossal heavens with billions of burning galaxies. Think of the titanic granite mountain ranges that anchor tectonic plates.",
+            "When the sacred trust of moral consciousness, free will, and spiritual accountability was presented to them, they shuddered and respectfully declined.",
+            "Yet you, fragile human being made of clay, stepped forward to bear it.",
+            "You were not created for petty pursuits. You carry a cosmic trust. Honour the dignity within your chest by living for what is noble and eternal."
+          ],
+          "full_text": "Consider the staggering weight of human responsibility:\n\n«Innā 'araḍnā al-amānata 'alā as-samāwāti wa al-arḍi wa al-jibāli fa-abayna an yaḥmilnahā wa ashfaqna minhā wa ḥamalahā al-insān...»\n\n'Indeed, We offered the Trust to the heavens and the earth and the mountains, and they declined to bear it and feared it; but man undertook it.'\n\nThink of the colossal heavens with billions of burning galaxies. Think of the titanic granite mountain ranges that anchor tectonic plates.\n\nWhen the sacred trust of moral consciousness, free will, and spiritual accountability was presented to them, they shuddered and respectfully declined.\n\nYet you, fragile human being made of clay, stepped forward to bear it.\n\nYou were not created for petty pursuits. You carry a cosmic trust. Honour the dignity within your chest by living for what is noble and eternal."
+        },
+        {
+          "timecode_display": "04:17 – 05:20",
+          "start_time_sec": 257.96,
+          "end_time_sec": 320.37,
+          "title": "THE ILLUMINATING LAMP",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE01.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In the darkest passages of human history, humanity wandered through the fog of superstition, oppression, and despair.",
+            "Then Allah sent an unquenchable beacon of light:",
+            "«Yā ayyuhā an-nabiyyu innā arsalnāka shāhidan wa mubashshiran wa nadhīrā... wa dā'iyan ilā Allāhi bi-idhnihi wa sirājan munīrā.»",
+            "'O Prophet, indeed We have sent you as a witness, a bearer of glad tidings, and a warner... and one who invites to Allah by His permission, and an illuminating lamp.'",
+            "Whenever modern life feels cold and disorienting, draw near to his light.",
+            "Follow his footsteps, open the Book he left behind, and find peace for your soul.",
+            "Come back to the Qur'an.",
+            "Read it. Understand it. Live it."
+          ],
+          "full_text": "In the darkest passages of human history, humanity wandered through the fog of superstition, oppression, and despair.\n\nThen Allah sent an unquenchable beacon of light:\n\n«Yā ayyuhā an-nabiyyu innā arsalnāka shāhidan wa mubashshiran wa nadhīrā... wa dā'iyan ilā Allāhi bi-idhnihi wa sirājan munīrā.»\n\n'O Prophet, indeed We have sent you as a witness, a bearer of glad tidings, and a warner... and one who invites to Allah by His permission, and an illuminating lamp.'\n\nWhenever modern life feels cold and disorienting, draw near to his light.\n\nFollow his footsteps, open the Book he left behind, and find peace for your soul.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."
+        }
+      ]
+    },
+    {
+      "episode_number": 34,
+      "season_number": 5,
+      "season_name": "Season 5: Wisdom, Sheba & The Originator",
+      "surah_number": 34,
+      "surah_name": "Saba",
+      "title": "The Philosophy of Gratitude",
+      "surah_examined": "Surah Saba",
+      "duration_seconds": 316.96,
+      "duration_display": "5:16",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP34/QURAN-COMEBACK-EP34-FULL-MASTER.mp4",
+      "master_size_mb": 65.7,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP34/QURAN-COMEBACK-EP34-SHORT-001A.mp4",
+      "short_size_mb": 16.0,
+      "audio_url": "11_AUDIO/EP34_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP34_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-034.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:04",
+          "start_time_sec": 0.0,
+          "end_time_sec": 64.39,
+          "title": "THE SYMPHONY OF PRAISE",
+          "visual": "File: `10_VIDEO/renders/Birds_gliding_over_waterfall_20260910203353.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever listened to the silence of the mountains?",
+            "We think stone is deaf and inert. But when Prophet Dawud raised his melodious voice in Psalms of glorification, the entire landscape answered:",
+            "«Wa laqad ātaynā Dāwūda minnā faḍlā... yā jibālu awwibī ma'ahu wa aṭ-ṭayr... wa alannā lahu al-ḥadīd.»",
+            "'And We certainly gave David bounty from Us. [We commanded], \"O mountains, repeat praises with him, and the birds as well.\" And We made pliable for him iron.'",
+            "Notice: *Awwibī ma'ah*. Return to the praise of your Lord together.",
+            "The titanic cliffs reverberated with glorification, and flocks of wild birds suspended their flight in mid-air to chant with him.",
+            "And as Dawud softened his heart in worship, Allah softened cold, rigid iron in his hands like warm wax.",
+            "When your heart softens in devotion to Allah, the hardest obstacles in your life will soften before you."
+          ],
+          "full_text": "Have you ever listened to the silence of the mountains?\n\nWe think stone is deaf and inert. But when Prophet Dawud raised his melodious voice in Psalms of glorification, the entire landscape answered:\n\n«Wa laqad ātaynā Dāwūda minnā faḍlā... yā jibālu awwibī ma'ahu wa aṭ-ṭayr... wa alannā lahu al-ḥadīd.»\n\n'And We certainly gave David bounty from Us. [We commanded], \"O mountains, repeat praises with him, and the birds as well.\" And We made pliable for him iron.'\n\nNotice: *Awwibī ma'ah*. Return to the praise of your Lord together.\n\nThe titanic cliffs reverberated with glorification, and flocks of wild birds suspended their flight in mid-air to chant with him.\n\nAnd as Dawud softened his heart in worship, Allah softened cold, rigid iron in his hands like warm wax.\n\nWhen your heart softens in devotion to Allah, the hardest obstacles in your life will soften before you."
+        },
+        {
+          "timecode_display": "01:04 – 02:08",
+          "start_time_sec": 64.39,
+          "end_time_sec": 128.46,
+          "title": "THE WINDS OF BLESSING & THE FOUNTAIN",
+          "visual": "File: `10_VIDEO/renders/ep24_scene03.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "To his son Sulayman, Allah granted power that defied the limits of human technology:",
+            "«Wa li-Sulaymāna ar-rīḥa ghuduwwuhā shahrun wa rawāḥuhā shahr... wa asalnā lahu 'ayna al-qiṭr...»",
+            "'And to Solomon We subjected the wind — its morning course was a month's journey, and its evening course was a month's journey, and We made a fountain of molten copper flow for him.'",
+            "Winds that could transport an empire's supplies across continents in hours. Molten copper gushing from the ground like water from a natural spring.",
+            "Yet power was never Sulayman's god. Power was his servant for the worship of Allah.",
+            "In the house of Dawud, power and prosperity did not produce arrogance; it produced deep, humble prostration:",
+            "«I'malū āla Dāwūda shukrā... wa qalīlun min 'ibādiya ash-shakūr.»",
+            "'Act with gratitude, O family of David! Yet few of My servants are truly grateful.'"
+          ],
+          "full_text": "To his son Sulayman, Allah granted power that defied the limits of human technology:\n\n«Wa li-Sulaymāna ar-rīḥa ghuduwwuhā shahrun wa rawāḥuhā shahr... wa asalnā lahu 'ayna al-qiṭr...»\n\n'And to Solomon We subjected the wind — its morning course was a month's journey, and its evening course was a month's journey, and We made a fountain of molten copper flow for him.'\n\nWinds that could transport an empire's supplies across continents in hours. Molten copper gushing from the ground like water from a natural spring.\n\nYet power was never Sulayman's god. Power was his servant for the worship of Allah.\n\nIn the house of Dawud, power and prosperity did not produce arrogance; it produced deep, humble prostration:\n\n«I'malū āla Dāwūda shukrā... wa qalīlun min 'ibādiya ash-shakūr.»\n\n'Act with gratitude, O family of David! Yet few of My servants are truly grateful.'"
+        },
+        {
+          "timecode_display": "02:08 – 03:10",
+          "start_time_sec": 128.46,
+          "end_time_sec": 190.72,
+          "title": "THE TWIN GARDENS OF SABA",
+          "visual": "File: `10_VIDEO/renders/ep23_scene03.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In southern Arabia, the kingdom of Saba built a paradise on earth.",
+            "Their magnificent civil engineers harnessed mountain runoffs behind the Great Dam of Ma'rib, creating lush, fragrant orchards stretching as far as the eye could see:",
+            "«Laqad kāna li-Saba'in fī maskanihim āyah... jannatāni 'an yamīnin wa shimāl... kulū min rizqi rabbikum washkurū lah... baldatun ṭayyibatun wa Rabbun Ghafūr.»",
+            "'There was for the people of Saba in their homeland a sign: two gardens on the right and on the left. [They were told], \"Eat of the provision of your Lord and be grateful to Him. A bountiful land and a Forgiving Lord.\"'",
+            "A woman could walk beneath the canopies with an empty basket on her head, and within minutes, the basket would be filled with ripe fruit that fell on its own.",
+            "They had security, abundance, and fertile soil.",
+            "All Allah asked was a grateful heart."
+          ],
+          "full_text": "In southern Arabia, the kingdom of Saba built a paradise on earth.\n\nTheir magnificent civil engineers harnessed mountain runoffs behind the Great Dam of Ma'rib, creating lush, fragrant orchards stretching as far as the eye could see:\n\n«Laqad kāna li-Saba'in fī maskanihim āyah... jannatāni 'an yamīnin wa shimāl... kulū min rizqi rabbikum washkurū lah... baldatun ṭayyibatun wa Rabbun Ghafūr.»\n\n'There was for the people of Saba in their homeland a sign: two gardens on the right and on the left. [They were told], \"Eat of the provision of your Lord and be grateful to Him. A bountiful land and a Forgiving Lord.\"'\n\nA woman could walk beneath the canopies with an empty basket on her head, and within minutes, the basket would be filled with ripe fruit that fell on its own.\n\nThey had security, abundance, and fertile soil.\n\nAll Allah asked was a grateful heart."
+        },
+        {
+          "timecode_display": "03:10 – 04:15",
+          "start_time_sec": 190.72,
+          "end_time_sec": 255.26,
+          "title": "THE FLOOD OF THE BROKEN DAM",
+          "visual": "File: `10_VIDEO/renders/Rain_falling_on_stone_basin_20260910203041.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "What happens when a civilization grows bored of peace and ungrateful for abundance?",
+            "The people of Saba began to take their wealth for granted. They grew tired of easy journeys and prayed for hardship:",
+            "«Fa-a'raḍū fa-arsalnā 'alayhim sayla al-'arim... wa baddalnāhum bi-jannatayhim jannatayni dhawātay ukulin khamṭin wa athlin wa shay'in min sidrin qalīl.»",
+            "'But they turned away in ingratitude, so We unleashed upon them the flood of the dam, and We replaced their two lush gardens with two gardens of bitter fruit, thorny tamarisk, and sparse lote trees.'",
+            "The mighty earthen walls of the Ma'rib dam cracked. A catastrophic torrent washed away centuries of agriculture in a single afternoon.",
+            "The sweet fruit trees were replaced with bitter brambles.",
+            "Blessings are like wild birds: if you tie them down with gratitude (*Shukr*), they stay. If you neglect them with entitlement, they fly away forever."
+          ],
+          "full_text": "What happens when a civilization grows bored of peace and ungrateful for abundance?\n\nThe people of Saba began to take their wealth for granted. They grew tired of easy journeys and prayed for hardship:\n\n«Fa-a'raḍū fa-arsalnā 'alayhim sayla al-'arim... wa baddalnāhum bi-jannatayhim jannatayni dhawātay ukulin khamṭin wa athlin wa shay'in min sidrin qalīl.»\n\n'But they turned away in ingratitude, so We unleashed upon them the flood of the dam, and We replaced their two lush gardens with two gardens of bitter fruit, thorny tamarisk, and sparse lote trees.'\n\nThe mighty earthen walls of the Ma'rib dam cracked. A catastrophic torrent washed away centuries of agriculture in a single afternoon.\n\nThe sweet fruit trees were replaced with bitter brambles.\n\nBlessings are like wild birds: if you tie them down with gratitude (*Shukr*), they stay. If you neglect them with entitlement, they fly away forever."
+        },
+        {
+          "timecode_display": "04:15 – 05:18",
+          "start_time_sec": 255.26,
+          "end_time_sec": 318.21,
+          "title": "THE GUARANTEED REPLACEMENT",
+          "visual": "File: `10_VIDEO/renders/EP06_SCENE04.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Do not let fear of poverty restrain your generous hand.",
+            "Surah Saba concludes with an eternal financial guarantee from the Owner of the universe:",
+            "«Qul inna rabbī yabsuṭu ar-rizqa liman yashā'u min 'ibādihi wa yaqdiru lah... wa mā anfaqtum min shay'in fa-huwa yukhlifuh... wa Huwa Khayru ar-Rāziqīn.»",
+            "'Say: Indeed, my Lord expands provision for whom He wills of His servants and restricts it. But whatever you spend of anything in His cause — He will replace it. And He is the best of providers.'",
+            "Notice: *Fa-huwa yukhlifuh*. He will replace it. Not 'He might'—He *will*.",
+            "Every dollar you give in charity, every meal shared with the hungry, every ounce of comfort given to an orphan, Allah repays tenfold in peace, health, and barakah.",
+            "You cannot outgive the Creator of the cosmos.",
+            "Come back to the Qur'an.",
+            "Read it. Understand it. Live it."
+          ],
+          "full_text": "Do not let fear of poverty restrain your generous hand.\n\nSurah Saba concludes with an eternal financial guarantee from the Owner of the universe:\n\n«Qul inna rabbī yabsuṭu ar-rizqa liman yashā'u min 'ibādihi wa yaqdiru lah... wa mā anfaqtum min shay'in fa-huwa yukhlifuh... wa Huwa Khayru ar-Rāziqīn.»\n\n'Say: Indeed, my Lord expands provision for whom He wills of His servants and restricts it. But whatever you spend of anything in His cause — He will replace it. And He is the best of providers.'\n\nNotice: *Fa-huwa yukhlifuh*. He will replace it. Not 'He might'—He *will*.\n\nEvery dollar you give in charity, every meal shared with the hungry, every ounce of comfort given to an orphan, Allah repays tenfold in peace, health, and barakah.\n\nYou cannot outgive the Creator of the cosmos.\n\nCome back to the Qur'an.\n\nRead it. Understand it. Live it."
+        }
+      ]
+    },
+    {
+      "episode_number": 35,
+      "season_number": 5,
+      "season_name": "Season 5: Wisdom, Sheba & The Originator",
+      "surah_number": 35,
+      "surah_name": "Fatir",
+      "title": "The Architecture of Creation",
+      "surah_examined": "Surah Fatir",
+      "duration_seconds": 369.37,
+      "duration_display": "6:09",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP35/QURAN-COMEBACK-EP35-FULL-MASTER.mp4",
+      "master_size_mb": 90.2,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP35/QURAN-COMEBACK-EP35-SHORT-001A.mp4",
+      "short_size_mb": 9.7,
+      "audio_url": "11_AUDIO/EP35_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP35_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-035.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:15",
+          "start_time_sec": 0.0,
+          "end_time_sec": 75.09,
+          "title": "THE WINDS OF RESURRECTION",
+          "visual": "File: `10_VIDEO/renders/EP04_SCENE04.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever looked at a barren, cracked field in late summer? The soil is chalky, dry, and brittle. It appears utterly, irreversibly dead.",
+            "Yet Allah draws our attention to an invisible atmospheric miracle occurring every single day:",
+            "«Wa Allāhu alladhī arsala ar-riyāḥa fa-tuthīru saḥāban fa-suqnāhu ilā baladin mayyitin fa-aḥyaynā bihi al-arḍa ba'da mawtihā... kadhālika an-nushūr.»",
+            "'And it is Allah who sends the winds, and they stir the clouds, and We drive them to a dead land and give life thereby to the earth after its lifelessness. Thus is the resurrection.'",
+            "Notice the sequence: invisible pressure differences create the wind. The wind lifts billions of tons of moisture into the atmosphere. The clouds are steered with pinpoint accuracy over parched territory.",
+            "And when the droplets penetrate the dry crust, dormant seeds awaken, shoots pierce the darkness, and the earth bursts into verdant life.",
+            "If Allah can resurrect a dead desert overnight with a single cloudburst, do you believe He cannot breathe life back into your tired, exhausted soul?"
+          ],
+          "full_text": "Have you ever looked at a barren, cracked field in late summer? The soil is chalky, dry, and brittle. It appears utterly, irreversibly dead.\n\nYet Allah draws our attention to an invisible atmospheric miracle occurring every single day:\n\n«Wa Allāhu alladhī arsala ar-riyāḥa fa-tuthīru saḥāban fa-suqnāhu ilā baladin mayyitin fa-aḥyaynā bihi al-arḍa ba'da mawtihā... kadhālika an-nushūr.»\n\n'And it is Allah who sends the winds, and they stir the clouds, and We drive them to a dead land and give life thereby to the earth after its lifelessness. Thus is the resurrection.'\n\nNotice the sequence: invisible pressure differences create the wind. The wind lifts billions of tons of moisture into the atmosphere. The clouds are steered with pinpoint accuracy over parched territory.\n\nAnd when the droplets penetrate the dry crust, dormant seeds awaken, shoots pierce the darkness, and the earth bursts into verdant life.\n\nIf Allah can resurrect a dead desert overnight with a single cloudburst, do you believe He cannot breathe life back into your tired, exhausted soul?"
+        },
+        {
+          "timecode_display": "01:15 – 02:26",
+          "start_time_sec": 75.09,
+          "end_time_sec": 146.95,
+          "title": "THE ASCENT OF PURE SPEECH",
+          "visual": "File: `10_VIDEO/renders/EP04_SCENE03.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In a world where millions chase viral popularity, status, and recognition, Surah Fatir cuts straight to the reality of honor:",
+            "«Man kāna yurīdu al-'izzata fa-lillāhi al-'izzatu jamī'ā... ilayhi yaṣ'adu al-kalimu aṭ-ṭayyibu wa al-'amalu aṣ-ṣāliḥu yarfa'uh.»",
+            "'Whoever desires honor — then to Allah belongs all honor entirely. To Him ascends good speech, and righteous deed raises it.'",
+            "Think about this celestial physics.",
+            "Empty chatter, gossip, and arrogant boasts evaporate into the ether of this lower world. They have no spiritual weight.",
+            "But when you whisper *SubhanAllah*, when you speak truth with kindness, when you utter words of peace and remembrance, those words possess lightness and ascent. They climb beyond the clouds.",
+            "And what gives them the lift to rise to the Divine Presence? Your righteous deeds. Your actions are the wings that carry your prayers upward.",
+            "Do not seek dignity from people who cannot create a fly. Seek dignity from the One to Whom every sincere word ascends."
+          ],
+          "full_text": "In a world where millions chase viral popularity, status, and recognition, Surah Fatir cuts straight to the reality of honor:\n\n«Man kāna yurīdu al-'izzata fa-lillāhi al-'izzatu jamī'ā... ilayhi yaṣ'adu al-kalimu aṭ-ṭayyibu wa al-'amalu aṣ-ṣāliḥu yarfa'uh.»\n\n'Whoever desires honor — then to Allah belongs all honor entirely. To Him ascends good speech, and righteous deed raises it.'\n\nThink about this celestial physics.\n\nEmpty chatter, gossip, and arrogant boasts evaporate into the ether of this lower world. They have no spiritual weight.\n\nBut when you whisper *SubhanAllah*, when you speak truth with kindness, when you utter words of peace and remembrance, those words possess lightness and ascent. They climb beyond the clouds.\n\nAnd what gives them the lift to rise to the Divine Presence? Your righteous deeds. Your actions are the wings that carry your prayers upward.\n\nDo not seek dignity from people who cannot create a fly. Seek dignity from the One to Whom every sincere word ascends."
+        },
+        {
+          "timecode_display": "02:26 – 03:36",
+          "start_time_sec": 146.95,
+          "end_time_sec": 216.26,
+          "title": "THE WISDOM OF CONTRASTING WATERS",
+          "visual": "File: `10_VIDEO/renders/EP09_SCENE02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look at how the Creator distributes sustenance through diversity:",
+            "«Wa mā yastawī al-baḥrāni... hādhā 'adhbun furātun sā'ighun sharābuhu wa hādhā milḥun ujāj... wa min kullin ta'kulūna laḥman ṭariyyan wa tastakhrijūna ḥilyatan talbasūnahā...»",
+            "'And not alike are the two bodies of water. One is fresh and sweet, pleasant to drink, and one is salty and bitter. And from each you eat tender meat and extract ornaments which you wear.'",
+            "One is crystal freshwater that quenches your thirst. The other is bitter brine that would burn your throat if you drank it.",
+            "Yet both are vital. Both carry ships. Both nourish marine ecosystems. From both you harvest fresh fish, and from both you draw out pearls and coral.",
+            "Life is composed of these two contrasting waters: sweet seasons of ease, and salty seasons of hardship.",
+            "Do not resent the salty seasons. They cultivate inner resilience, produce spiritual gems, and make you appreciate the sweet springs of Allah's mercy."
+          ],
+          "full_text": "Look at how the Creator distributes sustenance through diversity:\n\n«Wa mā yastawī al-baḥrāni... hādhā 'adhbun furātun sā'ighun sharābuhu wa hādhā milḥun ujāj... wa min kullin ta'kulūna laḥman ṭariyyan wa tastakhrijūna ḥilyatan talbasūnahā...»\n\n'And not alike are the two bodies of water. One is fresh and sweet, pleasant to drink, and one is salty and bitter. And from each you eat tender meat and extract ornaments which you wear.'\n\nOne is crystal freshwater that quenches your thirst. The other is bitter brine that would burn your throat if you drank it.\n\nYet both are vital. Both carry ships. Both nourish marine ecosystems. From both you harvest fresh fish, and from both you draw out pearls and coral.\n\nLife is composed of these two contrasting waters: sweet seasons of ease, and salty seasons of hardship.\n\nDo not resent the salty seasons. They cultivate inner resilience, produce spiritual gems, and make you appreciate the sweet springs of Allah's mercy."
+        },
+        {
+          "timecode_display": "03:36 – 04:52",
+          "start_time_sec": 216.26,
+          "end_time_sec": 292.14,
+          "title": "THE MULTICOLORED MOUNTAINS & REVERENT HEARTS",
+          "visual": "File: `10_VIDEO/renders/ep22_scene03.mp4`",
+          "soundscape": "Intimate, quiet reflective pause; deep emotional warmth and unhurried meditative stillness.",
+          "paragraphs": [
+            "Walk through the mountain ranges of the earth, and you will see geological wonders that declare infinite deliberate design:",
+            "«A-lam tara anna Allāha anzala min as-samā'i mā'an... wa min al-jibāli judadun bīḍun wa ḥumrun mukhtalifun alwānuhā wa gharābību sūd... innamā yakhshā Allāha min 'ibādihi al-'ulamā'...»",
+            "'Do you not see that Allah sends down water from the sky?... And in the mountains are tracts, white and red of varying shades and intensely black... Only those fear Allah, from among His servants, who have knowledge.'",
+            "Granite, quartz, volcanic basalt, crimson shale — layered over millions of years with breathtaking symmetry.",
+            "And right after describing this natural geology, the Qur'an gives a profound psychological principle:",
+            "True awe of Allah — *Khashyah* — is not born of ignorant superstition. It is born of knowledge and observation.",
+            "The more deeply an astronomer looks into galaxies, the more an anatomist studies the human eye, the more a botanist marvels at cellular respiration, the more their knees tremble before the majesty of the Originator."
+          ],
+          "full_text": "Walk through the mountain ranges of the earth, and you will see geological wonders that declare infinite deliberate design:\n\n«A-lam tara anna Allāha anzala min as-samā'i mā'an... wa min al-jibāli judadun bīḍun wa ḥumrun mukhtalifun alwānuhā wa gharābību sūd... innamā yakhshā Allāha min 'ibādihi al-'ulamā'...»\n\n'Do you not see that Allah sends down water from the sky?... And in the mountains are tracts, white and red of varying shades and intensely black... Only those fear Allah, from among His servants, who have knowledge.'\n\nGranite, quartz, volcanic basalt, crimson shale — layered over millions of years with breathtaking symmetry.\n\nAnd right after describing this natural geology, the Qur'an gives a profound psychological principle:\n\nTrue awe of Allah — *Khashyah* — is not born of ignorant superstition. It is born of knowledge and observation.\n\nThe more deeply an astronomer looks into galaxies, the more an anatomist studies the human eye, the more a botanist marvels at cellular respiration, the more their knees tremble before the majesty of the Originator."
+        },
+        {
+          "timecode_display": "04:52 – 06:09",
+          "start_time_sec": 292.14,
+          "end_time_sec": 369.38,
+          "title": "THE FINAL ABODE WHERE FATIGUE CEASES",
+          "visual": "File: `10_VIDEO/renders/EP07_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Every human being in this world carries exhaustion. Physical fatigue, emotional grief, mental burnout.",
+            "This world was never designed to be the place of final rest. It is a corridor of trials.",
+            "Listen to the greeting of the believers when they step through the gates of the eternal garden:",
+            "«Wa qālū al-ḥamdu lillāhi alladhī adh-haba 'annā al-ḥazan... inna Rabbanā la-Ghafūrun Shakūr... alladhī aḥallanā dāra al-muqāmati min faḍlihi... lā yamassunā fīhā naṣabun wa lā yamassunā fīhā lughūb.»",
+            "'And they will say: \"Praise to Allah, who has removed from us all sorrow. Indeed, our Lord is Forgiving and Appreciative — He who has settled us in the home of duration out of His bounty. There touches us not therein any fatigue, nor touches us therein any weariness.\"'",
+            "Notice the two words: *Naṣab* — physical exhaustion of the body. And *Lughūb* — mental and spiritual weariness of the mind.",
+            "Both will be extinguished forever.",
+            "Until that day comes, endure with patience, let your tongue rise in praise, and return to the Qur'an.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "Every human being in this world carries exhaustion. Physical fatigue, emotional grief, mental burnout.\n\nThis world was never designed to be the place of final rest. It is a corridor of trials.\n\nListen to the greeting of the believers when they step through the gates of the eternal garden:\n\n«Wa qālū al-ḥamdu lillāhi alladhī adh-haba 'annā al-ḥazan... inna Rabbanā la-Ghafūrun Shakūr... alladhī aḥallanā dāra al-muqāmati min faḍlihi... lā yamassunā fīhā naṣabun wa lā yamassunā fīhā lughūb.»\n\n'And they will say: \"Praise to Allah, who has removed from us all sorrow. Indeed, our Lord is Forgiving and Appreciative — He who has settled us in the home of duration out of His bounty. There touches us not therein any fatigue, nor touches us therein any weariness.\"'\n\nNotice the two words: *Naṣab* — physical exhaustion of the body. And *Lughūb* — mental and spiritual weariness of the mind.\n\nBoth will be extinguished forever.\n\nUntil that day comes, endure with patience, let your tongue rise in praise, and return to the Qur'an.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 36,
+      "season_number": 6,
+      "season_name": "Season 6: Resurrection Pulse & Divine Grace",
+      "surah_number": 36,
+      "surah_name": "Ya-Sin",
+      "title": "The Pulse of Resurrection",
+      "surah_examined": "Surah Ya-Sin",
+      "duration_seconds": 289.46,
+      "duration_display": "4:49",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP36/QURAN-COMEBACK-EP36-FULL-MASTER.mp4",
+      "master_size_mb": 84.4,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP36/QURAN-COMEBACK-EP36-SHORT-001A.mp4",
+      "short_size_mb": 17.0,
+      "audio_url": "11_AUDIO/EP36_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP36_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-036.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 00:57",
+          "start_time_sec": 0.0,
+          "end_time_sec": 57.24,
+          "title": "THE REVIVAL OF DEAD LAND",
+          "visual": "File: `10_VIDEO/renders/EP06_SCENE01.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever wondered why Allah calls the physical earth to witness our resurrection? Every winter, billions of acres of soil lie lifeless, frozen, and completely barren.",
+            "Yet Allah points to it as an undeniable, recurring demonstration:",
+            "«Wa āyatun lahumu al-arḍu al-maytatu aḥyaynāhā wa akhrajnā minhā ḥabban fa-minhu ya'kulūn.»",
+            "'And a sign for them is the dead earth. We have given it life and brought forth from it grain, and from it they eat.'",
+            "From cold, dead dust emerges wheat, barley, sweet grapes, and golden dates.",
+            "The Creator who transforms lifeless dirt into nourishing bread every harvest season will have no difficulty assembling your bones when the Trumpet sounds.",
+            "Your resurrection is not an improbable fantasy; it is an annual reality written upon the soil."
+          ],
+          "full_text": "Have you ever wondered why Allah calls the physical earth to witness our resurrection? Every winter, billions of acres of soil lie lifeless, frozen, and completely barren.\n\nYet Allah points to it as an undeniable, recurring demonstration:\n\n«Wa āyatun lahumu al-arḍu al-maytatu aḥyaynāhā wa akhrajnā minhā ḥabban fa-minhu ya'kulūn.»\n\n'And a sign for them is the dead earth. We have given it life and brought forth from it grain, and from it they eat.'\n\nFrom cold, dead dust emerges wheat, barley, sweet grapes, and golden dates.\n\nThe Creator who transforms lifeless dirt into nourishing bread every harvest season will have no difficulty assembling your bones when the Trumpet sounds.\n\nYour resurrection is not an improbable fantasy; it is an annual reality written upon the soil."
+        },
+        {
+          "timecode_display": "00:57 – 01:51",
+          "start_time_sec": 57.24,
+          "end_time_sec": 111.48,
+          "title": "THE SYMMETRY OF CREATED PAIRS",
+          "visual": "File: `10_VIDEO/renders/ep23_scene04.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look closely into nature, and you will find an astonishing mathematical harmony:",
+            "«Subḥāna alladhī khalaqa al-azwāja kullahā mimmā tunbitu al-arḍu wa min anfusihim wa mimmā lā ya'lamūn.»",
+            "'Exalted is He who created all pairs — from what the earth grows and from themselves and from that which they do not know.'",
+            "Positive and negative charges. DNA double helixes. Male and female botanic species. Matter and antimatter.",
+            "Everything in the universe is created in pairs, needing its counterpart to function.",
+            "Everything, that is, except the Creator Himself. Allah is *Al-Ahad* — the One, Unique, and Absolute.",
+            "In recognizing that everything created is incomplete and paired, our hearts realize that only Allah is Self-Sufficient."
+          ],
+          "full_text": "Look closely into nature, and you will find an astonishing mathematical harmony:\n\n«Subḥāna alladhī khalaqa al-azwāja kullahā mimmā tunbitu al-arḍu wa min anfusihim wa mimmā lā ya'lamūn.»\n\n'Exalted is He who created all pairs — from what the earth grows and from themselves and from that which they do not know.'\n\nPositive and negative charges. DNA double helixes. Male and female botanic species. Matter and antimatter.\n\nEverything in the universe is created in pairs, needing its counterpart to function.\n\nEverything, that is, except the Creator Himself. Allah is *Al-Ahad* — the One, Unique, and Absolute.\n\nIn recognizing that everything created is incomplete and paired, our hearts realize that only Allah is Self-Sufficient."
+        },
+        {
+          "timecode_display": "01:51 – 02:49",
+          "start_time_sec": 111.48,
+          "end_time_sec": 169.9,
+          "title": "THE APPOINTED SOLAR COURSE",
+          "visual": "File: `10_VIDEO/renders/EP09_SCENE01.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Lift your eyes beyond the earth to the clockwork of the cosmos:",
+            "«Wash-shamsu tajrī li-mustaqarrin lahā... dhālika taqdīru al-'Azīzi al-'Alīm.»",
+            "'And the sun runs on course toward its stopping point. That is the determination of the Exalted in Might, the Knowing.'",
+            "The ancient world thought the sun was stationary, or that it was a capricious deity wandering across the sky.",
+            "The Qur'an announced fourteen centuries ago that the sun is traveling — *tajrī* — racing at nearly five hundred thousand miles per hour through the Milky Way toward its calculated destination.",
+            "Not a single second out of sync. Not a millimeter off course.",
+            "If the Almighty regulates the flight of a star a million times larger than Earth with such flawless precision, will He abandon the events of your life to random chaos?"
+          ],
+          "full_text": "Lift your eyes beyond the earth to the clockwork of the cosmos:\n\n«Wash-shamsu tajrī li-mustaqarrin lahā... dhālika taqdīru al-'Azīzi al-'Alīm.»\n\n'And the sun runs on course toward its stopping point. That is the determination of the Exalted in Might, the Knowing.'\n\nThe ancient world thought the sun was stationary, or that it was a capricious deity wandering across the sky.\n\nThe Qur'an announced fourteen centuries ago that the sun is traveling — *tajrī* — racing at nearly five hundred thousand miles per hour through the Milky Way toward its calculated destination.\n\nNot a single second out of sync. Not a millimeter off course.\n\nIf the Almighty regulates the flight of a star a million times larger than Earth with such flawless precision, will He abandon the events of your life to random chaos?"
+        },
+        {
+          "timecode_display": "02:49 – 03:43",
+          "start_time_sec": 169.9,
+          "end_time_sec": 223.41,
+          "title": "THE SHIPS OF HUMAN CONTINUITY",
+          "visual": "File: `10_VIDEO/renders/ep22_scene01.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Reflect on how civilization survived the ancient deluges of history:",
+            "«Wa āyatun lahum annā ḥamalnā dhurriyyatahum fī al-fulki al-mashḥūn... wa khalaqnā lahum min mithlihi mā yarkabūn.»",
+            "'And a sign for them is that We carried their forefathers in the laden ship... and We created for them from the like of it that which they ride.'",
+            "When water covered the highest peaks, Allah preserved the human race inside an ark made of rough timber and nails.",
+            "And today, gigantic iron vessels float across the oceans defying gravity, solely because Allah placed physical laws of buoyancy in the water.",
+            "Whenever you travel, whenever you embark on a journey across land, sea, or air, remember that your safety is sustained entirely by His mercy."
+          ],
+          "full_text": "Reflect on how civilization survived the ancient deluges of history:\n\n«Wa āyatun lahum annā ḥamalnā dhurriyyatahum fī al-fulki al-mashḥūn... wa khalaqnā lahum min mithlihi mā yarkabūn.»\n\n'And a sign for them is that We carried their forefathers in the laden ship... and We created for them from the like of it that which they ride.'\n\nWhen water covered the highest peaks, Allah preserved the human race inside an ark made of rough timber and nails.\n\nAnd today, gigantic iron vessels float across the oceans defying gravity, solely because Allah placed physical laws of buoyancy in the water.\n\nWhenever you travel, whenever you embark on a journey across land, sea, or air, remember that your safety is sustained entirely by His mercy."
+        },
+        {
+          "timecode_display": "03:43 – 04:49",
+          "start_time_sec": 223.41,
+          "end_time_sec": 289.47,
+          "title": "THE SOVEREIGN DECREE OF KUN",
+          "visual": "File: `10_VIDEO/renders/ep21_scene05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "When human beings face monumental difficulties, they exhaust energy, money, and time trying to manufacture solutions.",
+            "Surah Ya-Sin reminds us of the ease with which the Lord of the worlds governs reality:",
+            "«Innamā amruhū idhā arāda shay'an an yaqūla lahū Kun fa-yakūn... Fa-subḥāna alladhī bi-yadihi malakūtu kulli shay'in wa ilayhi turja'ūn.»",
+            "'His command is only when He intends a thing that He says to it, \"Be,\" and it is. So exalted is He in whose hand is the realm of all things, and to Him you will be returned.'",
+            "Between non-existence and existence is a single word: *Kun*.",
+            "When you feel that your illness is incurable, your grief is unmanageable, or your debts are insurmountable, remember *Kun*.",
+            "For the Creator of the heavens and earth, turning your life around requires no effort at all.",
+            "Turn your face to Him. Trust His decree. And return to the Qur'an.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "When human beings face monumental difficulties, they exhaust energy, money, and time trying to manufacture solutions.\n\nSurah Ya-Sin reminds us of the ease with which the Lord of the worlds governs reality:\n\n«Innamā amruhū idhā arāda shay'an an yaqūla lahū Kun fa-yakūn... Fa-subḥāna alladhī bi-yadihi malakūtu kulli shay'in wa ilayhi turja'ūn.»\n\n'His command is only when He intends a thing that He says to it, \"Be,\" and it is. So exalted is He in whose hand is the realm of all things, and to Him you will be returned.'\n\nBetween non-existence and existence is a single word: *Kun*.\n\nWhen you feel that your illness is incurable, your grief is unmanageable, or your debts are insurmountable, remember *Kun*.\n\nFor the Creator of the heavens and earth, turning your life around requires no effort at all.\n\nTurn your face to Him. Trust His decree. And return to the Qur'an.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 37,
+      "season_number": 6,
+      "season_name": "Season 6: Resurrection Pulse & Divine Grace",
+      "surah_number": 37,
+      "surah_name": "As-Saffat",
+      "title": "Those Ranked in Rows",
+      "surah_examined": "Surah As-Saffat",
+      "duration_seconds": 332.92,
+      "duration_display": "5:32",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP37/QURAN-COMEBACK-EP37-FULL-MASTER.mp4",
+      "master_size_mb": 69.9,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP37/QURAN-COMEBACK-EP37-SHORT-001A.mp4",
+      "short_size_mb": 8.5,
+      "audio_url": "11_AUDIO/EP37_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP37_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-037.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:03",
+          "start_time_sec": 0.0,
+          "end_time_sec": 63.17,
+          "title": "THE COSMIC RANKS OF DISCIPLINE",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In a world of scattered thoughts, endless distractions, and chaotic desires, how does the cosmos worship its Lord?",
+            "Surah As-Saffat opens with an oath of staggering majesty:",
+            "«Waṣ-ṣāffāti ṣaffā... Faz-zājirāti zajrā... Fat-tāliyāti dhikrā.»",
+            "'By those angels lined up in ranks, and those who drive the clouds, and those who recite the message.'",
+            "The great companions described the angels standing before Allah without the slightest gap, without ego, and without hesitation.",
+            "Their entire existence is order, purpose, and focused adoration.",
+            "When we stand for our daily prayers, we are invited into that very same angelic symmetry: shoulder to shoulder, feet aligned, turning our hearts away from the world toward the One who created it.",
+            "Spiritual power begins with discipline. When your outer posture aligns with reverence, your inner soul finds stillness."
+          ],
+          "full_text": "In a world of scattered thoughts, endless distractions, and chaotic desires, how does the cosmos worship its Lord?\n\nSurah As-Saffat opens with an oath of staggering majesty:\n\n«Waṣ-ṣāffāti ṣaffā... Faz-zājirāti zajrā... Fat-tāliyāti dhikrā.»\n\n'By those angels lined up in ranks, and those who drive the clouds, and those who recite the message.'\n\nThe great companions described the angels standing before Allah without the slightest gap, without ego, and without hesitation.\n\nTheir entire existence is order, purpose, and focused adoration.\n\nWhen we stand for our daily prayers, we are invited into that very same angelic symmetry: shoulder to shoulder, feet aligned, turning our hearts away from the world toward the One who created it.\n\nSpiritual power begins with discipline. When your outer posture aligns with reverence, your inner soul finds stillness."
+        },
+        {
+          "timecode_display": "01:03 – 02:03",
+          "start_time_sec": 63.17,
+          "end_time_sec": 123.28,
+          "title": "THE CELESTIAL ADORNMENT OF STARS",
+          "visual": "File: `10_VIDEO/renders/Ep21_scene01.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look upward on a clear desert night. What appears to our eyes as delicate jewels is in reality a cosmic fortress:",
+            "«Innā zayyannā as-samā'a ad-dunyā bi-zīnatin al-kawākib... Wa ḥifẓan min kulli shayṭānin mārid.»",
+            "'Indeed, We have adorned the nearest heaven with an adornment of stars, and as protection against every rebellious devil.'",
+            "Allah did not merely construct a functional universe; He made it breathtakingly beautiful.",
+            "The stars serve two profound purposes: they beautify the ceiling of our earthly home, and they guard the sacred heavens against spiritual intrusion.",
+            "Beauty and protection, grace and strength, design and defense — woven together into every corner of the sky.",
+            "If the Almighty guards the celestial horizons against unseen corruption, will He not protect the sincere heart that seeks His refuge?"
+          ],
+          "full_text": "Look upward on a clear desert night. What appears to our eyes as delicate jewels is in reality a cosmic fortress:\n\n«Innā zayyannā as-samā'a ad-dunyā bi-zīnatin al-kawākib... Wa ḥifẓan min kulli shayṭānin mārid.»\n\n'Indeed, We have adorned the nearest heaven with an adornment of stars, and as protection against every rebellious devil.'\n\nAllah did not merely construct a functional universe; He made it breathtakingly beautiful.\n\nThe stars serve two profound purposes: they beautify the ceiling of our earthly home, and they guard the sacred heavens against spiritual intrusion.\n\nBeauty and protection, grace and strength, design and defense — woven together into every corner of the sky.\n\nIf the Almighty guards the celestial horizons against unseen corruption, will He not protect the sincere heart that seeks His refuge?"
+        },
+        {
+          "timecode_display": "02:03 – 03:16",
+          "start_time_sec": 123.28,
+          "end_time_sec": 196.08,
+          "title": "THE SUMMIT OF SURRENDER",
+          "visual": "File: `10_VIDEO/renders/Mountain_pathway_winding_upward_…_202609080942.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "At the heart of Surah As-Saffat stands the most demanding test of love in human history:",
+            "Ibrahim, an aged father who had prayed decades for a child, is shown in a vision that he must sacrifice his beloved son.",
+            "Notice the gentle nobility of the dialogue:",
+            "«Qāla yā bunayya innī arā fī al-manāmi annī adhbaḥuka fānẓur mādhā tarā... Qāla yā abati if'al mā tu'maru satajidunī in shā'a Allāhu mina aṣ-ṣābirīn.»",
+            "'He said, \"O my son, indeed I have seen in a dream that I must sacrifice you, so look what you think.\" He said, \"O my father, do as you are commanded. You will find me, if Allah wills, of the steadfast.\"'",
+            "Neither rebellion nor panic. Both father and son surrendered completely to the decree of their Lord.",
+            "And when their foreheads touched the ground in submission, the command was lifted, a magnificent ransom was provided, and their legacy was immortalized forever.",
+            "True faith does not demand that you understand every hardship; it demands that you trust the One who guided you through it."
+          ],
+          "full_text": "At the heart of Surah As-Saffat stands the most demanding test of love in human history:\n\nIbrahim, an aged father who had prayed decades for a child, is shown in a vision that he must sacrifice his beloved son.\n\nNotice the gentle nobility of the dialogue:\n\n«Qāla yā bunayya innī arā fī al-manāmi annī adhbaḥuka fānẓur mādhā tarā... Qāla yā abati if'al mā tu'maru satajidunī in shā'a Allāhu mina aṣ-ṣābirīn.»\n\n'He said, \"O my son, indeed I have seen in a dream that I must sacrifice you, so look what you think.\" He said, \"O my father, do as you are commanded. You will find me, if Allah wills, of the steadfast.\"'\n\nNeither rebellion nor panic. Both father and son surrendered completely to the decree of their Lord.\n\nAnd when their foreheads touched the ground in submission, the command was lifted, a magnificent ransom was provided, and their legacy was immortalized forever.\n\nTrue faith does not demand that you understand every hardship; it demands that you trust the One who guided you through it."
+        },
+        {
+          "timecode_display": "03:16 – 04:27",
+          "start_time_sec": 196.08,
+          "end_time_sec": 267.68,
+          "title": "THE RESCUE IN THE DARK SEA",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE-04.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Consider the solitary prophet swallowed by the depths:",
+            "Yunus, trapped in the three layers of darkness — the dark of night, the dark of the sea, and the dark of the belly of the whale.",
+            "What opened the impossible door of his rescue?",
+            "«Fa-lawlā annahū kāna mina al-musabbiḥīn... La-labitha fī baṭnihī ilā yawmi yub'athūn.»",
+            "'And had he not been of those who glorify Allah, he would have remained inside its belly until the Day they are resurrected.'",
+            "Notice that crucial verse: it was not merely the prayer he made inside the whale; it was the habit of remembrance he had built during days of ease.",
+            "His reservoir of sincere glorification in light rescued him when the darkness fell.",
+            "Allah commanded the whale to cast him gently onto the bare shore, and caused a sheltering gourd plant to grow over his weakened body.",
+            "Build your remembrance of Allah today, in your seasons of health and comfort, so that when life plunges you into unforeseen depths, your soul knows the way home."
+          ],
+          "full_text": "Consider the solitary prophet swallowed by the depths:\n\nYunus, trapped in the three layers of darkness — the dark of night, the dark of the sea, and the dark of the belly of the whale.\n\nWhat opened the impossible door of his rescue?\n\n«Fa-lawlā annahū kāna mina al-musabbiḥīn... La-labitha fī baṭnihī ilā yawmi yub'athūn.»\n\n'And had he not been of those who glorify Allah, he would have remained inside its belly until the Day they are resurrected.'\n\nNotice that crucial verse: it was not merely the prayer he made inside the whale; it was the habit of remembrance he had built during days of ease.\n\nHis reservoir of sincere glorification in light rescued him when the darkness fell.\n\nAllah commanded the whale to cast him gently onto the bare shore, and caused a sheltering gourd plant to grow over his weakened body.\n\nBuild your remembrance of Allah today, in your seasons of health and comfort, so that when life plunges you into unforeseen depths, your soul knows the way home."
+        },
+        {
+          "timecode_display": "04:27 – 05:32",
+          "start_time_sec": 267.68,
+          "end_time_sec": 332.92,
+          "title": "THE SOVEREIGN CLOSING DOXOLOGY",
+          "visual": "File: `10_VIDEO/renders/EP04_SCENE02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Surah As-Saffat concludes with three verses that the Prophet, peace be upon him, taught us to recite at the end of every gathering:",
+            "«Subḥāna Rabbika Rabbi al-'Izzati 'ammā yaṣifūn... Wa salāmun 'alā al-mursalīn... Wal-ḥamdu lillāhi Rabbi al-'ālamīn.»",
+            "'Exalted is your Lord, the Lord of Might, above what they describe. And peace be upon the messengers. And praise to Allah, Lord of the worlds.'",
+            "Human beings speak carelessly, attributing flaws, limitations, and falsehoods to their Creator.",
+            "These verses clear away all human distortion: Allah is far above any defect that minds can invent.",
+            "Peace envelopes all the noble messengers who faithfully transmitted the truth.",
+            "And all ultimate gratitude belongs eternally to the Cherisher of all creation.",
+            "Anchor your soul in that reality. Cleanse your tongue with His praise. And return to the Qur'an.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "Surah As-Saffat concludes with three verses that the Prophet, peace be upon him, taught us to recite at the end of every gathering:\n\n«Subḥāna Rabbika Rabbi al-'Izzati 'ammā yaṣifūn... Wa salāmun 'alā al-mursalīn... Wal-ḥamdu lillāhi Rabbi al-'ālamīn.»\n\n'Exalted is your Lord, the Lord of Might, above what they describe. And peace be upon the messengers. And praise to Allah, Lord of the worlds.'\n\nHuman beings speak carelessly, attributing flaws, limitations, and falsehoods to their Creator.\n\nThese verses clear away all human distortion: Allah is far above any defect that minds can invent.\n\nPeace envelopes all the noble messengers who faithfully transmitted the truth.\n\nAnd all ultimate gratitude belongs eternally to the Cherisher of all creation.\n\nAnchor your soul in that reality. Cleanse your tongue with His praise. And return to the Qur'an.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 38,
+      "season_number": 6,
+      "season_name": "Season 6: Resurrection Pulse & Divine Grace",
+      "surah_number": 38,
+      "surah_name": "Sad",
+      "title": "The Art of Returning",
+      "surah_examined": "Surah Sad",
+      "duration_seconds": 311.02,
+      "duration_display": "5:11",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP38/QURAN-COMEBACK-EP38-FULL-MASTER.mp4",
+      "master_size_mb": 68.3,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP38/QURAN-COMEBACK-EP38-SHORT-001A.mp4",
+      "short_size_mb": 16.7,
+      "audio_url": "11_AUDIO/EP38_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP38_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-038.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:07",
+          "start_time_sec": 0.0,
+          "end_time_sec": 67.48,
+          "title": "THE MOUNTAIN CHOIRS OF DAWUD",
+          "visual": "File: `10_VIDEO/renders/Birds_gliding_over_waterfall_20260910203353.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "What is true strength? In the language of the world, strength is physical force, conquest, and unbending pride.",
+            "In the language of the Qur'an, Allah describes Prophet Dawud as *Dhal-Ayd* — a man of immense strength — and immediately reveals the secret of that power:",
+            "«Innā sakhkharnā al-jibāla ma'ahū yusabbiḥna bil-'ashiyyi wal-ishrāq... Waṭ-ṭayra maḥshūrah... Kullun lahū awwāb.»",
+            "'Indeed, We subjected the mountains to praise with him at evening and sunrise. And the birds were gathered; all to Him were ever returning.'",
+            "When Dawud sang the praises of his Creator, the silent mountains resonated alongside his voice, and the birds of the air suspended their flight to join the chorus.",
+            "Yet his crowning quality was that he was *Awwab* — a heart that perpetually returns in repentance.",
+            "True strength is not measured by how hard you become. It is measured by how quickly your heart softens and turns back to Allah whenever you stumble."
+          ],
+          "full_text": "What is true strength? In the language of the world, strength is physical force, conquest, and unbending pride.\n\nIn the language of the Qur'an, Allah describes Prophet Dawud as *Dhal-Ayd* — a man of immense strength — and immediately reveals the secret of that power:\n\n«Innā sakhkharnā al-jibāla ma'ahū yusabbiḥna bil-'ashiyyi wal-ishrāq... Waṭ-ṭayra maḥshūrah... Kullun lahū awwāb.»\n\n'Indeed, We subjected the mountains to praise with him at evening and sunrise. And the birds were gathered; all to Him were ever returning.'\n\nWhen Dawud sang the praises of his Creator, the silent mountains resonated alongside his voice, and the birds of the air suspended their flight to join the chorus.\n\nYet his crowning quality was that he was *Awwab* — a heart that perpetually returns in repentance.\n\nTrue strength is not measured by how hard you become. It is measured by how quickly your heart softens and turns back to Allah whenever you stumble."
+        },
+        {
+          "timecode_display": "01:07 – 02:16",
+          "start_time_sec": 67.48,
+          "end_time_sec": 136.53,
+          "title": "THE SUNSET INSPECTION OF NOBLE STEEDS",
+          "visual": "File: `10_VIDEO/renders/EP07_SCENE03.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Consider Dawud's son, Prophet Sulayman, a king gifted with unmatched dominion.",
+            "At dusk, the finest thoroughbred horses were paraded before him:",
+            "«Idh 'uriḍa 'alayhi bil-'ashiyyi aṣ-ṣāfinātu al-jiyād... Fa-qāla innī aḥbabtu ḥubba al-khayri 'an dhikri Rabbī ḥattā tawārat bil-ḥijāb.»",
+            "'When there were exhibited before him in the afternoon noble steeds, he said, \"Indeed, I gave love to good things for the remembrance of my Lord,\" until they disappeared behind the veil of distance.'",
+            "Sulayman loved these majestic creatures not for vanity or status, but as instruments for the remembrance and cause of his Lord.",
+            "Whatever blessings fill your hands — your vehicle, your home, your career, your finances — ask yourself:",
+            "Are they stepping stones that deepen your gratitude, or are they golden chains that distract you until the sun of your life sets?",
+            "A heart of wisdom loves the blessing only because it reflects the Generosity of the Giver."
+          ],
+          "full_text": "Consider Dawud's son, Prophet Sulayman, a king gifted with unmatched dominion.\n\nAt dusk, the finest thoroughbred horses were paraded before him:\n\n«Idh 'uriḍa 'alayhi bil-'ashiyyi aṣ-ṣāfinātu al-jiyād... Fa-qāla innī aḥbabtu ḥubba al-khayri 'an dhikri Rabbī ḥattā tawārat bil-ḥijāb.»\n\n'When there were exhibited before him in the afternoon noble steeds, he said, \"Indeed, I gave love to good things for the remembrance of my Lord,\" until they disappeared behind the veil of distance.'\n\nSulayman loved these majestic creatures not for vanity or status, but as instruments for the remembrance and cause of his Lord.\n\nWhatever blessings fill your hands — your vehicle, your home, your career, your finances — ask yourself:\n\nAre they stepping stones that deepen your gratitude, or are they golden chains that distract you until the sun of your life sets?\n\nA heart of wisdom loves the blessing only because it reflects the Generosity of the Giver."
+        },
+        {
+          "timecode_display": "02:16 – 03:15",
+          "start_time_sec": 136.53,
+          "end_time_sec": 195.65,
+          "title": "THE HEALING SPRING OF AYYUB",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "And when life strips away health, wealth, and family, look at Prophet Ayyub.",
+            "After years of relentless physical torment, his tongue never complained against his Lord. He simply whispered: *'Adversity has touched me, and You are the Most Merciful.'*",
+            "And then came the divine relief:",
+            "«Urkuḍ bi-rijlika... Hādhā mughtasalun bāridun wa sharāb.»",
+            "'Strike the ground with your foot; this is a spring for a cool bath and a drink.'",
+            "From the very soil beneath his aching feet, Allah caused a cool, miraculous spring to burst forth, healing him from the inside out and restoring his family twofold.",
+            "When you feel crushed by grief or illness, do not surrender to despair.",
+            "The One who commanded a healing river to gush from barren rock can cause relief to blossom in your life from places you never imagined."
+          ],
+          "full_text": "And when life strips away health, wealth, and family, look at Prophet Ayyub.\n\nAfter years of relentless physical torment, his tongue never complained against his Lord. He simply whispered: *'Adversity has touched me, and You are the Most Merciful.'*\n\nAnd then came the divine relief:\n\n«Urkuḍ bi-rijlika... Hādhā mughtasalun bāridun wa sharāb.»\n\n'Strike the ground with your foot; this is a spring for a cool bath and a drink.'\n\nFrom the very soil beneath his aching feet, Allah caused a cool, miraculous spring to burst forth, healing him from the inside out and restoring his family twofold.\n\nWhen you feel crushed by grief or illness, do not surrender to despair.\n\nThe One who commanded a healing river to gush from barren rock can cause relief to blossom in your life from places you never imagined."
+        },
+        {
+          "timecode_display": "03:15 – 04:21",
+          "start_time_sec": 195.65,
+          "end_time_sec": 261.51,
+          "title": "THE CLAY AND THE DIVINE BREATH",
+          "visual": "File: `10_VIDEO/renders/ep22_scene05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Where did our journey begin? Surah Sad takes us back to the dawn of consciousness:",
+            "«Idh qāla Rabbuka lil-malā'ikati innī khāliqun basharan min ṭīn... Fa-idhā sawwaytuhū wa nafakhtu fīhi min rūḥī fa-qa'ū lahū sājidīn.»",
+            "'When your Lord said to the angels, \"Indeed, I am going to create a human being from clay. So when I have proportioned him and breathed into him of My soul, then fall down to him in prostration.\"'",
+            "We are a union of humble earth and divine spirit.",
+            "Our physical body comes from clay, returning inevitably to dust. But our soul is elevated by the breath of life given by the Creator.",
+            "When Iblis looked at Adam, he saw only the mud, arrogantly declaring: *'I am better than him.'*",
+            "Arrogance looks at outward form; humility recognizes the divine breath within.",
+            "Whenever feelings of pride or superiority surface in your heart, remember: you are dust given life solely by His mercy."
+          ],
+          "full_text": "Where did our journey begin? Surah Sad takes us back to the dawn of consciousness:\n\n«Idh qāla Rabbuka lil-malā'ikati innī khāliqun basharan min ṭīn... Fa-idhā sawwaytuhū wa nafakhtu fīhi min rūḥī fa-qa'ū lahū sājidīn.»\n\n'When your Lord said to the angels, \"Indeed, I am going to create a human being from clay. So when I have proportioned him and breathed into him of My soul, then fall down to him in prostration.\"'\n\nWe are a union of humble earth and divine spirit.\n\nOur physical body comes from clay, returning inevitably to dust. But our soul is elevated by the breath of life given by the Creator.\n\nWhen Iblis looked at Adam, he saw only the mud, arrogantly declaring: *'I am better than him.'*\n\nArrogance looks at outward form; humility recognizes the divine breath within.\n\nWhenever feelings of pride or superiority surface in your heart, remember: you are dust given life solely by His mercy."
+        },
+        {
+          "timecode_display": "04:21 – 05:11",
+          "start_time_sec": 261.51,
+          "end_time_sec": 311.02,
+          "title": "THE UNIVERSAL REMINDER",
+          "visual": "File: `10_VIDEO/renders/Open_Qur'an_on_desk_202609080935.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Surah Sad concludes with two verses that echo across all eras:",
+            "«In huwa illā dhikrun lil-'ālamīn... Wa la-ta'lamunna naba'ahū ba'da ḥīn.»",
+            "'It is not but a reminder to the worlds. And you will surely know its information after a time.'",
+            "The Qur'an is not an ancient cultural artifact; it is an active, timeless reminder for every human soul.",
+            "Whether in the palace of Sulayman, on the mountaintop of Dawud, or in the sickbed of Ayyub, the lesson remains unchanged:",
+            "Those who humble themselves and return to Allah are never forgotten.",
+            "Open its pages today. Let its verses soften your heart. And return to the Qur'an.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "Surah Sad concludes with two verses that echo across all eras:\n\n«In huwa illā dhikrun lil-'ālamīn... Wa la-ta'lamunna naba'ahū ba'da ḥīn.»\n\n'It is not but a reminder to the worlds. And you will surely know its information after a time.'\n\nThe Qur'an is not an ancient cultural artifact; it is an active, timeless reminder for every human soul.\n\nWhether in the palace of Sulayman, on the mountaintop of Dawud, or in the sickbed of Ayyub, the lesson remains unchanged:\n\nThose who humble themselves and return to Allah are never forgotten.\n\nOpen its pages today. Let its verses soften your heart. And return to the Qur'an.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 39,
+      "season_number": 6,
+      "season_name": "Season 6: Resurrection Pulse & Divine Grace",
+      "surah_number": 39,
+      "surah_name": "Az-Zumar",
+      "title": "The Thrill of Divine Hope",
+      "surah_examined": "Surah Az-Zumar",
+      "duration_seconds": 361.54,
+      "duration_display": "6:01",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP39/QURAN-COMEBACK-EP39-FULL-MASTER.mp4",
+      "master_size_mb": 80.9,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP39/QURAN-COMEBACK-EP39-SHORT-001A.mp4",
+      "short_size_mb": 13.4,
+      "audio_url": "11_AUDIO/EP39_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP39_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-039.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:14",
+          "start_time_sec": 0.0,
+          "end_time_sec": 74.98,
+          "title": "THE SPHERICAL WINDING OF TIME",
+          "visual": "File: `10_VIDEO/renders/EP05_SCENE04.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Have you ever contemplated the verb the Qur'an chooses to describe the planetary alternation of night and day?",
+            "Fourteen centuries ago, when human cultures imagined the earth as flat or carried upon mythical beasts, Surah Az-Zumar made a stunning cosmological statement:",
+            "«Yukawwiru al-layla 'alā an-nahāri wa yukawwiru an-nahāra 'alā al-layl... Wa sakhkhara ash-shamsa wal-qamar... Kullun yajrī li-ajalin musammā.»",
+            "'He wraps the night over the day and wraps the day over the night, and has subjected the sun and the moon, each running for a specified term.'",
+            "The Arabic verb *Yukawwiru* is derived from *Takweer* — the winding of a turban around a spherical head.",
+            "It is a description of continuous, seamless, spherical wrapping. As the earth rotates, darkness coils smoothly over sunlight, and sunlight coils over darkness, with perpetual mathematical precision.",
+            "The Lord who orchestrates the spinning of planetary spheres across silent space is the very same Lord who watches over every heartbeat of your life.",
+            "Nothing in your existence is out of control."
+          ],
+          "full_text": "Have you ever contemplated the verb the Qur'an chooses to describe the planetary alternation of night and day?\n\nFourteen centuries ago, when human cultures imagined the earth as flat or carried upon mythical beasts, Surah Az-Zumar made a stunning cosmological statement:\n\n«Yukawwiru al-layla 'alā an-nahāri wa yukawwiru an-nahāra 'alā al-layl... Wa sakhkhara ash-shamsa wal-qamar... Kullun yajrī li-ajalin musammā.»\n\n'He wraps the night over the day and wraps the day over the night, and has subjected the sun and the moon, each running for a specified term.'\n\nThe Arabic verb *Yukawwiru* is derived from *Takweer* — the winding of a turban around a spherical head.\n\nIt is a description of continuous, seamless, spherical wrapping. As the earth rotates, darkness coils smoothly over sunlight, and sunlight coils over darkness, with perpetual mathematical precision.\n\nThe Lord who orchestrates the spinning of planetary spheres across silent space is the very same Lord who watches over every heartbeat of your life.\n\nNothing in your existence is out of control."
+        },
+        {
+          "timecode_display": "01:14 – 02:31",
+          "start_time_sec": 74.98,
+          "end_time_sec": 151.02,
+          "title": "THE UNMETERED REWARD OF PATIENCE",
+          "visual": "File: `10_VIDEO/renders/EP02_SCENE03.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "In the economy of this world, every worker receives an exact, measured wage.",
+            "Every hour worked yields a calculated return. But Surah Az-Zumar reveals a radical divine exception:",
+            "«Qul yā 'ibādi alladhīna āmanū ittaqū Rabbakum... Lil-ladhīna aḥsanū fī hādhihi ad-dunyā ḥasanah... Innamā yuwaffā aṣ-ṣābirūna ajrahum bi-ghayri ḥisāb.»",
+            "'Say, \"O My servants who have believed, fear your Lord. For those who do good in this world is good... Only the patient will be paid their reward without measure.\"'",
+            "Notice those final three words: *Bi-ghayri hisab* — without ledger, without scales, without limit.",
+            "On the Day of Reckoning, when righteous deeds like prayer, fasting, and charity are weighed upon precise scales, the people of enduring patience will have their rewards poured over them like torrential rain.",
+            "When you endure hardship with dignified silence, when you hold your tongue during anger, and when you remain upright through bitter grief, know that your compensation is not being measured on mortal scales.",
+            "Allah Himself is preparing your reward."
+          ],
+          "full_text": "In the economy of this world, every worker receives an exact, measured wage.\n\nEvery hour worked yields a calculated return. But Surah Az-Zumar reveals a radical divine exception:\n\n«Qul yā 'ibādi alladhīna āmanū ittaqū Rabbakum... Lil-ladhīna aḥsanū fī hādhihi ad-dunyā ḥasanah... Innamā yuwaffā aṣ-ṣābirūna ajrahum bi-ghayri ḥisāb.»\n\n'Say, \"O My servants who have believed, fear your Lord. For those who do good in this world is good... Only the patient will be paid their reward without measure.\"'\n\nNotice those final three words: *Bi-ghayri hisab* — without ledger, without scales, without limit.\n\nOn the Day of Reckoning, when righteous deeds like prayer, fasting, and charity are weighed upon precise scales, the people of enduring patience will have their rewards poured over them like torrential rain.\n\nWhen you endure hardship with dignified silence, when you hold your tongue during anger, and when you remain upright through bitter grief, know that your compensation is not being measured on mortal scales.\n\nAllah Himself is preparing your reward."
+        },
+        {
+          "timecode_display": "02:31 – 03:36",
+          "start_time_sec": 151.02,
+          "end_time_sec": 216.59,
+          "title": "SUBTERRANEAN SPRINGS & LIVING SOIL",
+          "visual": "File: `10_VIDEO/renders/ep24_scene03.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look beneath the surface of the earth to witness how Allah preserves life:",
+            "«A-lam tara anna Allāha anzala mina as-samā'i mā'an fa-salakahū yanābī'a fī al-arḍi thumma yukhriju bihī zar'an mukhtalifan alwānuh.»",
+            "'Do you not see that Allah sends down rain from the sky and channels it as subterranean springs in the earth; then He brings forth by it crops of diverse colors?'",
+            "Rain falls on distant mountains, yet it does not simply wash away and vanish.",
+            "Allah engineers hidden subterranean channels — *yanabee'* — veins beneath the rock that filter, store, and transport water thousands of miles through the dark to burst forth as sweet springs in parched valleys.",
+            "In the exact same way, Allah channels trials, experiences, and wisdom through the hidden recesses of your heart.",
+            "What feels like dark, underground isolation today is being channeled by His wisdom to nourish the spiritual blossoms of your tomorrow."
+          ],
+          "full_text": "Look beneath the surface of the earth to witness how Allah preserves life:\n\n«A-lam tara anna Allāha anzala mina as-samā'i mā'an fa-salakahū yanābī'a fī al-arḍi thumma yukhriju bihī zar'an mukhtalifan alwānuh.»\n\n'Do you not see that Allah sends down rain from the sky and channels it as subterranean springs in the earth; then He brings forth by it crops of diverse colors?'\n\nRain falls on distant mountains, yet it does not simply wash away and vanish.\n\nAllah engineers hidden subterranean channels — *yanabee'* — veins beneath the rock that filter, store, and transport water thousands of miles through the dark to burst forth as sweet springs in parched valleys.\n\nIn the exact same way, Allah channels trials, experiences, and wisdom through the hidden recesses of your heart.\n\nWhat feels like dark, underground isolation today is being channeled by His wisdom to nourish the spiritual blossoms of your tomorrow."
+        },
+        {
+          "timecode_display": "03:36 – 04:51",
+          "start_time_sec": 216.59,
+          "end_time_sec": 291.46,
+          "title": "THE PHYSICAL RESPONSE TO REVELATION",
+          "visual": "File: `10_VIDEO/renders/ep23_scene05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "How does a living soul respond to the speech of its Creator?",
+            "Surah Az-Zumar provides a breathtaking, clinical description of how divine revelation affects human biology:",
+            "«Allāhu nazzala aḥsana al-ḥadīthi kitāban mutashābihan mathāniya taqsha'irru minhu julūdu alladhīna yakhshawna Rabbahum thumma talīnu julūduhum wa qulūbuhum ilā dhikri Allāh.»",
+            "'Allah has sent down the best statement: a consistent Book, repeating its warnings and reminders. The skins of those who fear their Lord shiver from it; then their skins and their hearts soften to the remembrance of Allah.'",
+            "First comes the shiver: a profound reverent awe (*Khashyah*) that makes the skin prickle and the spine tremble before divine truth.",
+            "And immediately following the awe comes comfort: the skin softens, the heart relaxes, and peace descends upon the spirit.",
+            "A heart that never shivers before the warnings of the Qur'an is a heart that is calcifying.",
+            "When you recite, do not rush through the letters. Read until your heart softens, and let the healing words permeate your soul."
+          ],
+          "full_text": "How does a living soul respond to the speech of its Creator?\n\nSurah Az-Zumar provides a breathtaking, clinical description of how divine revelation affects human biology:\n\n«Allāhu nazzala aḥsana al-ḥadīthi kitāban mutashābihan mathāniya taqsha'irru minhu julūdu alladhīna yakhshawna Rabbahum thumma talīnu julūduhum wa qulūbuhum ilā dhikri Allāh.»\n\n'Allah has sent down the best statement: a consistent Book, repeating its warnings and reminders. The skins of those who fear their Lord shiver from it; then their skins and their hearts soften to the remembrance of Allah.'\n\nFirst comes the shiver: a profound reverent awe (*Khashyah*) that makes the skin prickle and the spine tremble before divine truth.\n\nAnd immediately following the awe comes comfort: the skin softens, the heart relaxes, and peace descends upon the spirit.\n\nA heart that never shivers before the warnings of the Qur'an is a heart that is calcifying.\n\nWhen you recite, do not rush through the letters. Read until your heart softens, and let the healing words permeate your soul."
+        },
+        {
+          "timecode_display": "04:51 – 06:01",
+          "start_time_sec": 291.46,
+          "end_time_sec": 361.54,
+          "title": "THE THRILL OF DIVINE HOPE",
+          "visual": "File: `10_VIDEO/renders/Sunbeams_through_mosque_stone_ar…_20260910203025.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "And then comes the verse that has rescued millions of broken souls throughout the centuries:",
+            "«Qul yā 'ibādiya alladhīna asrafū 'alā anfusihim lā taqnaṭū min raḥmati Allāh... Inna Allāha yaghfiru adh-dhunūba jamī'ā... Innahū huwa al-Ghafūru ar-Raḥīm.»",
+            "'Say, \"O My servants who have transgressed against themselves by sinning, do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.\"'",
+            "Notice how Allah addresses the sinner: not as outcasts, not as enemies, but with overwhelming tenderness: *Yā 'ibādī* — 'O My servants.'",
+            "No matter how far you have wandered. No matter how heavy the burden of guilt you carry. No matter how many times you have fallen into the same pit.",
+            "Never despair of His mercy.",
+            "Between you and complete forgiveness is a single sincere return.",
+            "Lay down your burdens today. Step into His boundless mercy. And return to the Qur'an.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "And then comes the verse that has rescued millions of broken souls throughout the centuries:\n\n«Qul yā 'ibādiya alladhīna asrafū 'alā anfusihim lā taqnaṭū min raḥmati Allāh... Inna Allāha yaghfiru adh-dhunūba jamī'ā... Innahū huwa al-Ghafūru ar-Raḥīm.»\n\n'Say, \"O My servants who have transgressed against themselves by sinning, do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.\"'\n\nNotice how Allah addresses the sinner: not as outcasts, not as enemies, but with overwhelming tenderness: *Yā 'ibādī* — 'O My servants.'\n\nNo matter how far you have wandered. No matter how heavy the burden of guilt you carry. No matter how many times you have fallen into the same pit.\n\nNever despair of His mercy.\n\nBetween you and complete forgiveness is a single sincere return.\n\nLay down your burdens today. Step into His boundless mercy. And return to the Qur'an.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 40,
+      "season_number": 6,
+      "season_name": "Season 6: Resurrection Pulse & Divine Grace",
+      "surah_number": 40,
+      "surah_name": "Ghafir",
+      "title": "The Architecture of Divine Grace",
+      "surah_examined": "Surah Ghafir",
+      "duration_seconds": 368.29,
+      "duration_display": "6:08",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP40/QURAN-COMEBACK-EP40-FULL-MASTER.mp4",
+      "master_size_mb": 78.5,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP40/QURAN-COMEBACK-EP40-SHORT-001A.mp4",
+      "short_size_mb": 11.7,
+      "audio_url": "11_AUDIO/EP40_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP40_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-040.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:07",
+          "start_time_sec": 0.0,
+          "end_time_sec": 67.34,
+          "title": "THE FIVE SOVEREIGN ATTRIBUTES",
+          "visual": "File: `10_VIDEO/renders/Rain_falling_on_stone_basin_20260910203041.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "How does the Almighty introduce Himself when opening the profound sequence of the Hawameem?",
+            "Not with thunderous fury, but with five majestic names that establish the moral balance of existence:",
+            "«Ghāfiri adh-dhanbi wa qābili at-tawbi shadīdi al-'iqābi dhī aṭ-ṭawl... Lā ilāha illā Huwa... Ilayhi al-maṣīr.»",
+            "'The Forgiver of sin, the Accepter of repentance, severe in punishment, owner of abundance. There is no deity except Him; to Him is the final destination.'",
+            "Notice the divine sequence. Forgiveness precedes punishment.",
+            "He is *Ghafir adh-dhanb* — the One who covers and dissolves the individual transgression. And He is *Qabil at-tawb* — the One who actively welcomes the returning heart.",
+            "Like pristine rain continuously washing the surface of an ancient stone basin, His grace washes away every trace of past regret the moment you turn toward Him with a sincere heart.",
+            "No burden is too heavy for His mercy to lift."
+          ],
+          "full_text": "How does the Almighty introduce Himself when opening the profound sequence of the Hawameem?\n\nNot with thunderous fury, but with five majestic names that establish the moral balance of existence:\n\n«Ghāfiri adh-dhanbi wa qābili at-tawbi shadīdi al-'iqābi dhī aṭ-ṭawl... Lā ilāha illā Huwa... Ilayhi al-maṣīr.»\n\n'The Forgiver of sin, the Accepter of repentance, severe in punishment, owner of abundance. There is no deity except Him; to Him is the final destination.'\n\nNotice the divine sequence. Forgiveness precedes punishment.\n\nHe is *Ghafir adh-dhanb* — the One who covers and dissolves the individual transgression. And He is *Qabil at-tawb* — the One who actively welcomes the returning heart.\n\nLike pristine rain continuously washing the surface of an ancient stone basin, His grace washes away every trace of past regret the moment you turn toward Him with a sincere heart.\n\nNo burden is too heavy for His mercy to lift."
+        },
+        {
+          "timecode_display": "01:07 – 02:23",
+          "start_time_sec": 67.34,
+          "end_time_sec": 143.77,
+          "title": "PROVISION FROM THE CELESTIAL VAULT",
+          "visual": "File: `10_VIDEO/renders/Ep21_scene02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Look upward into the boundless heavens. Where does the nourishment of your life truly originate?",
+            "Surah Ghafir draws our gaze beyond earthly mechanisms to the ultimate Source:",
+            "«Huwa alladhī yurīkum āyātihi wa yunazzilu lakum mina as-samā'i rizqā... Wa mā yatadhakkaru illā man yunīb.»",
+            "'It is He who shows you His signs and sends down to you from the sky provision, and none remembers except him who turns back in repentance.'",
+            "Notice how the Qur'an describes it: He sends down *rizq* — provision — straight from the sky.",
+            "Rain descends as pure water, yet through soil it transforms into bread, fruit, oil, and medicine.",
+            "Every drop of moisture that sustains your breath began high in the atmosphere by divine decree.",
+            "And yet, the ayah concludes with a profound psychological truth: only those who possess an *inabah* — an inclination to constantly return to Allah — can truly recognize this reality.",
+            "When you look at your daily sustenance, do not see merely the market or the harvest.",
+            "See the hand of your Creator showering you with grace."
+          ],
+          "full_text": "Look upward into the boundless heavens. Where does the nourishment of your life truly originate?\n\nSurah Ghafir draws our gaze beyond earthly mechanisms to the ultimate Source:\n\n«Huwa alladhī yurīkum āyātihi wa yunazzilu lakum mina as-samā'i rizqā... Wa mā yatadhakkaru illā man yunīb.»\n\n'It is He who shows you His signs and sends down to you from the sky provision, and none remembers except him who turns back in repentance.'\n\nNotice how the Qur'an describes it: He sends down *rizq* — provision — straight from the sky.\n\nRain descends as pure water, yet through soil it transforms into bread, fruit, oil, and medicine.\n\nEvery drop of moisture that sustains your breath began high in the atmosphere by divine decree.\n\nAnd yet, the ayah concludes with a profound psychological truth: only those who possess an *inabah* — an inclination to constantly return to Allah — can truly recognize this reality.\n\nWhen you look at your daily sustenance, do not see merely the market or the harvest.\n\nSee the hand of your Creator showering you with grace."
+        },
+        {
+          "timecode_display": "02:23 – 03:34",
+          "start_time_sec": 143.77,
+          "end_time_sec": 214.94,
+          "title": "THE DECEITFUL GLANCE & THE CONCEALED CHEST",
+          "visual": "File: `10_VIDEO/renders/ep23_scene02.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Human courts can only judge actions that are visible to cameras and witnesses.",
+            "They cannot see inside the mind, nor can they measure the intent of a wandering thought. But listen to how Surah Ghafir describes the omniscience of Allah:",
+            "«Ya'lamu khā'inata al-a'yuni wa mā tukhfī aṣ-ṣudūr.»",
+            "'He knows the deceitful glance of the eyes and all that the chests conceal.'",
+            "Allah knows the microsecond of that glance.",
+            "He knows the jealousy you fought down, the silent pride you refused to speak, the unspoken prayer you whispered in the dark, and the secret sorrow you masked behind a polite smile.",
+            "Nothing is hidden from Him.",
+            "This absolute awareness is not meant to terrify you; it is meant to comfort you. The Lord who knows your hidden frailties also knows your hidden struggles.",
+            "He sees how hard you are trying."
+          ],
+          "full_text": "Human courts can only judge actions that are visible to cameras and witnesses.\n\nThey cannot see inside the mind, nor can they measure the intent of a wandering thought. But listen to how Surah Ghafir describes the omniscience of Allah:\n\n«Ya'lamu khā'inata al-a'yuni wa mā tukhfī aṣ-ṣudūr.»\n\n'He knows the deceitful glance of the eyes and all that the chests conceal.'\n\nAllah knows the microsecond of that glance.\n\nHe knows the jealousy you fought down, the silent pride you refused to speak, the unspoken prayer you whispered in the dark, and the secret sorrow you masked behind a polite smile.\n\nNothing is hidden from Him.\n\nThis absolute awareness is not meant to terrify you; it is meant to comfort you. The Lord who knows your hidden frailties also knows your hidden struggles.\n\nHe sees how hard you are trying."
+        },
+        {
+          "timecode_display": "03:34 – 04:49",
+          "start_time_sec": 214.94,
+          "end_time_sec": 289.86,
+          "title": "THE COSMOS ECLIPSING MORTAL PRIDE",
+          "visual": "File: `10_VIDEO/renders/EP04_SCENE05.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "Man often walks upon the earth with inflated arrogance, boasting of technology, architecture, and fleeting power.",
+            "Surah Ghafir cuts straight through this fragile delusion with a single cosmic reality check:",
+            "«La-khalqu as-samāwāti wal-arḍi akbaru min khalqi an-nās... Wa lākinna akthara an-nāsi lā ya'lamūn.»",
+            "'The creation of the heavens and the earth is greater than the creation of mankind, but most people do not know.'",
+            "Consider the immense scale of the cosmos. Billions of galaxies stretching across trillions of light-years of space, colossal stars whose cores burn for billions of years, towering mountain ranges anchored deep within the earth's crust.",
+            "Compared to the architecture of the cosmos, the creation of a human being is a tiny, fragile wonder.",
+            "Why then does man swell with arrogance? Why do we challenge the laws of our Creator?",
+            "When you stand before the towering mountains or gaze into the starry night, let humility wash over your ego.",
+            "Recognize your smallness, and surrender to the One who fashioned the universe."
+          ],
+          "full_text": "Man often walks upon the earth with inflated arrogance, boasting of technology, architecture, and fleeting power.\n\nSurah Ghafir cuts straight through this fragile delusion with a single cosmic reality check:\n\n«La-khalqu as-samāwāti wal-arḍi akbaru min khalqi an-nās... Wa lākinna akthara an-nāsi lā ya'lamūn.»\n\n'The creation of the heavens and the earth is greater than the creation of mankind, but most people do not know.'\n\nConsider the immense scale of the cosmos. Billions of galaxies stretching across trillions of light-years of space, colossal stars whose cores burn for billions of years, towering mountain ranges anchored deep within the earth's crust.\n\nCompared to the architecture of the cosmos, the creation of a human being is a tiny, fragile wonder.\n\nWhy then does man swell with arrogance? Why do we challenge the laws of our Creator?\n\nWhen you stand before the towering mountains or gaze into the starry night, let humility wash over your ego.\n\nRecognize your smallness, and surrender to the One who fashioned the universe."
+        },
+        {
+          "timecode_display": "04:49 – 06:08",
+          "start_time_sec": 289.86,
+          "end_time_sec": 368.3,
+          "title": "THE RESTING PLACE & THE BEAUTIFUL FORM",
+          "visual": "File: `10_VIDEO/renders/EP07_SCENE01.mp4`",
+          "soundscape": "Calm, conversational, sincere vocal delivery with subtle organic room presence.",
+          "paragraphs": [
+            "And as Season 6 draws to its close, Surah Ghafir leaves us with this breathtaking panorama of divine craftsmanship:",
+            "«Allāhu alladhī ja'ala lakumu al-arḍa qarāran was-samā'a binā'an wa ṣawwarakum fa-aḥsana ṣuwarakum wa razaqakum mina aṭ-ṭayyibāt... Dhālikumu Allāhu Rabbukum... Fa-tabāraka Allāhu Rabbu al-'ālamīn.»",
+            "'It is Allah who made for you the earth a resting place and the sky a canopy, and formed you and perfected your forms, and provided you with good things. That is Allah, your Lord; so blessed is Allah, Lord of the worlds.'",
+            "The earth is not a chaotic accident; it is your *Qarar* — an anchored resting place.",
+            "The sky is not empty void; it is your protective canopy.",
+            "And you — the human soul — were fashioned with intentional beauty, dignity, and purpose.",
+            "Every breath you take in this valley of existence is an invitation to acknowledge His goodness and return to His path.",
+            "Do not let your days pass in distraction.",
+            "Read His signs in creation. Reflect upon His words in revelation. And return your heart to its Maker.",
+            "Read. Reflect. Return."
+          ],
+          "full_text": "And as Season 6 draws to its close, Surah Ghafir leaves us with this breathtaking panorama of divine craftsmanship:\n\n«Allāhu alladhī ja'ala lakumu al-arḍa qarāran was-samā'a binā'an wa ṣawwarakum fa-aḥsana ṣuwarakum wa razaqakum mina aṭ-ṭayyibāt... Dhālikumu Allāhu Rabbukum... Fa-tabāraka Allāhu Rabbu al-'ālamīn.»\n\n'It is Allah who made for you the earth a resting place and the sky a canopy, and formed you and perfected your forms, and provided you with good things. That is Allah, your Lord; so blessed is Allah, Lord of the worlds.'\n\nThe earth is not a chaotic accident; it is your *Qarar* — an anchored resting place.\n\nThe sky is not empty void; it is your protective canopy.\n\nAnd you — the human soul — were fashioned with intentional beauty, dignity, and purpose.\n\nEvery breath you take in this valley of existence is an invitation to acknowledge His goodness and return to His path.\n\nDo not let your days pass in distraction.\n\nRead His signs in creation. Reflect upon His words in revelation. And return your heart to its Maker.\n\nRead. Reflect. Return."
+        }
+      ]
+    },
+    {
+      "episode_number": 41,
+      "season_number": 7,
+      "season_name": "Season 7: The Hawameem Gateway",
+      "surah_number": 41,
+      "surah_name": "Fussilat",
+      "title": "Signs in the Horizons",
+      "surah_examined": "Surah Fussilat",
+      "duration_seconds": 104.8,
+      "duration_display": "1:44",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP41/QURAN-COMEBACK-EP041-FULL-MASTER.mp4",
+      "master_size_mb": 31.1,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP41/QURAN-COMEBACK-EP041-SHORT-001A.mp4",
+      "short_size_mb": 4.4,
+      "audio_url": "11_AUDIO/EP41_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP041_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-041.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:00",
+          "start_time_sec": 0.0,
+          "end_time_sec": 60.0,
+          "title": "THE HOOK & REFLECTION",
+          "visual": "Curated high-definition 720p footage (10_VIDEO/renders/Raindrops_transform_dry_mud_into…_20260919093425.mp4) with clean visual stream and zero burned subtitles.",
+          "soundscape": "Spoken tadabbur over organic nature soundscape (Zero Music Standard).",
+          "paragraphs": [
+            "Look at the dry cracked clay quivering and springing to life in a single rainfall. If Allah can resurrect the dead earth, why do you despair of Him reviving your heart?"
+          ],
+          "full_text": "Look at the dry cracked clay quivering and springing to life in a single rainfall. If Allah can resurrect the dead earth, why do you despair of Him reviving your heart?"
+        }
+      ]
+    },
+    {
+      "episode_number": 42,
+      "season_number": 7,
+      "season_name": "Season 7: The Hawameem Gateway",
+      "surah_number": 42,
+      "surah_name": "Ash-Shura",
+      "title": "The Guiding Light",
+      "surah_examined": "Surah Ash-Shura",
+      "duration_seconds": 97.0,
+      "duration_display": "1:36",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP42/QURAN-COMEBACK-EP042-FULL-MASTER.mp4",
+      "master_size_mb": 25.1,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP42/QURAN-COMEBACK-EP042-SHORT-001A.mp4",
+      "short_size_mb": 4.2,
+      "audio_url": "11_AUDIO/EP42_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP042_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-042.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:00",
+          "start_time_sec": 0.0,
+          "end_time_sec": 60.0,
+          "title": "THE HOOK & REFLECTION",
+          "visual": "Curated high-definition 720p footage (10_VIDEO/renders/Songbird_eating_berries_and_drin…_20260919092633.mp4) with clean visual stream and zero burned subtitles.",
+          "soundscape": "Spoken tadabbur over organic nature soundscape (Zero Music Standard).",
+          "paragraphs": [
+            "Allah is Subtle with His servants; He sustains the solitary bird on a dewy mountain branch at dawn. Cast away your anxious dread."
+          ],
+          "full_text": "Allah is Subtle with His servants; He sustains the solitary bird on a dewy mountain branch at dawn. Cast away your anxious dread."
+        }
+      ]
+    },
+    {
+      "episode_number": 43,
+      "season_number": 7,
+      "season_name": "Season 7: The Hawameem Gateway",
+      "surah_number": 43,
+      "surah_name": "Az-Zukhruf",
+      "title": "Beyond the Golden Illusions",
+      "surah_examined": "Surah Az-Zukhruf",
+      "duration_seconds": 92.9,
+      "duration_display": "1:32",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP43/QURAN-COMEBACK-EP043-FULL-MASTER.mp4",
+      "master_size_mb": 36.9,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP43/QURAN-COMEBACK-EP043-SHORT-001A.mp4",
+      "short_size_mb": 6.5,
+      "audio_url": "11_AUDIO/EP43_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP043_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-043.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:00",
+          "start_time_sec": 0.0,
+          "end_time_sec": 60.0,
+          "title": "THE HOOK & REFLECTION",
+          "visual": "Curated high-definition 720p footage (10_VIDEO/renders/EP08_SCENE04.mp4) with clean visual stream and zero burned subtitles.",
+          "soundscape": "Spoken tadabbur over organic nature soundscape (Zero Music Standard).",
+          "paragraphs": [
+            "Worldly luxury has so little value before Allah that were it not to drive humanity to greed, He would have made the roofs of the wicked solid silver. Never measure His love by worldly glitter."
+          ],
+          "full_text": "Worldly luxury has so little value before Allah that were it not to drive humanity to greed, He would have made the roofs of the wicked solid silver. Never measure His love by worldly glitter."
+        }
+      ]
+    },
+    {
+      "episode_number": 44,
+      "season_number": 7,
+      "season_name": "Season 7: The Hawameem Gateway",
+      "surah_number": 44,
+      "surah_name": "Ad-Dukhan",
+      "title": "The Night of True Worth",
+      "surah_examined": "Surah Ad-Dukhan",
+      "duration_seconds": 79.8,
+      "duration_display": "1:19",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP44/QURAN-COMEBACK-EP044-FULL-MASTER.mp4",
+      "master_size_mb": 25.9,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP44/QURAN-COMEBACK-EP044-SHORT-001A.mp4",
+      "short_size_mb": 5.9,
+      "audio_url": "11_AUDIO/EP44_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP044_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-044.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:00",
+          "start_time_sec": 0.0,
+          "end_time_sec": 60.0,
+          "title": "THE HOOK & REFLECTION",
+          "visual": "Curated high-definition 720p footage (10_VIDEO/renders/Lava_flowing_into_ocean_20260919081936.mp4) with clean visual stream and zero burned subtitles.",
+          "soundscape": "Spoken tadabbur over organic nature soundscape (Zero Music Standard).",
+          "paragraphs": [
+            "When Pharaoh drowned, neither heaven nor earth wept for him. What trace of prostration and kindness will your soul leave upon the earth when you return?"
+          ],
+          "full_text": "When Pharaoh drowned, neither heaven nor earth wept for him. What trace of prostration and kindness will your soul leave upon the earth when you return?"
+        }
+      ]
+    },
+    {
+      "episode_number": 45,
+      "season_number": 7,
+      "season_name": "Season 7: The Hawameem Gateway",
+      "surah_number": 45,
+      "surah_name": "Al-Jathiyah",
+      "title": "The Sovereign Majesty",
+      "surah_examined": "Surah Al-Jathiyah",
+      "duration_seconds": 85.9,
+      "duration_display": "1:25",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP45/QURAN-COMEBACK-EP045-FULL-MASTER.mp4",
+      "master_size_mb": 20.9,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP45/QURAN-COMEBACK-EP045-SHORT-001A.mp4",
+      "short_size_mb": 2.5,
+      "audio_url": "11_AUDIO/EP45_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP045_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-045.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:00",
+          "start_time_sec": 0.0,
+          "end_time_sec": 60.0,
+          "title": "THE HOOK & REFLECTION",
+          "visual": "Curated high-definition 720p footage (10_VIDEO/renders/EP04_SCENE04.mp4) with clean visual stream and zero burned subtitles.",
+          "soundscape": "Spoken tadabbur over organic nature soundscape (Zero Music Standard).",
+          "paragraphs": [
+            "The heavens and the earth are not random accidents. In every directing of the wind and every ocean current, there are irrefutable signs for an intellect willing to reflect."
+          ],
+          "full_text": "The heavens and the earth are not random accidents. In every directing of the wind and every ocean current, there are irrefutable signs for an intellect willing to reflect."
+        }
+      ]
+    },
+    {
+      "episode_number": 46,
+      "season_number": 7,
+      "season_name": "Season 7: The Hawameem Gateway",
+      "surah_number": 46,
+      "surah_name": "Al-Ahqaf",
+      "title": "The Whispering Dunes",
+      "surah_examined": "Surah Al-Ahqaf",
+      "duration_seconds": 93.7,
+      "duration_display": "1:33",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP46/QURAN-COMEBACK-EP046-FULL-MASTER.mp4",
+      "master_size_mb": 24.6,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP46/QURAN-COMEBACK-EP046-SHORT-001A.mp4",
+      "short_size_mb": 3.9,
+      "audio_url": "11_AUDIO/EP46_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP046_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-046.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:00",
+          "start_time_sec": 0.0,
+          "end_time_sec": 60.0,
+          "title": "THE HOOK & REFLECTION",
+          "visual": "Curated high-definition 720p footage (10_VIDEO/renders/Camels_walking_on_sand_dune_20260919080850.mp4) with clean visual stream and zero burned subtitles.",
+          "soundscape": "Spoken tadabbur over organic nature soundscape (Zero Music Standard).",
+          "paragraphs": [
+            "At forty years, the believer pauses to look back at the sacrifices of parents with tears of gratitude. The winding dunes of 'Ad whisper that strength without humility is dust."
+          ],
+          "full_text": "At forty years, the believer pauses to look back at the sacrifices of parents with tears of gratitude. The winding dunes of 'Ad whisper that strength without humility is dust."
+        }
+      ]
+    },
+    {
+      "episode_number": 47,
+      "season_number": 8,
+      "season_name": "Season 8: Madani Dawn & The Sovereign Covenant",
+      "surah_number": 47,
+      "surah_name": "Muhammad",
+      "title": "The Springs of Sincerity",
+      "surah_examined": "Surah Muhammad",
+      "duration_seconds": 83.3,
+      "duration_display": "1:23",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP47/QURAN-COMEBACK-EP047-FULL-MASTER.mp4",
+      "master_size_mb": 26.5,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP47/QURAN-COMEBACK-EP047-SHORT-001A.mp4",
+      "short_size_mb": 4.3,
+      "audio_url": "11_AUDIO/EP47_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP047_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-047.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:00",
+          "start_time_sec": 0.0,
+          "end_time_sec": 60.0,
+          "title": "THE HOOK & REFLECTION",
+          "visual": "Curated high-definition 720p footage (10_VIDEO/renders/EP04_SCENE02.mp4) with clean visual stream and zero burned subtitles.",
+          "soundscape": "Spoken tadabbur over organic nature soundscape (Zero Music Standard).",
+          "paragraphs": [
+            "Do they not reflect upon the Qur'an or are there locks upon their hearts? The greatest tragedy of modern life is listening to everyone talk about religion without ever sitting with the Word of Allah."
+          ],
+          "full_text": "Do they not reflect upon the Qur'an or are there locks upon their hearts? The greatest tragedy of modern life is listening to everyone talk about religion without ever sitting with the Word of Allah."
+        }
+      ]
+    },
+    {
+      "episode_number": 48,
+      "season_number": 8,
+      "season_name": "Season 8: Madani Dawn & The Sovereign Covenant",
+      "surah_number": 48,
+      "surah_name": "Al-Fath",
+      "title": "The Descent of Tranquility",
+      "surah_examined": "Surah Al-Fath",
+      "duration_seconds": 83.1,
+      "duration_display": "1:23",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP48/QURAN-COMEBACK-EP048-FULL-MASTER.mp4",
+      "master_size_mb": 24.4,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP48/QURAN-COMEBACK-EP048-SHORT-001A.mp4",
+      "short_size_mb": 3.5,
+      "audio_url": "11_AUDIO/EP48_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP048_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-048.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:00",
+          "start_time_sec": 0.0,
+          "end_time_sec": 60.0,
+          "title": "THE HOOK & REFLECTION",
+          "visual": "Curated high-definition 720p footage (10_VIDEO/renders/ep23_scene04.mp4) with clean visual stream and zero burned subtitles.",
+          "soundscape": "Spoken tadabbur over organic nature soundscape (Zero Music Standard).",
+          "paragraphs": [
+            "He sent down Sakinah—divine peace—into the hearts of believers. When storms rage outside, Allah places an undisturbed pool of cool tranquility within the trusting soul."
+          ],
+          "full_text": "He sent down Sakinah—divine peace—into the hearts of believers. When storms rage outside, Allah places an undisturbed pool of cool tranquility within the trusting soul."
+        }
+      ]
+    },
+    {
+      "episode_number": 49,
+      "season_number": 8,
+      "season_name": "Season 8: Madani Dawn & The Sovereign Covenant",
+      "surah_number": 49,
+      "surah_name": "Al-Hujurat",
+      "title": "The Etiquette of the Soul",
+      "surah_examined": "Surah Al-Hujurat",
+      "duration_seconds": 85.1,
+      "duration_display": "1:25",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP49/QURAN-COMEBACK-EP049-FULL-MASTER.mp4",
+      "master_size_mb": 27.9,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP49/QURAN-COMEBACK-EP049-SHORT-001A.mp4",
+      "short_size_mb": 3.6,
+      "audio_url": "11_AUDIO/EP49_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP049_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-049.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:00",
+          "start_time_sec": 0.0,
+          "end_time_sec": 60.0,
+          "title": "THE HOOK & REFLECTION",
+          "visual": "Curated high-definition 720p footage (10_VIDEO/renders/Open_Qur'an_on_desk_202609080935.mp4) with clean visual stream and zero burned subtitles.",
+          "soundscape": "Spoken tadabbur over organic nature soundscape (Zero Music Standard).",
+          "paragraphs": [
+            "In an age of impulsive online outrage and instant gossip, the Qur'an commands a sacred pause: Investigate the news. Protect your brother's honor. All believers are brothers."
+          ],
+          "full_text": "In an age of impulsive online outrage and instant gossip, the Qur'an commands a sacred pause: Investigate the news. Protect your brother's honor. All believers are brothers."
+        }
+      ]
+    },
+    {
+      "episode_number": 50,
+      "season_number": 8,
+      "season_name": "Season 8: Madani Dawn & The Sovereign Covenant",
+      "surah_number": 50,
+      "surah_name": "Qaf",
+      "title": "The Intimacy of the Creator",
+      "surah_examined": "Surah Qaf",
+      "duration_seconds": 91.1,
+      "duration_display": "1:31",
+      "master_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP50/QURAN-COMEBACK-EP050-FULL-MASTER.mp4",
+      "master_size_mb": 24.7,
+      "short_video_url": "10_VIDEO/renders/COME_BACK_TO_QURAN/EP50/QURAN-COMEBACK-EP050-SHORT-001A.mp4",
+      "short_size_mb": 4.7,
+      "audio_url": "11_AUDIO/EP50_audio.mp3",
+      "captions_vtt_url": "10_VIDEO/captions/EP050_subtitles.vtt",
+      "script_markdown_url": "08_SCRIPTS/QURAN-COMEBACK-SCRIPT-050.md",
+      "sections_count": 5,
+      "deaf_accessible_transcript": [
+        {
+          "timecode_display": "00:00 – 01:00",
+          "start_time_sec": 0.0,
+          "end_time_sec": 60.0,
+          "title": "THE HOOK & REFLECTION",
+          "visual": "Curated high-definition 720p footage (10_VIDEO/renders/Mountain_stream_flowing_over_stones_202609080917.mp4) with clean visual stream and zero burned subtitles.",
+          "soundscape": "Spoken tadabbur over organic nature soundscape (Zero Music Standard).",
+          "paragraphs": [
+            "We are closer to him than his jugular vein. You are never unseen, never unloved, and never alone. Before your lips form a whispered prayer, your Creator already knows the longing of your chest."
+          ],
+          "full_text": "We are closer to him than his jugular vein. You are never unseen, never unloved, and never alone. Before your lips form a whispered prayer, your Creator already knows the longing of your chest."
+        }
+      ]
+    }
+  ]
+};

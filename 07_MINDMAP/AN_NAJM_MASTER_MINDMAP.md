@@ -1,286 +1,365 @@
 # Surah An-Najm: Master Mindmap Knowledge Architecture
-### 16:9 Landscape Cartography • 8 Plates • 16 Thematic Pillars • 64 Analytical Cards
-**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Ibn al-Qayyim)
-**Operating Principle:** Read. Reflect. Return.
+### 16:9 Landscape Cartography • Dual-Engine Ultra-Deep Edition (8 Plates • 16 Thematic Pillars • 64 Analytical Cards)
+**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Biqa'i) + Audio Archive Lectures (2 Foundation Dispatches, 44m 45s)  
+**Operating Principle:** READ. REFLECT. RETURN.  
+**Cartographic Registry:** `07-NAJM-MM-001`  
 
 ---
 
-## Plate 01: THE SETTING STAR & THE CELESTIAL VISION
-**Section:** `PLATE 01 : THE STAR DESCENT` | **Focus:** Pillars 01 & 02: Wan-Najmi Idha Hawa, Infallible Wahy & Gabriel on the Highest Horizon at Two Bow-Lengths
+## Plate 01: THE DESCENDING STAR & PROPHETIC INERRANCY
+**Section:** `PLATE 01 : CELESTIAL DESCENT & EPISTEMIC PURITY` | **Focus:** Pillars 01 & 02: The Descending Star, Neither Straying nor Erring, Speaking No Whim & Revelation Inspired (Ayāt 1–4)
 
-### PILLAR 01: THE OATH OF AN-NAJM & PROPHETIC INFALLIBILITY
-*Wan-Najmi Idha Hawa, Ma Dalla Sahibukum & In Huwa Illa Wahyun Yooha*
+### PILLAR 01: THE OATH OF THE SETTING STAR (WAN-NAJMI IDHĀ HAWĀ)
+*Celestial Trajectory, Shooting Stars & The Unwavering Moral Highway*
 
-#### [01] By the Star When It Descends (Wan-Najm)
-- Wan-najmi idha hawa: by the star as it sinks below the horizon in celestial choreography.
+#### [01] The Cosmic Setting of the Star
+- *Wan-Najmi Idhā Hawā:* Swearing by the star when it descends, sets beneath the horizon, or darts across the nocturnal sky as a luminous meteor.
+- *The Symbolism of Guidance:* Desert travelers orient their life-saving journeys by stellar constellations; divine revelation is the ultimate cosmic compass.
 
-#### [02] Your Companion Has Not Strayed Nor Erred
-- Ma dalla sahibukum wa ma ghawa: your companion Muhammad has neither strayed nor deviated into error.
+#### [02] Absolute Freedom from Straying (Mā Ḍalla)
+- *Mā Ḍalla Ṣāḥibukum:* "Your companion has not strayed!"—a divine certificate of absolute intellectual sanity and theological precision.
+- *The Intimate Title:* Addressing the Prophet as "your companion" (*Ṣāḥibukum*), reminding Quraysh of forty years of tested honesty among them.
 
-#### [03] He Does Not Speak from Personal Caprice
-- Wa ma yantiqu 'anil-hawa: he does not utter speech from selfish desires, caprice, or human ambition.
+#### [03] Absolute Freedom from Corruption (Mā Ghawā)
+- *Wa Mā Ghawā:* "Nor has he ever erred or fallen into moral deviance!"
+- *The Dual Clearance:* *Ḍalāl* is intellectual deviation without knowledge; *Ghayy* is willful practical corruption driven by lust or greed.
 
-#### [04] Pure Revelation Inspired from on High
-- In huwa illa wahyun yooha: it is nothing other than an authentic divine inspiration revealed to him.
-
-### PILLAR 02: GABRIEL'S APPARITION ON THE HORIZON
-*'Allamahu Shadeed al-Quwa, Two Bow-Lengths (Qaba Qawsayn) & Heart Belied Not*
-
-#### [05] Taught by One Mighty in Power (Gabriel)
-- 'Allamahu shadeedu al-quwa: taught by the mighty archangel Gabriel endowed with profound strength.
-
-#### [06] Standing Revealed on the Highest Horizon
-- Dhu mirratin fastawa: possessing sound celestial form, he appeared majestic upon the highest horizon.
-
-#### [07] Drawing Near at Two Bow-Lengths Distance
-- Then he approached and descended until he was at the distance of two bow-lengths (*Qaba Qawsayn*) or nearer!
-
-#### [08] The Heart Belied Not What It Witnessed
-- Ma kadhaba al-fu'adu ma ra'a: the prophetic heart did not lie about what his physical eyes beheld.
+#### [04] The Unassailable Character of the Messenger
+- *The Bedrock of Prophethood:* The Messenger's spotless moral history is the foundational empirical proof validating the authenticity of his message.
+- *Refuting Calumny:* Slander cannot taint an unblemished lifetime of truthfulness, justice, and self-sacrifice.
 
 ---
 
-## Plate 02: SIDRAT AL-MUNTAHA & THE SUPREME SIGNS
-**Section:** `PLATE 02 : SIDRAT AL-MUNTAHA` | **Focus:** Pillars 03 & 04: The Lote-Tree of the Utmost Boundary, Garden of Refuge & The Sight Swerved Not (Ma Zagha)
+### PILLAR 02: VERBAL INERRANCY: MĀ YANṬIQU 'ANIL-HAWĀ
+*Speaking No Whim, Revelation Inspired & The Authority of the Sunnah*
 
-### PILLAR 03: THE SECOND ASCENSION AT THE LOTE-TREE
-*Sidrat al-Muntaha, Jannat al-Ma'wa & Divine Splendor Shrouding the Tree*
+#### [05] Total Emancipation from Egotistical Whim
+- *Wa Mā Yanṭiqu 'Anil-Hawā:* "Nor does he speak from his own personal desire or subjective whim!"
+- *The Purified Tongue:* The Prophet's speech regarding divine law, theology, and morals is completely purged of personal emotional bias.
 
-#### [09] Beholding Him in Another Celestial Descent
-- Wa laqad ra'ahu nazlatan ukhra: and he saw him in another majestic descent during the Mi'raj.
+#### [06] The Divine Inscription: Waḥyun Yūḥā
+- *In Huwa Illā Waḥyuy-Yūḥā:* "It is nothing less than transcendent revelation actively inspired by the Almighty!"
+- *The Foundation of the Sunnah:* Classical jurists derive from this verse that the authentic Sunnah is divinely protected, authoritative guidance.
 
-#### [10] At the Lote-Tree of the Utmost Boundary
-- 'Inda sidrati al-muntaha: at the terminal boundary beyond which no created soul can pass.
+#### [07] The Epistemic Contrast: Hawā vs. Waḥy
+- *Hawā:* Base human desire, ego gratification, cultural trends, and transient prejudice leading to moral ruin.
+- *Waḥy:* Eternal, immovable, objective divine wisdom descending from the Creator to anchor human flourishing.
 
-#### [11] Near Which Resides the Garden of Refuge
-- 'Indaha jannatu al-ma'wa: beside which is the paradisiacal Garden of eternal sanctuary and peace.
-
-#### [12] When the Lote-Tree Was Shrouded in Divine Radiance
-- Idh yaghsha as-sidrata ma yaghsha: when there enveloped the tree that which enveloped of sublime light.
-
-### PILLAR 04: THE UNFLINCHING SIGHT & GREATEST SIGNS
-*Ma Zagha al-Basaru, Seeing Ayati Rabbihi al-Kubra & Prophetic Poise*
-
-#### [13] The Prophetic Sight Swerved Not Nor Exceeded
-- Ma zagha al-basaru wa ma tagha: the eye of the Prophet swerved not aside, nor did it exceed its bound.
-
-#### [14] Exquisite Poise in the Divine Presence
-- Demonstrating absolute discipline and reverent focus in the closest created proximity to God.
-
-#### [15] Witnessing the Greatest Signs of His Lord
-- Laqad ra'a min ayati Rabbihi al-kubra: he certainly beheld of the monumental, supreme signs of his Lord!
-
-#### [16] The Unshakable Epistemological Proof
-- Cementing the authenticity of the heavenly journey as an objective physical and spiritual reality.
+#### [08] The Infallible Conduit of Sacred Law
+- *Divine Protection:* The words, explanations, and practical models of the Prophet are sheltered by divine oversight.
+- *The Return of the Believer:* Aligning personal desires (*Hawā*) with the inspired prophetic standard to attain genuine freedom.
 
 ---
 
-## Plate 03: DEMOLISHING PAGAN IDOLATRY & FALSEHOOD
-**Section:** `PLATE 03 : IDOLS DEMOLISHED` | **Focus:** Pillars 05 & 06: Deconstructing Al-Lat, 'Uzza and Manat, The Unjust Division & Following Vain Conjectures
+## Plate 02: THE VISION OF JIBRIL & THE LOTE TREE
+**Section:** `PLATE 02 : CELESTIAL EPIPHANY & THE UTMOST LIMIT` | **Focus:** Pillars 03 & 04: Taught by Shadīdul-Quwā, Two Bow-Lengths Proximity, The Lote Tree & The Undiverted Sight (Ayāt 5–18)
 
-### PILLAR 05: HOLLOWNESS OF AL-LAT, 'UZZA & MANAT
-*Al-Lat, 'Uzza, Manat, Male vs Female Division & Mere Fabricated Names*
+### PILLAR 03: THE HORIZON VISION OF JIBRIL (SHADĪDUL-QUWĀ)
+*Taught by Mighty Power, Possessing Soundness & Two Bow-Lengths (Qāba Qawsayn)*
 
-#### [17] Have You Considered Al-Lat, Al-'Uzza & Manat?
-- A-fara'aytumu al-Lata wal-'Uzza wa Manata ath-thalithata al-ukhra: look at these hollow carved stones!
+#### [09] Taught by One of Immense Cosmic Power
+- *'Allamahū Shadīdul-Quwā:* Instructed by the Archangel Jibril, endowed with stupendous celestial might capable of overturning mountains.
+- *The Celestial Instructor:* The transmission of revelation is backed by the greatest angelic intelligence in creation.
 
-#### [18] Do You Claim Males for Yourselves and Females for God?
-- A-lakumu adh-dhakaru wa lahu al-untha: do you attribute sons to yourselves and daughters to God?!
+#### [10] Standing in Primal Magnificence on the Horizon
+- *Dhū Mirrah; Fastawā wa Huwa Bil-Ufuqil-A'lā:* Possessing immaculate form and stature, Jibril manifested filling the entire eastern sky.
+- *The 600 Wings:* Unfurling 600 iridescent wings dripping with pearls, blocking the horizon from north to south.
 
-#### [19] That is an Unjust and Disgraceful Partition!
-- Tilka idhan qismatun deeza: that is an intrinsically absurd, biased, and disgraceful division!
+#### [11] The Tender Proximity: Qāba Qawsayni Aw Adnā
+- *Thumma Danā Fa-Tadallā; Fa-Kāna Qāba Qawsayni Aw Adnā:* Descending gracefully until he was at a distance of two bow-lengths or nearer.
+- *The Intimate Transmission:* Approaching with gentle reverence to imprint revelation directly into the Prophet's heart without sound loss.
 
-#### [20] Merely Invented Names You and Your Forefathers Conjured
-- In hiya illa asma'un sammaytumooha: they are nothing but hollow names you and your ancestors invented!
-
-### PILLAR 06: FOLLOWING CONJECTURE & SOUL CAPRICE
-*Following Az-Zann and Desires, Guidance Arrived & To Allah Belongs the End*
-
-#### [21] They Follow Nothing but Frivolous Conjectures
-- In yattabi'oona illa az-zanna wa ma tahwa al-anfus: they pursue nothing except speculation and base desires.
-
-#### [22] When Pristine Guidance Has Arrived from Their Lord
-- Even though the manifest, unambiguous guidance has reached them directly from their Creator.
-
-#### [23] Does the Human Being Have Whatever He Wishes?
-- Am lil-insani ma tamanna: does mortal man possess a sovereign right to whatever fantasy he desires?
-
-#### [24] To Allah Alone Belongs the Hereafter and the World
-- Fa-lillahi al-akhiratu wal-oola: to Allah alone belongs the eternal Hereafter and this transient earthly realm.
+#### [12] The Heart That Never Lied About What It Saw
+- *Mā Kadhabal-Fu'ādu Mā Ra'ā:* "The inner heart did not lie about that which the physical eyes witnessed!"
+- *Cognitive Harmony:* Perfect alignment between visual perception and internal spiritual certainty; zero delusion or optical hallucination.
 
 ---
 
-## Plate 04: VAST FORGIVENESS & THE PROPHETIC SCROLLS
-**Section:** `PLATE 04 : DIVINE EXPANSIVENESS` | **Focus:** Pillars 07 & 08: Vast Forgiveness for Minor Faults (Lamam) & The Ancient Scriptures of Moses and Abraham
+### PILLAR 04: THE LOTE TREE OF THE UTMOST BOUNDARY (SIDRAT AL-MUNTAHĀ)
+*The Second Descent, Near the Garden of Refuge & The Sight That Neither Swerved Nor Transgressed*
 
-### PILLAR 07: VAST FORGIVENESS & MORAL REALISM
-*Avoiding Major Sins Except Lamam, Wasi'u al-Maghfirah & Do Not Claim Self-Purity*
+#### [13] The Second Cosmic Encounter at the Zenith
+- *Wa La-Qad Ra'āhu Nazlatan Ukhrā:* And the Prophet witnessed Jibril in his authentic form a second time during the Night Journey (*Mi'rāj*).
+- *Ascending the Spheres:* Traversing the seven celestial firmaments to the ultimate boundary of created existence.
 
-#### [25] Those Who Avoid Major Sins and Indecencies
-- Alladheena yajtaniboona kaba'ira al-ithmi wal-fawahisha: those who stay clear of mortal sins and obscenity.
+#### [14] The Lote Tree of the Utmost Boundary (Sidrat al-Muntahā)
+- *'Inda Sidratil-Muntahā:* Located in the 7th heaven, marking the terminal horizon where all knowledge of created beings and angels ceases.
+- *'Indahā Jannatul-Ma'wā:* Adjacent to the sublime Garden of Eternal Refuge prepared for the righteous elect.
 
-#### [26] Except for Inadvertent Minor Lapses (Al-Lamam)
-- Illa al-lamam: except fleeting minor lapses swiftly followed by sincere remorse and rectification.
+#### [15] Enveloped in Ineffable Divine Radiance
+- *Idh Yaghshas-Sidrata Mā Yaghshā:* "When there covered the Lote Tree that which covered it!"
+- *The Golden Butterflies:* Covered in golden moths, divine lights, and colors beyond human vocabulary as preserved in authentic Hadith.
 
-#### [27] Indeed, Your Lord is Limitless in Forgiveness
-- Inna Rabbaka wasi'u al-maghfirah: your Lord is boundlessly expansive in forgiving His repentant servants.
-
-#### [28] Do Not Proclaim Your Own Souls Pure
-- Fala tuzakkoo anfusakum: do not boast of your righteousness; He knows best who possesses genuine Taqwa.
-
-### PILLAR 08: THE SCROLLS OF MOSES & IBRAHIM
-*Suhuf of Moses and Ibrahim Who Fulfilled, No Bearer Bears Another & Man Earns Striving*
-
-#### [29] Inscribed in the Sacred Scrolls of Moses
-- Have they not been informed of what was written in the ancient scriptures revealed to Moses?
-
-#### [30] And of Ibrahim Who Faithfully Fulfilled His Covenants
-- Wa Ibrahima alladhee waffa: and of Ibrahim who fulfilled every single trial and covenant with perfection.
-
-#### [31] No Soul Shall Bear the Burden of Another
-- Alla taziru waziratun wizra ukhra: no burdened soul shall bear the moral load of another on Judgment Day.
-
-#### [32] Man Receives Only That for Which He Strove
-- Wa an laysa lil-insani illa ma sa'a: and human beings shall inherit nothing except what they actively strove for.
+#### [16] The Eye That Neither Swerved Nor Transgressed
+- *Mā Zāghal-Baṣaru wa Mā Ṭaghā:* "The sight did not swerve aside in distraction, nor did it transgress its boundary in pride!"
+- *The Supreme Poise:* Looking upon the greatest signs of his Lord (*Āyāti Rabbihil-Kubrā*) with immaculate, serene self-control.
 
 ---
 
-## Plate 05: THE CREATIVE DIALECTIC OF THE SOVEREIGN
-**Section:** `PLATE 05 : CREATIVE MAJESTY` | **Focus:** Pillars 09 & 10: Unto Your Lord is the Destination, Laughter & Weeping, Dual Creation & The Lord of Sirius
+## Plate 03: DECONSTRUCTING IDOLS & THE POISON OF CONJECTURE
+**Section:** `PLATE 03 : NOMINAL DEITIES & EPISTEMIC ILLUSION` | **Focus:** Pillars 05 & 06: Al-Lāt, Al-'Uzzā, Manāt, The Unjust Allocation, Empty Names & Following Conjecture (Ayāt 19–28)
 
-### PILLAR 09: UNTO YOUR LORD IS THE TERMINAL GOAL
-*Ila Rabbika al-Muntaha, He Causes Laughter and Weeping & Gives Life and Death*
+### PILLAR 05: DEMOLISHING THE ARABIAN PANTHEON
+*Al-Lāt, Al-'Uzzā, Manāt the Third, Male vs. Female Allocation & Empty Names*
 
-#### [33] Unto Your Lord is the Final Boundary of Existence
-- Wa anna ila Rabbika al-muntaha: and unto your Lord is the ultimate, final destination of all journeys.
+#### [17] Deconstructing the Three Stone Goddesses
+- *A-Fa-Ra'aytumul-Lāta wal-'Uzzā; wa Manātath-Thālithatal-Ukhrā:* Rebuking the worship of Al-Lat in Ta'if, Al-'Uzza in Nakhlah, and Manat in Qudayd.
+- *Ontological Nothingness:* Lifeless carved rocks possessing zero agency, zero life, and zero capacity to benefit or harm.
 
-#### [34] It is He Who Causes Laughter and Weeping
-- Wa annahu huwa adhaka wa abka: it is He who brings about joy and laughter and ordains tears and sorrow.
+#### [18] The Grotesque Misogynistic Double Standard
+- *A-Lakumudh-Dhakaru wa Lahul-Unthā:* Do you allocate for yourselves coveted sons while attributing despised daughters to Allah?
+- *Exposing Societal Hypocrisy:* Rebuking pagan Arabs who buried infant girls alive yet claimed the angels were daughters of God.
 
-#### [35] It is He Who Gives Death and Grants Life
-- Wa annahu huwa amata wa ahya: it is He who determines mortal death and bestows vital biological life.
+#### [19] The Crooked, Unjust Division (Qismatun Ḍīzā)
+- *Tilka Idhan Qismatun Ḍīzā:* "That is indeed an outrageously unjust, crooked, and contradictory allocation!"
+- *Moral Incoherence:* Exposing the cognitive dissonance of polytheistic mythology that insults the very Creator it claims to honor.
 
-#### [36] Sovereign Master of All Psychological and Physical Realities
-- Governing human emotional states and cosmic transitions with effortless divine wisdom.
-
-### PILLAR 10: DUALITY IN CREATION & THE LORD OF SIRIUS
-*Created Pairs Male and Female, The Second Genesis & Rabbu ash-Shi'ra*
-
-#### [37] He Created the Complementary Sexes: Male and Female
-- Wa annahu khalaqa az-zawjayni adh-dhakara wal-untha: He created the pairs from a drop of fluid emitted.
-
-#### [38] And Upon Him Rests the Inevitable Second Creation
-- Wa anna 'alayhi an-nash'ata al-ukhra: and upon Him rests the certainty of the second physical resurrection.
-
-#### [39] It is He Who Enriches and Bestows Possessions
-- Wa annahu huwa aghna wa aqna: it is He who grants independent wealth and provides lasting contentment.
-
-#### [40] He is the Lord of the Magnificent Star Sirius
-- Wa annahu huwa Rabbu ash-Shi'ra: He is the Creator and Lord of the bright star Sirius worshiped by pagans.
+#### [20] Merely Empty Coined Names: In Hiya Illā Asmā'
+- *In Hiya Illā Asmā'un Sammaytumūhā Antum wa Ābā'ukum:* "They are nothing but empty nominal labels you and your ancestors invented!"
+- *Zero Divine Authority:* *Mā Anzalallāhu Bihā Min Sulṭān*—deities created by human folklore, devoid of a shred of revealed authorization.
 
 ---
 
-## Plate 06: EXTINCTION OF ANCIENT TYRANNICAL HOSTS
-**Section:** `PLATE 06 : TYRANTS OVERTHROWN` | **Focus:** Pillars 11 & 12: Destruction of Ancient 'Ad, Thamud and Noah & Which of Your Lord's Favors Do You Doubt?
+### PILLAR 06: THE PATHOLOGY OF CONJECTURE (AZ-ZANN)
+*Following Desires, The Arrival of Guidance & The Sovereign Reality of Intercession*
 
-### PILLAR 11: ANNIHILATION OF 'AD, THAMUD & SODOM
-*'Ad the First, Thamud None Remaining, Noah's Folk Unjust & Overturning Sodom*
+#### [21] Slaves to Conjecture and Base Psychological Desires
+- *Iy-Yattabi'ūna Illaẓ-Ẓanna wa Mā Tahwal-Anfus:* They follow nothing except unvetted conjecture and the dark desires of their own egos.
+- *The Psychological Trap:* Believing what feels emotionally convenient rather than what is objectively true and verified.
 
-#### [41] He Annihilated the Ancient Mighty Nation of 'Ad
-- Wa annahu ahlaka 'Adan al-oola: it was He who wiped out the first ancient empire of 'Ad.
+#### [22] Pristine Guidance Has Already Arrived
+- *Wa La-Qad Jā'ahum Mir-Rabbihimul-Hudā:* While radiant, unambiguous guidance has already descended directly from their Lord!
+- *The Closed Excuse:* No society can plead ignorance when prophetic revelation illuminates the straight path with crystal clarity.
 
-#### [42] And Thamud, Leaving Not a Single Soul Standing
-- Wa Thamooda fa-ma abqa: and Thamud, leaving behind no trace of their arrogant civilization.
+#### [23] Does Man Possess Whatever He Wishes?
+- *Am Lil-Insāni Mā Tamannā:* "Or does human being possess whatever wishful fantasies he desires?"
+- *Reality Over Wishes:* Desiring that idols intercede or that death brings annihilation does not alter the immutable laws of reality.
 
-#### [43] And the People of Nuh Before Them: Most Iniquitous
-- Wa qawma Noohin min qablu: and the nation of Nuh of old: indeed, they were more unjust and rebellious.
-
-#### [44] And the Inverted Metropolises of Sodom Overturned
-- Wal-mu'tafikata ahwa: and the upside-down settlements of Sodom He hurled down, covering them in stones.
-
-### PILLAR 12: WHICH FAVORS OF YOUR LORD DO YOU DISPUTE?
-*Fa-bi'ayyi Ala'i Rabbika Tatamara, A Warner from Ancient Series & Imminent Doom*
-
-#### [45] Enveloped by That Which Enveloped Them
-- Fa-ghashshaha ma ghashsha: so there enveloped them that cataclysmic punishment which enveloped!
-
-#### [46] Which of Your Lord's Limitless Favors Do You Dispute?
-- Fa-bi'ayyi ala'i Rabbika tatamara: then which of the manifest bounties of your Lord will you dispute?
-
-#### [47] A Clear Warner Following the Chain of Warners
-- Hadha nadheerun minan-nudhuri al-oola: this Prophet is an earnest warner like the ancient warners of old.
-
-#### [48] The Inescapable Resonance of Historical Lessons
-- Calling contemporary humanity to awaken before the unchanging laws of divine justice strike again.
+#### [24] The Sovereign Monopoly: To Allah Belongs the First and the Last
+- *Fa-Lillāhil-Ākhiratu wal-Ūlā:* To Allah alone belongs the ultimate hereafter and the provisional first life.
+- *Regulated Intercession:* Even legions of celestial angels cannot intercede for anyone except after divine permission and pleasure (*Riḍā*).
 
 ---
 
-## Plate 07: THE APPROACHING CATACLYSM & CARELESS LAUGHTER
-**Section:** `PLATE 07 : THE APPROACHING HOUR` | **Focus:** Pillars 13 & 14: Azifati al-Azifah (The Imminent Hour), None Can Dispel It & Laughing Rather Than Weeping
+## Plate 04: THE CEILING OF MATERIALISM & VAST FORGIVENESS
+**Section:** `PLATE 04 : SECULAR HORIZONS & DIVINE MAGHFIRAH` | **Focus:** Pillars 07 & 08: The Limit of Materialist Knowledge, Minor Lapses (Al-Lamam), Vast Mercy & Banning Self-Purity (Ayāt 29–32)
 
-### PILLAR 13: AZIFATI AL-AZIFAH: THE IMMINENT HOUR
-*The Approaching Hour, None Can Dispel It Besides Allah & Piercing Warning*
+### PILLAR 07: THE HORIZON OF MATERIALIST SIGHT (MABLAGHUHUM)
+*Turning Away from the Secular Mind, Dunya as Absolute Limit & The Cosmic Register*
 
-#### [49] The Imminent Hour of Reckoning Has Drawn Near
-- Azifati al-azifah: the approaching, inescapable Day of Judgment has drawn exceedingly close!
+#### [25] Turning Away from the Secular Mind
+- *Fa-A'riḍ 'Am-Man Tawallā 'An Dhikrinā:* Gracefully turn away from whoever turns his back on divine remembrance and cosmic purpose.
+- *The Narrow Vision:* *Wa lam yurid illal-ḥayātad-dunyā*—whose entire ambition is compressed into the narrow horizon of mortal consumption.
 
-#### [50] None Besides Allah Can Unveil or Prevent It
-- Laysa laha min doonillahi kashifah: no power in creation can avert it or postpone its arrival.
+#### [26] The Sum of Their Knowledge: Mablaghuhum Minal-'Ilm
+- *Dhālika Mablaghuhum Minal-'Ilm:* "That is the absolute ceiling and outer limit of their knowledge!"
+- *The Secular Blindspot:* Brilliant in manipulating physical matter, technology, and finances, but completely blind to the eternal metaphysical realities.
 
-#### [51] Do You Marvel in Skeptical Derision at This Speech?
-- A-famin hadha al-hadeethi ta'jaboon: do you express astonished cynicism at this divine discourse?!
+#### [27] Omniscient Diagnosis of Human Hearts
+- *Inna Rabbaka Huwa A'lamu Bi-Man Ḍalla 'An Sabīlih:* Indeed, your Lord knows best who has deliberately chosen intellectual and moral straying.
+- *And Knows the Guided:* *Wa Huwa A'lamu Bi-Manihtadā*—and He holds intimate knowledge of every soul that humbly steps toward truth.
 
-#### [52] The Urgent Wake-Up Call to Complacent Souls
-- Shattering mortal procrastination before the unstoppable advance of the final cosmic Hour.
-
-### PILLAR 14: LAUGHING IN ARROGANCE (SAMIDOON)
-*Tadhakoon wa La Tabkoon, Samidoon Wasteful Amusement & Breaking Frivolity*
-
-#### [53] You Laugh Carelessly Rather Than Weep in Awe
-- Wa tadhakoona wa la tabkoon: you indulge in hollow laughter and mock rather than weeping in reverent awe!
-
-#### [54] Amused in Careless, Distracted Complacency (Samidoon)
-- Wa antum samidoon: while you strut around in distracted, negligent amusement and pride.
-
-#### [55] The Tragic Delusion of Earthly Frivolity
-- Wasting precious earthly breaths on superficial distractions while eternity hangs in the balance.
-
-#### [56] The Sudden Interruption of the Sovereign Decree
-- Bringing mortal hearts face to face with the solemn grandeur of absolute accountability.
+#### [28] Cosmic Sovereignty: To Allah Belongs the Heavens and Earth
+- *Wa Lillāhi Mā Fis-Samāwāti wa Mā Fil-Arḍ:* To Allah alone belongs every molecule, planet, and life form across the cosmic expanse.
+- *Perfect Moral Recompense:* Recompensing evil-doers for their crimes and rewarding people of spiritual excellence (*Iḥsān*) with supreme beauty.
 
 ---
 
-## Plate 08: THE CROWNING UNIVERSAL SUJOOD: FASJUDOO!
-**Section:** `PLATE 08 : UNIVERSAL PROSTRATION` | **Focus:** Pillars 15 & 16: Fasjudoo Lillahi Wa'budoo, The Historic Collective Prostration & Living Surrender to God
+### PILLAR 08: VAST FORGIVENESS & BANNING SELF-PURITY
+*Kabā'iral-Ithm, Minor Lapses (Al-Lamam), Wāsi'ul-Maghfirah & Fa-Lā Tuzakkū Anfusakum*
 
-### PILLAR 015: THE HISTORIC PROSTRATION IN MAKKAH
-*Fasjudoo Lillahi, Pagans and Believers Knelt Together & Overwhelming Majesty*
+#### [29] Avoiding the Major Sins and Obscenities
+- *Alladhīna Yajtanibūna Kabā'iral-Ithmi wal-Fawāḥish:* Those who systematically avoid major destructive crimes, murder, usury, and sexual immorality.
+- *Guarding the Boundaries:* Building strong moral defenses around the personal life and the social community.
 
-#### [57] Prostrate Unto Allah and Worship Him Alone!
-- Fasjudoo lillahi wa'budoo: fall down therefore in humble prostration unto Allah and worship Him!
+#### [30] Minor Human Lapses (Al-Lamam) Expiated
+- *Illal-Lamam:* Except for fleeting, minor human lapses and unintentional missteps that do not harden into permanent habits.
+- *The Wash of Prayer:* Daily prayers, charity, and sincere remorse automatically wash away the dust of minor errors.
 
-#### [58] The Historic Prostration at the Ka'bah
-- The unforgettable moment when the Prophet recited this verse and prostrated, shaking Makkah.
+#### [31] The Vastness of Divine Forgiveness: Wāsi'ul-Maghfirah
+- *Inna Rabbaka Wāsi'ul-Maghfirah:* "Indeed, your Sovereign Lord is boundless and vast in His ocean of forgiveness!"
+- *No Despair in Islam:* The door of mercy remains wide open; the sincere repentant is greeted by divine joy, not bureaucratic rejection.
 
-#### [59] Believers, Pagans, and Jinn Prostrated Together
-- The divine eloquence was so overwhelming that even pagan chieftains fell to the dust in prostration!
-
-#### [60] The Unconditional Surrender of the Human Ego
-- Mortal arrogance collapsed instantaneously before the thunderous truth of the Word of God.
-
-### PILLAR 16: LIVING SURRENDER TO DIVINE MAJESTY
-*Sujood as the Highest Station, Forehead in Dust & Sealing An-Najm in Devotion*
-
-#### [61] The Highest Pinnacle of Spiritual Nearness
-- The Prophet ﷺ taught: The closest a servant ever comes to his Lord is while he is in prostration.
-
-#### [62] Placing the Forehead in the Dust of Humility
-- Surrendering the highest physical organ in adoration before the transcendent Sovereign.
-
-#### [63] Sealing Surah An-Najm in Uncompromised Tawhid
-- Culminating the ascension from the star downwards to the ultimate submission of the heart.
-
-#### [64] A Timeless Call Echoing Through the Centuries
-- Inviting every soul across every generation to kneel in gratitude before the Creator of the cosmos.
+#### [32] The Ban on Self-Righteousness: Fa-Lā Tuzakkū Anfusakum
+- *Fa-Lā Tuzakkū Anfusakum:* "So do not claim moral purity for yourselves; He knows best who truly possesses Taqwa!"
+- *Purging Spiritual Narcissism:* Never look down upon struggling sinners; God evaluates the secret sincerity hidden beneath human actions.
 
 ---
+
+## Plate 05: THE SCROLLS OF ABRAHAM & MOSES
+**Section:** `PLATE 05 : ANCIENT COVENANTS & INDIVIDUAL ACCOUNTABILITY` | **Focus:** Pillars 09 & 10: The Scriptures of Moses, Abraham Who Fulfilled (Waffā), No Burden-Bearer & Human Striving Seen (Ayāt 33–42)
+
+### PILLAR 09: THE PRIMORDIAL COVENANT OF ABRAHAM & MOSES
+*Ṣuḥufi Mūsā, Ibrāhīmalladhī Waffā & The Abolition of Inherited Guilt*
+
+#### [33] Have You Seen Him Who Turned Away?
+- *A-Fa-Ra'aytalladhī Tawallā:* Look at the transactional hypocrite who turned his back, gave a tiny bit of charity, then rigidly clutched his fist (*Akdā*).
+- *The Stingy Soul:* Fearful of losing wealth, using religious duty as a token show rather than deep moral surrender.
+
+#### [34] Does He Possess Knowledge of the Unseen?
+- *A-'Indahū 'Ilmul-Ghaybi Fa-Huwa Yarā:* Does he possess direct vision into the unseen archives of destiny, knowing he is safe?
+- *The Delusion of Presumption:* Assuming salvation while withholding mercy from fellow human beings.
+
+#### [35] The Sacred Ancient Scrolls of Moses
+- *Am Lam Yunabba' Bimā Fī Ṣuḥufi Mūsā:* Was he never informed of the foundational truths preserved in the earliest revelations of Musa?
+- *Continuity of Law:* The ethical foundations of Islam are identical to the primordial revelations given to ancient patriarchs.
+
+#### [36] Abraham Who Met Every Covenant (Waffā)
+- *Wa Ibrāhīmalladhī Waffā:* And the sublime patriarch Ibrahim, who fulfilled every divine trial, sacrifice, and covenant with absolute fidelity!
+- *The Gold Standard:* Modeling uncompromising monotheism, radical hospitality, and readiness to surrender life for God.
+
+---
+
+### PILLAR 10: THE CHARTER OF ABSOLUTE ACCOUNTABILITY
+*Lā Taziru Wāzirah, Laysa Lil-Insāni Illā Mā Sa'ā & Sa'yuhū Sawfa Yurā*
+
+#### [37] No Soul Bears the Burden of Another
+- *Allā Taziru Wāziratuw-Wizra Ukhrā:* "That no burdened soul shall ever carry the sins, liabilities, or guilt of another!"
+- *Abolishing Original Sin:* Completely dismantling inherited ancestral curses, original guilt, or vicarious atonement; every soul stands on its own integrity.
+
+#### [38] Man Possesses Nothing Except What He Strived For
+- *Wa An Laysa Lil-Insāni Illā Mā Sa'ā:* "And that human beings possess nothing in the cosmic registry except that which they actively strived for!"
+- *The Dignity of Effort:* Intentional striving (*Sa'y*) is the only true currency recognized before the Creator; pedigree offers zero credit.
+
+#### [39] Human Striving Shall Be Openly Displayed
+- *Wa Anna Sa'yahū Sawfa Yurā:* "And that his striving, sacrifices, and hidden labors will be openly seen and unveiled before the cosmic court!"
+- *The Video of Life:* Not a single sleepless night, quiet tear, or hidden act of justice is lost to history.
+
+#### [40] Recompensed with the Fullest Recompense (Al-Awfā)
+- *Thumma Yujzāhul-Jazā'al-Awfā:* Then he will be compensated with the absolute fullest, unmitigated, and generous wage.
+- *The Final Destination:* *Wa anna ilā Rabbikal-muntahā*—and that to your Sovereign Lord alone is the final culmination of all journeys!
+
+---
+
+## Plate 06: THE COSMIC POLARITIES OF EXISTENCE
+**Section:** `PLATE 06 : THE DIALECTICS OF PROVIDENCE` | **Focus:** Pillars 11 & 12: Causing Laughter and Tears, Causing Death and Life, Embryonic Duality & Lord of the Dog Star (Ayāt 43–49)
+
+### PILLAR 11: THE PSYCHOLOGICAL & BIOLOGICAL OPPOSITES
+*Aḍḥaka wa Abkā, Amāta wa Aḥyā & The Embryonic Architecture of Gender*
+
+#### [41] The Author of Human Laughter and Tears
+- *Wa Annahū Huwa Aḍḥaka wa Abkā:* "And that it is He alone who causes laughter and causes weeping!"
+- *The Emotional Spectrum:* Human joy, tears of grief, psychological relief, and emotional nuance are engineered by the Divine Artist.
+
+#### [42] The Master of Biological Death and Life
+- *Wa Annahū Huwa Amāta wa Aḥyā:* "And that it is He alone who inflicts biological death and resurrects into eternal life!"
+- *The Breath of Life:* The transition across the biological threshold occurs solely by divine decree, beyond medical control.
+
+#### [43] The Creation of the Dual Sexes: Male and Female
+- *Wa Annahū Khalaqaz-Zawjaynid-Dhakara wal-Unthā:* "And that He engineered the two complementary sexes: the male and the female!"
+- *The Genetic Signature:* Calibrating biological reproduction, emotional interdependence, and genetic diversity to sustain human civilization.
+
+#### [44] Originating from a Minute Emitted Drop (Nuṭfah)
+- *Min Nuṭfatin Idhā Tumnā:* "Originating from a minute sperm-drop when it is emitted into the womb!"
+- *Humility in Origin:* How can an entity engineered from a microscopic drop of fluid swell with cosmic pride against its Creator?
+
+---
+
+### PILLAR 12: THE SECOND CREATION & THE LORD OF SIRIUS
+*An-Nash'atal-Ukhrā, Enriches and Suffices & Rabbu-sh-Shi'rā Dethroned*
+
+#### [45] The Guarantee of the Second Resurrection
+- *Wa Anna 'Alayhin-Nash'atal-Ukhrā:* "And that upon Him is the absolute obligation to bring forth the Second Resurrection!"
+- *The Completing Act:* Creating mortal life was the prelude; bringing forth the eternal world of justice is the divine guarantee.
+
+#### [46] The Bestower of Boundless Wealth and Contentment
+- *Wa Annahū Huwa Aghnā wa Aqnā:* "And that it is He alone who enriches with fortune and bestows enduring contentment (*Aqnā*)!"
+- *True Wealth:* True enrichment is not merely overflowing gold, but an inner spirit preserved in peace and sufficiency.
+
+#### [47] The True Sovereign: Lord of the Dog Star (Sirius)
+- *Wa Annahū Huwa Rabbu-sh-Shi'rā:* "And that He alone is the Sovereign Lord of the blazing star Sirius (*Ash-Shi'rā*)!"
+- *Dethroning Astrolatry:* Ancient Egyptians and Arabian tribes worshipped Sirius as a source of fate; the Qur'an proclaims: the star is merely a created servant!
+
+#### [48] The Master of the Entire Cosmic Canopy
+- *Pure Monotheism:* No star, constellation, planetary alignment, or astrological sign holds independent influence over human destiny.
+- *The Return of Reason:* Looking through the glittering cosmos to worship the Unseen Architect who ignited the stars.
+
+---
+
+## Plate 07: THE Graveyard OF ANCIENT TYRANTS
+**Section:** `PLATE 07 : HISTORICAL RUINS & VANISHED EMPIRES` | **Focus:** Pillars 13 & 14: Annihilation of Ancient 'Ad, Thamud Left with Nothing, People of Nuh & The Overturned Cities (Ayāt 50–55)
+
+### PILLAR 13: THE ANNIHILATION OF ANCIENT SUPERPOWERS
+*Ahlaka 'Ādanil-Ūlā, Thamūda Fa-Mā Abqā & The Defiant Tyranny of Nuh's People*
+
+#### [49] The Destruction of the Ancient First 'Ad
+- *Wa Annahū Ahlaka 'Ādanil-Ūlā:* "And that He utterly obliterated the first ancient civilization of 'Ad!"
+- *Monuments in Dust:* Their towering architectural pillars (*Dhātil-'Imād*) and physical stature could not shield them from the shrieking gale.
+
+#### [50] Thamud Wiped Out Without a Trace (Fa-Mā Abqā)
+- *Wa Thamūda Fa-Mā Abqā:* "And He pulverized Thamud so completely that He left not a single survivor remaining!"
+- *The Silence of the Cliffs:* Their carved stone palaces in the desert canyons remain silent tombs testifying to their defiance.
+
+#### [51] The People of Nuh: Deeply Unjust and Transgressive
+- *Wa Qawma Nūḥim-Min Qabl; Innahum Kānū Hum Aẓlama wa Aṭghā:* Long before them, the people of Nuh were even more tyrannical and transgressive.
+- *Nine Centuries of Defiance:* Submerged in the universal deluge after exhausting nine and a half centuries of prophetic mercy.
+
+#### [52] The Immutable Retributive Law
+- *Historical Symmetry:* Tyranny inevitably triggers civilizational collapse; moral corruption is the universal vector of imperial extinction.
+- *The Warning to Makkah:* If mighty ancient empires could not withstand divine justice, what hope protects the fragile merchant oligarchy?
+
+---
+
+### PILLAR 14: THE OVERTURNED CITIES OF SODOM (AL-MU'TAFIKAH)
+*Al-Mu'tafikata Ahwā, Covered by That Which Covered & Which Favors Do You Doubt?*
+
+#### [53] The Cataclysm of the Overturned Towns
+- *Wal-Mu'tafikata Ahwā:* "And the overturned metropolises of Sodom He cast down from the sky!"
+- *Tectonic Inversion:* The cities were lifted by angelic power, inverted upside down, and slammed into subterranean craters.
+
+#### [54] Covered by That Which Covered Them
+- *Fa-Ghash-shāhā Mā Ghash-shā:* "So there covered them that which covered them of rain of baked brimstone!"
+- *Aesthetic Horror:* An overwhelming, apocalyptic storm sealing their memory under the mineralized waters of the Dead Sea.
+
+#### [55] This is a Warner from the Ancient Lineage
+- *Hādhā Nadhīrum-Minan-Nudhuril-Ūlā:* "This Prophet Muhammad is a solemn warner standing in the noble line of the ancient warners!"
+- *No Historical Novelty:* Delivering the timeless, universal message of monotheism that has echoed across human history.
+
+#### [56] Which of the Favors of Your Lord Will You Dispute?
+- *Fa-Bi-Ayyi Ālā'i Rabbika Tatamārā:* "So which of the miraculous favors of your Lord do you stubbornly doubt and dispute?"
+- *The Grateful Mind:* Cosmic preservation, moral guidance, and historical warnings are all manifestations of profound divine mercy.
+
+---
+
+## Plate 08: THE APPROACHING HOUR & THE UNIVERSAL SUJŪD
+**Section:** `PLATE 08 : ESCHATOLOGICAL APPROACH & PROSTRATION` | **Focus:** Pillars 15 & 16: Azifatil-Āzifah, None to Lift It, Laughing Instead of Weeping & Fall Prostrate in Worship (Ayāt 56–62)
+
+### PILLAR 15: THE APOCALYPTIC TOLL: AZIFATIL-ĀZIFAH
+*The Approaching Hour Has Drawn Near, Laysa Lahā Min Dūnillāh & Wasted Days in Vanity*
+
+#### [57] The Approaching Day Has Approached!
+- *Azifatil-Āzifah:* "The rapidly Approaching Day of Resurrection has drawn intimately near!"
+- *The Ticking Horizon:* Earth's civilizational clock has entered its final moments; the hour of accounting is upon us.
+
+#### [58] None Beside Allah Can Dispel or Postpone It
+- *Laysa Lahā Min Dūnillāhi Kāshifah:* "None besides Allah can reveal it, delay it, lift its terror, or avert its landfall!"
+- *Absolute Finality:* All secular powers, technological systems, and human institutions stand completely paralyzed before its arrival.
+
+#### [59] Do You Marvel in Skepticism at This Discourse?
+- *A-Fa-Min Hādhal-Ḥadīthi Ta'jabūn:* "Do you express cynical astonishment and incredulous mockery at this transcendent Qur'an?"
+- *The Tragedy of Scorn:* Treating the most profound revelation in history as an object of amusement and debate.
+
+#### [60] Laughing Heedlessly While You Should Weep
+- *Wa Taḍḥakūna wa Lā Tabkūn:* "And you laugh in careless mockery while you ought to be weeping in terror over your souls!"
+- *Psychological Realism:* Sarcastic laughter is the defense mechanism of the terrified denier trying to suppress conscience.
+
+---
+
+### PILLAR 16: THE PROSTRATION THAT SHOOK MAKKAH: FASJUDŪ LILLĀH
+*Playing Heedlessly (Sāmidūn), The Universal Command & The Ka'bah Falling Prostrate*
+
+#### [61] Wasting Life in Arrogant Diversion (Sāmidūn)
+- *Wa Antum Sāmidūn:* "While you waste your precious days singing idly, raising your heads in heedless pride!"
+- *Sāmidūn:* The tragic posture of humanity—partying on the deck of a sinking ship, blind to the approaching iceberg.
+
+#### [62] The Cataclysmic Imperial Command: Fasjudū Lillāh!
+- *Fa-sjudū Lillāhi Wa'budū:* "So fall down in humble prostration unto Allah alone, and worship Him in total surrender!"
+- *The Climax of Surrender:* Placing the highest, most honored part of human anatomy—the forehead—flat upon the humble dust before God.
+
+#### [63] The Historical Prostration That Shook Makkah
+- *The Day Makkah Bowed:* When the Prophet recited this verse at the Ka'bah, the sheer majesty brought the entire assembly to the ground.
+- *The Involuntary Bow:* Polytheist chieftains, enslaved believers, and desert elders fell together into spontaneous Sujūd, overwhelmed by truth!
+
+#### [64] The Resounding Seal of An-Najm
+- *The Ultimate Victory of Tawhid:* Closing the majestic symphony of An-Najm with the triumph of prostration over arrogance.
+- *The Return of the Believer:* Stepping forward into existence with a forehead that bows only to the Creator of the stars, free from all worldly fear.

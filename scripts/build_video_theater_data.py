@@ -232,9 +232,17 @@ def build_all():
         surah_m = re.search(r'Surah Examined:\s*\*?([^\n\*]+)', script_content)
         surah_desc = surah_m.group(1).strip() if surah_m else f"Surah {SURAH_NAMES.get(ep_num, str(ep_num))}"
         
-        # Paths
-        master_mp4_rel = f"10_VIDEO/renders/QURAN-COMEBACK-EP{ep_num:02d}-FULL-MASTER.mp4"
-        short_mp4_rel = f"10_VIDEO/renders/QURAN-COMEBACK-EP{ep_num:02d}-SHORT-001A.mp4"
+        # Paths - canonical campaign structure first, then fallback
+        canonical_master = f"10_VIDEO/renders/COME_BACK_TO_QURAN/EP{ep_num:02d}/QURAN-COMEBACK-EP{ep_num:02d}-FULL-MASTER.mp4"
+        canonical_short = f"10_VIDEO/renders/COME_BACK_TO_QURAN/EP{ep_num:02d}/QURAN-COMEBACK-EP{ep_num:02d}-SHORT-001A.mp4"
+        
+        if os.path.exists(os.path.join(ROOT_DIR, canonical_master)):
+            master_mp4_rel = canonical_master
+            short_mp4_rel = canonical_short
+        else:
+            master_mp4_rel = f"10_VIDEO/renders/QURAN-COMEBACK-EP{ep_num:02d}-FULL-MASTER.mp4"
+            short_mp4_rel = f"10_VIDEO/renders/QURAN-COMEBACK-EP{ep_num:02d}-SHORT-001A.mp4"
+            
         audio_mp3_rel = f"11_AUDIO/EP{ep_num:02d}_audio.mp3"
         vtt_rel = f"10_VIDEO/captions/EP{ep_num:02d}_subtitles.vtt"
         
@@ -245,9 +253,14 @@ def build_all():
         
         # Fallback single-digit check if needed
         if not os.path.exists(master_mp4_abs):
-            master_mp4_rel = f"10_VIDEO/renders/QURAN-COMEBACK-EP{ep_num}-FULL-MASTER.mp4"
+            fallback_master = f"10_VIDEO/renders/COME_BACK_TO_QURAN/EP{ep_num:02d}/QURAN-COMEBACK-EP{ep_num}-FULL-MASTER.mp4"
+            if os.path.exists(os.path.join(ROOT_DIR, fallback_master)):
+                master_mp4_rel = fallback_master
+                short_mp4_rel = f"10_VIDEO/renders/COME_BACK_TO_QURAN/EP{ep_num:02d}/QURAN-COMEBACK-EP{ep_num}-SHORT-001A.mp4"
+            else:
+                master_mp4_rel = f"10_VIDEO/renders/QURAN-COMEBACK-EP{ep_num}-FULL-MASTER.mp4"
+                short_mp4_rel = f"10_VIDEO/renders/QURAN-COMEBACK-EP{ep_num}-SHORT-001A.mp4"
             master_mp4_abs = os.path.join(ROOT_DIR, master_mp4_rel)
-            short_mp4_rel = f"10_VIDEO/renders/QURAN-COMEBACK-EP{ep_num}-SHORT-001A.mp4"
             short_mp4_abs = os.path.join(ROOT_DIR, short_mp4_rel)
             audio_mp3_rel = f"11_AUDIO/EP{ep_num}_audio.mp3"
             audio_mp3_abs = os.path.join(ROOT_DIR, audio_mp3_rel)

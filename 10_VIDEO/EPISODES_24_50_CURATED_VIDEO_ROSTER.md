@@ -288,7 +288,7 @@ verification_status: "100% Verified & Certified (Passed QA Audit)"
 |:---:|:---:|:---|:---|:---:|:---|
 | **1** | `41:11` | The primordial cosmos coming together in willing obedience to Allah | `EP05_SCENE01.mp4` | `918eeaf7` | High mountain peaks wrapped in crisp winter frost. Cold mist drifts through... |
 | **2** | `41:37` | Sun and moon bowing in obedience, cosmic dawn breaking over peaks | `EP05_SCENE05.mp4` | `d1a3f09b` | Endless golden sand dunes sculpted by wind ripples at first light. Gentle d... |
-| **3** | `41:39` | Dead earth quivering and swelling with life upon rain descent | `EP09_SCENE04.mp4` | `85ddc455` | An exquisite Bird of Paradise (Cenderawasih) perched on a moss-covered bran... |
+| **3** | `41:39` | Dead earth quivering and swelling with life upon rain descent | `Raindrops_transform_dry_mud_into…_20260919093425.mp4` | `NEW-CLIP` | Macro time-lapse of crystalline raindrops striking cracked parched desert clay, soil absorbing water and sprouting vibrant emerald shoots and desert wildflowers... |
 | **4** | `41:53` | Showing divine signs on the far horizons and within the soul | `EP05_SCENE03.mp4` | `682aaf11` | An ancient gnarled olive tree rooted deep in rocky Mediterranean soil. Silv... |
 | **5** | `41:34` | Repelling harshness with gentle grace, leaf floating on peaceful pool | `ep24_scene03.mp4` | `3f6123a0` | Single green olive leaf gently floating on crystal-clear spring water pool ... |
 
@@ -300,7 +300,7 @@ verification_status: "100% Verified & Certified (Passed QA Audit)"
 
 | Scene | Ayah | Thematic Ayah Reality | Curated Archive Clip | Hash | Semantic Match & Imagery |
 |:---:|:---:|:---|:---|:---:|:---|
-| **1** | `42:19` | Subtle and gentle is Allah with His servants, mist along mountain stream | `Ocean_dawn_with_sea_mist_20260910201340.mp4` | `1fb87f88` | Ocean coastline at dawn with soft morning sea mist rolling gently over calm... |
+| **1** | `42:19` | Subtle and gentle is Allah with His servants, providing without measure | `Songbird_eating_berries_and_drin…_20260919092633.mp4` | `NEW-CLIP` | Telephoto slow-motion of wild songbird on dewy olive branch delicately eating berries, drinking dew droplets, and spreading wings in reliance (Tawakkul)... |
 | **2** | `42:28` | Sending down rain after human despair, spreading mercy across fields | `Rain_falling_on_stone_basin_20260910203041.mp4` | `9583534a` |  |
 | **3** | `42:32` | Ships gliding through tranquil ocean waves like towering landmarks | `EP09_SCENE02.mp4` | `0b072cd9` | Sunbeams penetrating deep azure waters as a massive synchronized school of ... |
 | **4** | `42:38` | Community affairs settled in serene shared courtyard and consultation | `Stone_courtyard_with_reflection_…_202609080937.mp4` | `ca8fb49e` | Peaceful minimalist stone courtyard with reflective still water basin refle... |
@@ -329,7 +329,7 @@ verification_status: "100% Verified & Certified (Passed QA Audit)"
 | Scene | Ayah | Thematic Ayah Reality | Curated Archive Clip | Hash | Semantic Match & Imagery |
 |:---:|:---:|:---|:---|:---:|:---|
 | **1** | `44:3` | The blessed night of decree, deep starry universe in solemn quiet | `ep24_scene01_stormy_ocean.mp4` | `11db85b9` | Midnight storm over the deep open ocean. Towering dark waves crashing over ... |
-| **2** | `44:10` | Atmospheric mist and clouds rolling over barren desert horizons | `EP08_SCENE05.mp4` | `74a234de` | Immovable ancient carved sandstone facade of Hegra in Al-Ula standing in si... |
+| **2** | `44:10` | The day the sky brings visible smoke and cosmic cataclysm | `Lava_flowing_into_ocean_20260919081936.mp4` | `NEW-CLIP` | Fiery volcanic lava cascading into boiling dark ocean surf, towering clouds of white steam and dark smoke billowing into the sky... |
 | **3** | `44:24` | Leaving the parted sea at peace as divine justice is fulfilled | `Ep21_scene01.mp4` | `3fba8dcd` | Submerged camera skimming 2 meters beneath heavy midnight ocean swells. Dee... |
 | **4** | `44:29` | Neither heaven nor earth wept for tyrants, immovable mountain ridges | `Mountain_stream_flowing_over_stones_202609080917.mp4` | `d4e86d5b` | Crystal clear mountain stream water flowing smoothly over mossy rounded riv... |
 | **5** | `44:52` | The righteous dwelling in secure sanctuaries among pure fresh springs | `EP02_SCENE02.mp4` | `e1911db5` | Vast, serene minimalist stone mosque courtyard at early sunrise. Elegant ge... |
@@ -357,7 +357,7 @@ verification_status: "100% Verified & Certified (Passed QA Audit)"
 | Scene | Ayah | Thematic Ayah Reality | Curated Archive Clip | Hash | Semantic Match & Imagery |
 |:---:|:---:|:---|:---|:---:|:---|
 | **1** | `46:15` | Spiritual maturity at forty years, prayer of gratitude in olive grove | `Stone_pathway_through_olive_grove_202609080940.mp4` | `f9fd41d0` | Ancient stone pathway winding through sunlit peaceful Mediterranean olive g... |
-| **2** | `46:24` | Approaching storm cloud rolling over sandstone desert canyons | `EP05_SCENE04.mp4` | `4b6c093a` | Boundless crystalline desert night sky packed with billions of natural star... |
+| **2** | `46:21` | Warning the people of Ad in the winding sand dunes (Al-Ahqaf) | `Camels_walking_on_sand_dune_20260919080850.mp4` | `NEW-CLIP` | Noble dromedary camels walking rhythmically along the curving crest of monumental desert sand dunes at sunset, casting long elegant shadows across rippled sand... |
 | **3** | `46:27` | Fallen monuments of arrogant nations etched in ancient stone facades | `ep21_scene04.mp4` | `6b5ce88a` | Macro shot of an ancient, weathered granite boulder. In a narrow, razor-thi... |
 | **4** | `46:29` | The Jinn listening with breathless attention to the opened Qur'an | `Sunbeams_through_mosque_stone_ar…_20260910203025.mp4` | `567f6201` | Warm volumetric sunbeams cutting through ancient stone arched arcade on whi... |
 | **5** | `46:35` | Enduring patience like the Messengers of Determination, rocky ridge | `Mountain_pathway_winding_upward_…_202609080942.mp4` | `e7717581` | Rugged high mountain pathway winding upward along rocky ridge toward open s... |

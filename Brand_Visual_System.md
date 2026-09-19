@@ -1315,6 +1315,72 @@ If the Ayah or Surah passage conveys:
 
 ---
 
+# 40D. Zero-Credit Local Vertical Derivation Mandate
+
+**Directive Origin:** User Mandate (September 2026)  
+**Applicability:** Mandatory across all video generation, storyboarding, and rendering pipelines.
+
+### Core Policy Rules:
+1. **Never Burn Cloud Credits on Separate Vertical Generations:**
+   - Agents and human operators must **NEVER** generate separate vertical (9:16) video clips inside Google Flow, Runway, Kling, or external cloud generation engines if a 16:9 widescreen master already exists.
+   - Cloud AI video credits must be strictly conserved by generating **only one master 16:9 HD clip** per scene.
+2. **Mandatory Local FFmpeg Smart Framing:**
+   - All 9:16 vertical shorts, reels, and story formats must be derived **locally on premise at zero credit cost** using high-quality centered or pan-scanned FFmpeg cropping:
+     ```bash
+     ffmpeg -y -i input_16x9.mp4 -vf "crop=in_h*9/16:in_h:(in_w-in_h*9/16)/2:0,scale=720:1280:flags=lanczos" -c:v libx264 -preset slow -crf 20 -c:a copy output_9x16.mp4
+     ```
+3. **Master Vault Preservation:**
+   - Whenever a raw Google Flow or AI clip is added to the studio vault, its 9:16 vertical counterpart must be derived locally immediately, named with the `_VERTICAL_9x16.mp4` suffix, and cataloged alongside the master.
+
+---
+
+# 40E. Mandatory Video Render Directory Hierarchy & Asset Housing Mandate
+
+**Directive Origin:** User Mandate (September 2026)  
+**Authority:** Master Operating Policy for `AGENT-00`, `AGENT-08`, `AGENT-10`, `AGENT-16`, and all rendering scripts.
+
+### 1. Canonical Hierarchy Architecture:
+Every video file generated, assembled, or rendered within Huurs Studio must be stored strictly within its corresponding **Campaign** and **Episode** subfolder under `10_VIDEO/renders/`:
+
+```text
+10_VIDEO/renders/
+├── <CAMPAIGN_NAME>/                   # e.g. COME_BACK_TO_QURAN/
+│   ├── EP01/                          # Dedicated Episode Folder
+│   │   ├── QURAN-COMEBACK-EP01-FULL-MASTER.mp4      # Master 16:9 Landscape Video (720p)
+│   │   ├── QURAN-COMEBACK-EP01-SHORT-001A.mp4       # Vertical Derivative Short (9:16 720p)
+│   │   ├── QURAN-COMEBACK-VEO-001-SCENE01.mp4       # Episode Scene Clips
+│   │   ├── ep01_master_subtitles.ass                # Subtitle & Caption Assets
+│   │   └── audit_frames/                            # QA Audit Frame Captures
+│   ├── EP02/
+│   │   └── ...
+│   └── EP50/
+│       ├── QURAN-COMEBACK-EP050-FULL-MASTER.mp4
+│       └── QURAN-COMEBACK-EP050-SHORT-001A.mp4
+└── VAULT/                             # Shared Generative Vault & Raw B-Roll
+    ├── Birds_gliding_over_waterfall_20260910203353.mp4
+    ├── Camels_walking_on_sand_dune_20260919080850.mp4
+    ├── Camels_walking_on_sand_dune_20260919080850_VERTICAL_9x16.mp4
+    ├── Lava_flowing_into_ocean_20260919081936.mp4
+    ├── Mountain_stream_flowing_over_stones_202609080917.mp4
+    ├── Raindrops_transform_dry_mud_into…_20260919093425.mp4
+    ├── Songbird_eating_berries_and_drin…_20260919092633.mp4
+    └── ...
+```
+
+### 2. Operational Rules & Enforcement:
+1. **Zero Root Clutter:**
+   - From this date forward, no rendering script, video agent, or manual export may dump raw master video files directly into the root `10_VIDEO/renders/` directory without placing them into their respective `EP{XX}` or `VAULT` subfolder.
+2. **Strict Folder Taxonomy:**
+   - Each campaign must have its own capitalized snake-case directory (e.g. `COME_BACK_TO_QURAN`).
+   - Episodes must follow the zero-padded two-digit convention (`EP01`, `EP02`, ... `EP50`).
+3. **Shared Raw Stock in `VAULT/`:**
+   - Raw, unedited footage generated from Google Flow or text-to-video engines before assembly into specific episodes belongs in `10_VIDEO/renders/VAULT/`.
+   - Once a scene is curated or cut for a specific episode, any episode-specific cuts or symlinks must reside in `10_VIDEO/renders/<CAMPAIGN>/EP<XX>/`.
+4. **Symlink Compatibility Layer:**
+   - To guarantee zero breaking changes for existing web players (`theater.html`), manifests (`seasons_manifest.json`), and database queues, root symlinks may be maintained pointing into the structured subfolders. All new code must reference the canonical subfolder paths directly.
+
+---
+
 # 41. Transition System
 
 Preferred:

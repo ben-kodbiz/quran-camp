@@ -1,286 +1,365 @@
 # Surah At-Tur: Master Mindmap Knowledge Architecture
-### 16:9 Landscape Cartography • 8 Plates • 16 Thematic Pillars • 64 Analytical Cards
-**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Ibn al-Qayyim)
-**Operating Principle:** Read. Reflect. Return.
+### 16:9 Landscape Cartography • Dual-Engine Ultra-Deep Edition (8 Plates • 16 Thematic Pillars • 64 Analytical Cards)
+**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Biqa'i) + Audio Archive Lectures (2 Foundation Dispatches, 40m 50s)  
+**Operating Principle:** READ. REFLECT. RETURN.  
+**Cartographic Registry:** `07-TUR-MM-001`  
 
 ---
 
-## Plate 01: THE FIVE SACRED OATHS & THE INEVITABLE TORMENT
-**Section:** `PLATE 01 : THE SACRED OATHS` | **Focus:** Pillars 01 & 02: The Five Oaths (Sinai, Inscribed Book, Ka'bah, Canopy & Sea) & The Inevitable Fall of Doom
+## Plate 01: THE FIVE SACRED OATHS & THE IRREVERSIBLE DECREE
+**Section:** `PLATE 01 : SACRED SANCTA & COSMIC OATHS` | **Focus:** Pillars 01 & 02: Mount Sinai, Inscribed Parchment, Frequented Celestial House, Raised Canopy & Swelling Ocean (Ayāt 1–8)
 
-### PILLAR 01: THE FIVE COSMIC AND LITURGICAL OATHS
-*Wat-Tur, Kitabin Mastoor, Baytil-Ma'moor, Saqfil-Marfoo' & Bahril-Masjoor*
+### PILLAR 01: THE FIVE TERRESTRIAL & CELESTIAL SANCTA
+*Waṭ-Ṭūr, Kitābim-Masṭūr, Al-Baytil-Ma'mūr, As-Saqfil-Marfū' & Al-Baḥril-Masjūr*
 
-#### [01] By the Mount of Sinai (Wat-Tur)
-- Wat-tur: by the blessed mountain of revelation where Moses spoke directly with the Divine.
+#### [01] The Sacred Granite Mountain: Waṭ-Ṭūr
+- *Mount Sinai Consecrated:* Swearing by the sacred mountain where Musa experienced direct divine speech (*Kalāmullāh*).
+- *The Mountain of Law:* Anchoring the revelation in the historical continuum of prophetic covenants.
 
-#### [02] By the Inscribed Sacred Scripture
-- Wa kitabin mastoor: by the eternal scripture inscribed on unrolled parchment of light.
+#### [02] The Inscribed Scroll on Unrolled Vellum
+- *Wa Kitābim-Masṭūr Fī Raqqim-Manshūr:* By a sacred scripture inscribed with precision on radiant unrolled parchment.
+- *The Open Ledger:* Signifying the primordial Torah, the Holy Qur'an, and the celestial archetypal Preserved Tablet (*Al-Lawḥ al-Maḥfūẓ*).
 
-#### [03] By the Much-Frequented House (Al-Bayt al-Ma'moor)
-- By the celestial sanctuary directly above the Ka'bah where seventy thousand angels pray daily.
+#### [03] The Frequented Celestial House (Al-Bayt al-Ma'mūr)
+- *Wal-Baytil-Ma'mūr:* The heavenly Ka'bah situated in the 7th heaven directly perpendicular to Makkah's sanctuary.
+- *The Unbroken Worship:* 70,000 distinct angels enter daily to circumambulate and worship, never returning until the Day of Resurrection.
 
-#### [04] By the Raised Ceiling & Swelling Ocean
-- By the vaulted canopy of heaven and the swelling ocean filled with roaring subterranean fire.
-
-### PILLAR 02: THE INEVITABLE DESCENT OF PUNISHMENT
-*Inna 'Adhaba Rabbika la-Waqi', None Can Avert It & Sky Shaking with Tremors*
-
-#### [05] The Retribution of Your Lord is Inevitable
-- Inna 'adhaba Rabbika la-waqi': indeed, the threatened punishment of your Lord will surely come to pass!
-
-#### [06] None Has Power to Ward It Off
-- Ma lahu min dafi': there is no power in creation capable of averting, blocking, or preventing it.
-
-#### [07] The Day the Sky Shakes with Violent Motion
-- On the Day when the heavens shudder and reel with tremendous cosmic convulsions.
-
-#### [08] And Mountains Move Shifting Away
-- And the massive stabilizing mountains dissolve, moving away like drifting clouds of dust.
+#### [04] The Raised Canopy & The Swelling Heated Sea
+- *Was-Saqfil-Marfū':* The cosmic celestial ceiling raised without physical columns; *Wal-Baḥril-Masjūr:* the swelling, heated ocean abyss.
+- *Cosmic Power:* Oceans restrained by divine law today, destined to be ignited into apocalyptic flames on Judgment Day.
 
 ---
 
-## Plate 02: CONFRONTATION WITH THE SEARING FIRE
-**Section:** `PLATE 02 : SEARING FLAMES` | **Focus:** Pillars 03 & 04: Woe to Reckless Conjecturers & Thrusting into Hell: Is This Magic or Do You Not See?
+### PILLAR 02: THE IRREVERSIBLE RETRIBUTION: LA-WĀQI'
+*Inna 'Adhāba Rabbika La-Wāqi', Mā Lahū Min Dāfi' & The Conversion of Jubayr*
 
-### PILLAR 03: WOE TO THE SPECULATIVE DENIERS
-*Waylun Yawma'idhin lil-Mukadhdhibeen, Playing in Vain & Thrust into Jahannam*
+#### [05] The Absolute Inevitability of Retribution
+- *Inna 'Adhāba Rabbika La-Wāqi':* The thunderous decree: "Indeed, the punishment of your Lord is destined to strike with certainty!"
+- *The Unalterable Law:* Just as physical laws govern gravity and tides, divine moral justice is an immutable reality.
 
-#### [09] Woe on That Day to the Deniers of Truth
-- Waylun yawma'idhin lil-mukadhdhibeen: destruction and woe on that Day to all who rejected reality.
+#### [06] Zero Defense and No Repelling Force (Mā Lahū Min Dāfi')
+- *Mā Lahū Min Dāfi':* There is no fortress, technological shield, army, or intercessor capable of deflecting divine retribution.
+- *The Shattered Illusion:* Earthly wealth, military pacts, and political sovereignty dissolve into absolute helplessness.
 
-#### [10] Those Who Flounder in Frivolous Conjectures
-- Those who spent their earthly lives playing carelessly in cynical debate and frivolous distractions.
+#### [07] Jubayr ibn Mut'im's Transformed Heart
+- *The Historic Shock:* Overhearing the Prophet recite these verses in Maghrib prayer while negotiating captive ransoms.
+- *The Flying Heart:* "My heart felt as though it would fly out of my chest, and that was the moment faith entered my soul!"
 
-#### [11] Thrust Violently into the Heart of Jahannam
-- The Day they are shoved and thrust violently into the scorching blaze of Hellfire.
-
-#### [12] This is the Fire You Used to Deny!
-- They are told: This is the very Fire whose existence you mockingly denied in the world!
-
-### PILLAR 04: IS THIS MAGIC OR DO YOU NOT SEE?
-*Afa-Sihrun Hadha?, Burn Therein, Patience Equal to Despair & Recompensed for Deeds*
-
-#### [13] Is This Retribution Magic, or Are You Blind?
-- Afa-sihrun hadha am antum la tubsiroon: is this inescapable reality magic, or do you still fail to see?!
-
-#### [14] Burn Therein: Patient Endurance Avails Nothing
-- Roast within it: whether you endure with patience or wail in despair, it is entirely equal for you!
-
-#### [15] Recompensed Exactly for What You Committed
-- Innama tujzawna ma kuntum ta'maloon: you are only receiving the direct harvest of your own deeds.
-
-#### [16] The Absolute Mathematical Equity of Divine Justice
-- No soul is burdened beyond what it earned, and no criminal escapes his verified responsibility.
+#### [08] The Awake Conscience Before the Oaths
+- *The Solemn Realization:* Recognizing that the universe is governed by a Sovereign who executes justice with mathematical precision.
+- *The Return of the Believer:* Shaking off the slumber of heedlessness to align the soul with the eternal covenant.
 
 ---
 
-## Plate 03: THE DELIGHTS OF AT-TUR & PARADISE LUXURY
-**Section:** `PLATE 03 : EDEN LUXURY` | **Focus:** Pillars 05 & 06: The God-Conscious in Bliss, Shielded from Hell & Reclining on Couches Paired with Spouses
+## Plate 02: THE HEAVING COSMOS & PUSHED INTO THE FIRE
+**Section:** `PLATE 02 : APOCALYPTIC DISSOLUTION & HELL` | **Focus:** Pillars 03 & 04: The Heaven Heaving with Churning, Mountains Moving as Clouds & Pushed Violently into Hell (Ayāt 9–16)
 
-### PILLAR 05: THE RIGHTEOUS LUXURIATING IN BLISS
-*Innal-Muttaqeena fee Jannatin wa Na'eem, Shielded from Hell & Eat and Drink Joyfully*
+### PILLAR 03: THE CHURNING HEAVENS & DRIFTING MOUNTAINS
+*Tamūrus-Samā'u Mawrā, Tasīrul-Jibālu Sayrā & Woe to the Frivolous Deniers*
 
-#### [17] The Pious in Everlasting Gardens and Bliss
-- Innal-muttaqeena fee jannatin wa na'eem: the God-conscious are immersed in Gardens and unbroken bliss.
+#### [09] The Heaven Heaving with Violent Oscillation
+- *Yawma Tamūrus-Samā'u Mawrā:* The Day the celestial firmament heaves, sways, and churns with violent disorienting tidal oscillations.
+- *The Collapse of Gravitational Harmony:* Orbits collide and the cosmic fabric tears as the mortal universe reaches its term.
 
-#### [18] Delighting in What Their Lord Bestowed
-- Fakiheena bima atahum Rabbuhum: rejoicing exultantly in the sublime gifts granted by their Lord.
+#### [10] Mountains Drifting Like Weightless Clouds
+- *Wa Tasīrul-Jibālu Sayrā:* Massive granite mountain ranges, previously deemed immovable geological anchors, pulverized and drifting.
+- *The Dust of Continents:* Smashed into weightless particulate matter, floating like tufts of carded wool across the sky.
 
-#### [19] Shielded Completely from the Searing Fire
-- Wa waqahum Rabbuhum 'adhaba al-jaheem: and their Lord has permanently shielded them from Hell.
+#### [11] Woe to the Persistent Deniers on That Day
+- *Fa-Waylun Yawma'idhil-Lil-Mukadh-dhibīn:* The devastating proclamation of ruin upon those who dismissed prophetic truth.
+- *The Tragic Awakening:* The sudden, terrifying realization that the mocked afterlife is the only enduring reality.
 
-#### [20] Eat and Drink with Healthy Joy for Your Deeds
-- Kuloo washraboo hanee'an bima kuntum ta'maloon: partake in wholesome joy as reward for your devotion!
-
-### PILLAR 06: RECLINING ON ARRAYED THRONES WITH SPOUSES
-*Muttaki'eena 'ala Suroorin Masfoofah, Paired with Pure Spouses & Exquisite Splendor*
-
-#### [21] Reclining on Thrones Arranged in Ranks
-- Muttaki'eena 'ala suroorin masfoofah: resting comfortably upon elevated couches aligned in majestic ranks.
-
-#### [22] Paired with Pure Companions of Luminous Eyes
-- Wa zawwajnahum bi-hoorin 'een: and We pair them with celestial companions of radiant, pure beauty.
-
-#### [23] Complete Absence of Resentment or Fatigue
-- Souls cleansed of all earthly grievances, surrounded by tranquil companionship and eternal peace.
-
-#### [24] The Visual Harmony of Paradisiacal Palaces
-- Surrounded by flawless architectural aesthetics reflecting divine generosity and sovereign love.
+#### [12] The Crime of Frivolous Intellectual Play (Al-Khawḍ)
+- *Alladhīna Hum Fī Khawḍiy-Yal'abūn:* Those who spend their earthly reprieve playing in the shallow waters of philosophical cynicism and vain chatter.
+- *Treating Truth as Banter:* Laughing off existential warnings, reducing the gravity of human destiny to a casual cocktail joke.
 
 ---
 
-## Plate 04: THE FAMILY REUNION & THE IMMORTAL GOBLETS
-**Section:** `PLATE 04 : FAMILY REUNION` | **Focus:** Pillars 07 & 08: Joined with Righteous Offspring in Jannah & Serving Goblets Untouched by Idle Talk or Sin
+### PILLAR 04: PUSHED INTO FLAMES: YUDA''ŪNA DA''Ā
+*Violent Thrusting, Hādhihin-Nāru Allatī Kuntum Bihā & Is This Sorcery?*
 
-### PILLAR 07: REUNITED WITH BELIEVING OFFSPRING
-*Alhaqna Bihim Dhurriyyatahum, Deeds Not Diminished & Every Soul Pledged for What It Earned*
+#### [13] Pushed Violently into the Furnace of Gehenna
+- *Yawma Yuda''ūna Ilā Nāri Jahannama Da''ā:* The terrifying day they are shoved, dragged, and thrust violently into the roaring flames!
+- *Stripped of Aristocratic Dignity:* Worldly titles, royal robes, and corporate status stripped away as angels thrust the arrogant forward.
 
-#### [25] Believers Reunited with Their Righteous Offspring
-- Those who believed and whose children followed them in faith: We reunite them with their families in Jannah!
+#### [14] The Sarcastic Retort: This is the Fire You Denied!
+- *Hādhihin-Nārullatī Kuntum Bihā Tukadh-dhibūn:* The gatekeepers demand: "This is the very Fire you mocked as an ancient fable!"
+- *The Direct Confrontation:* Forcing the denier to look directly into the blazing reality they spent a lifetime laughing off.
 
-#### [26] Never Diminishing Their Rewards in the Least
-- Wa ma alatnahum min 'amalihim min shay': We will never reduce the reward of their deeds to elevate their kin.
+#### [15] Is This Magic, or Are You Blind?
+- *A-Fa-Siḥrun Hādhā Am Antum Lā Tubṣirūn:* "Is this manifest sorcery, or are your eyes completely blind today?"
+- *Dismantling the Old Defense:* Throwing their own earthly slander back at them; the flames are not an optical illusion.
 
-#### [27] A Pure Gift of Divine Generosity and Honor
-- Children elevated to the high stations of their righteous parents to complete their eternal happiness.
-
-#### [28] Every Soul is Held Pledged for What It Earned
-- Kullu imri'in bima kasaba raheen: yet every individual human being remains personally accountable.
-
-### PILLAR 08: THE WINE UNTOUCHED BY IDLE TALK OR SIN
-*Passing Goblets of Wine, La Laghwun feeha wa la Ta'theem & Circulating Youths Like Pearls*
-
-#### [29] Passing Between Themselves Goblets of Pure Wine
-- Yatanaza'oona feeha ka'san: they pass to one another exquisite chalices of celestial drink.
-
-#### [30] No Idle Talk (Laghw) Nor Any Sin Therein
-- La laghwun feeha wa la ta'theem: free from vain, nonsensical speech, headache, or moral iniquity.
-
-#### [31] Circulating Attendants Like Well-Guarded Pearls
-- Attended by youthful servers moving gracefully like hidden, untouched pearls preserved in shells.
-
-#### [32] An Atmosphere of Unbroken Dignity and Peace
-- Conversing in joyful serenity, recalling their past earthly trials with deep gratitude.
+#### [16] Endure or Do Not Endure: It is All Equal!
+- *Iṣlawhā Faṣbirū Aw Lā Taṣbirū Sawā'un 'Alaykum:* "Burn within it! Whether you endure patiently or weep hysterically, it is identical!"
+- *The Closed Reprieve:* Patience in Hell earns zero mitigation; it is the exact, unmitigated harvest of deeds (*Innamā tujzawna mā kuntum ta'malūn*).
 
 ---
 
-## Plate 05: CONFESSION OF THE BLESSED: WE LIVED IN AWE
-**Section:** `PLATE 05 : REMEMBERING FEAR` | **Focus:** Pillars 09 & 10: Inna Kunna Qablu fee Ahlina Mushfiqeen & Saved from the Searing Scorching Wind (Samoom)
+## Plate 03: THE GARDEN OF REUNION & ELEVATING DESCENDANTS
+**Section:** `PLATE 03 : PARADISIACAL INHERITANCE & FAMILY REUNION` | **Focus:** Pillars 05 & 06: Thrones in Rows, Pure Companions, Elevating Descendants in Faith & Retained by Deeds (Ayāt 17–21)
 
-### PILLAR 09: THE CONFESSION: WE LIVED IN AWE
-*Turning in Inquiry, Inna Kunna Mushfiqeen & Reverent Humility in the Home*
+### PILLAR 05: THE ARCHITECTURE OF PERPETUAL DELIGHT
+*Innal-Muttaqīna Fī Jannāt, Sururim-Maṣfūfah & Paired with Pure Companions*
 
-#### [33] They Turn to One Another Inquiring and Reflecting
-- And they turn to one another in intimate conversation, reminiscing over their mortal journey.
+#### [17] The Inheritors of Springs and Gardens
+- *Innal-Muttaqīna Fī Jannātin wa Na'īm:* The God-conscious dwelling amidst lush paradisiacal groves, protected from all physical decay.
+- *Delighting in Divine Favor:* *Fākihīna bimā ātāhum Rabbuhum*—rejoicing in the boundless, unmerited gifts showered by their Lord.
 
-#### [34] Indeed, Within Our Earthly Families We Lived in Awe
-- Qaloo inna kunna qablu fee ahlina mushfiqeen: they say: Indeed, amidst our families on earth we lived in fear!
+#### [18] Shielded from the Roaring Torment of Jaḥīm
+- *Wa Waqāhum Rabbuhum 'Adhābal-Jaḥīm:* And their Lord shielded them from the excruciating, blistering agony of the blazing furnace.
+- *The Peace of Deliverance:* True joy is intensified by looking back at the abyss of ruin from which divine grace rescued the soul.
 
-#### [35] Fear of Falling into Sin and Moral Deviation
-- Conscious of divine scrutiny, guarding the sanctity of the household against corruption.
+#### [19] Eat and Drink with Hearty Delight
+- *Kulū Washrabū Hanī'am-Bimā Kuntum Ta'malūn:* "Eat and drink in hearty health and pure delight for the righteous deeds you strived to perform!"
+- *Nourishment Without Waste:* Heavenly sustenance produces zero bodily fatigue, indigestion, waste, or illness.
 
-#### [36] Humility in Daily Life Produces Eternal Peace
-- The awe experienced in the private home blossoms into everlasting security in the presence of God.
-
-### PILLAR 10: DELIVERANCE FROM THE SEARING SCORCHING WIND
-*Fa-Manna Allahu 'Alayna, Saved from Samoom & Innahu Huwa al-Barr ar-Raheem*
-
-#### [37] So Allah Conferred His Boundless Grace Upon Us
-- Fa-manna Allahu 'alayna: so Allah showered His generous favor upon us and preserved our faith.
-
-#### [38] Shielded from the Poisonous Scorching Wind (Samoom)
-- Wa waqana 'adhaba as-samoom: and He delivered us from the scorching, penetrating wind of Hellfire!
-
-#### [39] Indeed, We Used to Implore Him of Old
-- Inna kunna min qablu nad'ooh: indeed, during our earthly life we used to call upon Him in supplication!
-
-#### [40] Truly, He is the Beneficent, the Most Merciful
-- Innahu Huwa al-Barru ar-Raheem: He alone is the Fountain of All Goodness, the Ever-Merciful!
+#### [20] Reclining on Thrones Arranged in Symmetrical Rows
+- *Muttaki'īna 'Alā Sururim-Maṣfūfah:* Reclining in absolute serenity upon elevated thrones lined up in symmetrical, royal rows.
+- *Paired with Pure Companions:* *Wa zawwajnāhum bi-ḥūrin 'īn*—blessed with companions of breathtaking beauty, modesty, and radiant eyes.
 
 ---
 
-## Plate 06: SLANDERS REFUTED & PROPHETIC SANITY VINDICATED
-**Section:** `PLATE 06 : SLANDERS REFUTED` | **Focus:** Pillars 11 & 12: Remind! You Are Neither Soothsayer nor Madman & Refuting the Lie of a Poet Awaiting Fate
+### PILLAR 06: REUNITING FAMILIES IN FAITH: ALḤAQNĀ BIHIM
+*Joining Descendants, No Loss of Deeds & Every Person Pledged to His Labor*
 
-### PILLAR 11: NEITHER SOOTHSAYER NOR MADMAN
-*Fa-Dhakkir, Neither Kahin Nor Majnoon & Divine Vindication of Prophetic Sanity*
+#### [21] The Elevating Covenant of Generational Faith
+- *Walladhīna Āmanū Wattaba'at-hum Dhurriyyatuhum Bi-Īmān:* Those who believed and whose children and descendants followed them in faith.
+- *The Unbroken Chain:* Connecting generations through the shared golden thread of monotheism and righteous action.
 
-#### [41] Continue to Remind with Unshakable Resolve
-- Fa-dhakkir: so remind mankind persistently, for your apostolic message is rooted in absolute clarity.
+#### [22] We Shall Join Their Descendants with Them!
+- *Alḥaqnā Bihim Dhurriyyatahum:* "We will elevate and unite their descendants with them in the highest stations of Paradise!"
+- *The Mercy of Elevation:* Elevating children of lower ranks to the lofty stations of their parents so the family may celebrate together!
 
-#### [42] By Your Lord's Favor, You Are No Soothsayer
-- Fa-ma anta bi-ni'mati Rabbika bi-kahin: by your Lord's grace, you are no fortune-teller or soothsayer!
+#### [23] Never Depriving Parents of the Slightest Reward
+- *Wa Mā Alatnāhum Min 'Amalihim Min Shay':* And We shall not reduce, diminish, or shortchange the parents' own hard-earned reward by a single atom.
+- *Infinite Divine Treasury:* Allah elevates the children through His pure unmerited bounty without extracting from the parents' account.
 
-#### [43] Nor Are You in Any Way Possessed or Mad
-- Wa la majnoon: nor are you mad or afflicted by jinn: infallible divine vindication of prophetic mind.
-
-#### [44] The Resplendent Lucidity of Divine Revelation
-- The coherence and ethical perfection of the Qur'an completely shatter pagan accusations.
-
-### PILLAR 12: OR DO THEY SAY: A POET AWAITING CALAMITY?
-*Sha'irun Natarabbasu bihi Raybal-Mamoon, Say Wait! & Does Intellect Command This?*
-
-#### [45] Or Do They Say: A Poet Awaiting Fate?
-- Or do they mutter: He is merely a poet for whom we wait the misfortune of time to silence him?
-
-#### [46] Say: Wait! Indeed, I am Waiting Alongside You!
-- Qul tarabbasoo fa-innee ma'akum minal-mutarabbiseen: say: Wait then; I too am waiting alongside you!
-
-#### [47] Does Their Supposed Intellect Command This Folly?
-- Am ta'muruhum ahlamuhum bi-hadha: do their lauded minds and intellects dictate such irrational slanders?
-
-#### [48] Or Are They Simply a Transgressing, Rebellious People?
-- Am hum qawmun taghoon: or are they an insolent people driven by arrogant tribal rebellion?
+#### [24] Every Soul Pledged to Its Own Acquisition
+- *Kullu-mri'im-Bimā Kasaba Rahīn:* "Every single human being remains mortgaged and pledged to his own personal deeds!"
+- *The Balance of Accountability:* Family lineage cannot save a defiant soul; personal faith is the non-negotiable entry ticket.
 
 ---
 
-## Plate 07: THE FOUR PIERCING INQUESTS (JUBAYR'S CONVERSION)
-**Section:** `PLATE 07 : PIERCING INQUEST` | **Focus:** Pillars 13 & 14: Were They Created from Nothing?, Did They Create the Skies? & Do They Own God's Treasuries?
+## Plate 04: THE SANCTUARY OF APPREHENSIVE HOMES
+**Section:** `PLATE 04 : PSYCHOLOGY OF DOMESTIC FEAR` | **Focus:** Pillars 07 & 08: Abundant Fruit and Meat, Wine Free of Sins, Hidden Pearl Youth & The Earthly Secret (Mushfiqīn) (Ayāt 22–28)
 
-### PILLAR 13: WERE THEY CREATED FROM NOTHING?!
-*Am Khuliqoo min Ghayri Shay'in, Or Are They the Creators? & No Certainty in Hearts*
+### PILLAR 07: CELESTIAL BANQUETS & HIDDEN PEARL YOUTHS
+*Amdadnāhum Bi-Fākihatin wa Laḥm, Wine Without Sins & Servants Like Hidden Pearls*
 
-#### [49] Were They Created from Absolutely Nothing?
-- Am khuliqoo min ghayri shay'in: were they created without any cause or Creator from absolute void?!
+#### [25] Boundless Provision of Fruit and Choice Meats
+- *Wa Amdadnāhum Bi-Fākihatin wa Laḥmim-Mimmā Yashtahūn:* Providing them abundantly with fresh fruit and savory meat of whatever they desire.
+- *Instant Fulfillment:* Whatever culinary delight crosses the mind materializes instantaneously without effort or delay.
 
-#### [50] Or Are They Themselves the Creators of Existence?
-- Am humu al-khalifoon: or do they dare claim that they are the creators of their own beings?!
+#### [26] Passing Goblets Free of Vain Talk and Sin
+- *Yatanāza'ūna Fīhā Ka'sal-Lā Laghwun Fīhā wa Lā Ta'thīm:* Passing goblets of sparkling nectar that induce zero vulgarity (*Laghw*) or sin (*Ta'thīm*).
+- *Purified Joy:* Earthly wine causes intoxication, headaches, and shameful speech; heavenly wine brings pure lucidity and spiritual bliss.
 
-#### [51] Or Did They Create the Cosmic Heavens and Earth?
-- Am khalaqoo as-samawati wal-ard: or did they fashion the celestial galaxies and terrestrial plane?!
+#### [27] Youthful Attendants Circling Like Hidden Pearls
+- *Wa Yaṭūfu 'Alayhim Ghilmānul-Lahum Ka-Annahum Lu'lu'um-Maknūn:* Radiant young attendants circling them with effortless service.
+- *Lu'lu' Maknūn:* Like pristine pearls preserved safely within their natural shells, untouched by dust, pristine and luminous.
 
-#### [52] Nay, They Possess No True Certainty (La Yooqinoon)
-- Bal la yooqinoon: nay, they possess no conviction, floundering in hollow intellectual arrogance.
-
-### PILLAR 14: DO THEY OWN THE TREASURIES OF YOUR LORD?
-*Am 'Indahum Khaza'inu Rabbik, Or Are They the Controllers? & Stairway to Heaven*
-
-#### [53] Do They Own the Limitless Treasuries of Your Lord?
-- Am 'indahum khaza'inu Rabbika: do they hold the sovereign keys to divine mercy and provision?
-
-#### [54] Or Are They the Absolute Controllers of the Universe?
-- Am humu al-musaytiroon: or are they the supreme rulers dictating the course of destiny?!
-
-#### [55] Or Do They Possess a Stairway to Eavesdrop on Heaven?
-- Am lahum sullamun yastami'oona feeh: do they have a ladder climbing to the celestial council?
-
-#### [56] Let Their Eavesdropper Produce Clear Authority
-- Fal-ya'ti mustami'uhum bi-sultanin mubeen: then let their secret listener bring forth clear proof!
+#### [28] Turning to One Another in Intimate Remembrance
+- *Wa Aqbala Ba'ḍuhum 'Alā Ba'ḍiy-Yatasā'alūn:* Turning toward one another on their thrones, inquiring about their past struggles on earth.
+- *The Sweetness of Memory:* Recounting worldly tribulations from the tranquil summit of eternal safety transforms past grief into joy.
 
 ---
 
-## Plate 08: DIVINE PROTECTION & PRAISE IN NIGHT AND STARS
-**Section:** `PLATE 08 : DIVINE VIGIL` | **Focus:** Pillars 15 & 16: You Are Under Our Very Eyes (Fa-innaka bi-A'yunina) & Praise When Arising and at Star Setting
+### PILLAR 08: THE SECRET OF EARTHLY APPREHENSION: MUSHFIQĪN
+*Innā Kunnā Qablu Fī Ahlinā Mushfiqīn, Favor Conferred, Protected from Samūm & Al-Barr ar-Raḥīm*
 
-### PILLAR 15: YOU ARE UNDER OUR VERY EYES (BI-A'YUNINA)
-*Fasbir li-Hukmi Rabbika, Fa-innaka bi-A'yunina & Shielded from Pagan Deceit*
+#### [29] The Confession: We Were Fearful Among Our Families
+- *Qālū Innā Kunnā Qablu Fī Ahlinā Mushfiqīn:* "Indeed, in worldly life, within the privacy of our homes, we were deeply apprehensive of Allah!"
+- *The Private Sanctuary:* Their righteousness was not a public stage performance; in secret family life, they maintained delicate, trembling awe.
 
-#### [57] Wait Patiently for the Sovereign Decree of Your Lord
-- Fasbir li-hukmi Rabbika: endure with serene patience for the unfolding judgment of your Lord.
+#### [30] Divine Favor Conferred: Fa-Mannallāhu 'Alaynā
+- *Fa-Mannallāhu 'Alaynā:* "So Allah conferred His supreme, unmerited favor upon us and preserved our hearts!"
+- *The Rescue of Grace:* Recognizing that salvation is never earned by human works alone, but bestowed by divine benevolence.
 
-#### [58] For Indeed, You Are Under Our Very Eyes (Bi-A'yunina)
-- Fa-innaka bi-a'yunina: for you are constantly under Our watchful eyes, protection, and loving gaze!
+#### [31] Protected Forever from the Scorching Gale (Samūm)
+- *Wa Waqānā 'Adhābas-Samūm:* "And He shielded and protected us from the excruciating torment of the Scorching, Poisonous Wind!"
+- *The Contrast of Wind:* Escaping the searing blast that suffocates the deniers, resting in the cool shade of paradise.
 
-#### [59] The Ultimate Reassurance to the Prophetic Heart
-- Shielding the Messenger ﷺ from assassination, ambush, and depression amidst intense Meccan hatred.
-
-#### [60] Divine Custody Over the Bearers of Revelation
-- Every sincere servant of truth walking in prophetic footsteps resides under special divine care.
-
-### PILLAR 16: GLORIFYING GOD IN NIGHT AND RETIRING STARS
-*Glorify When Arising, Exalt During the Night & At the Setting of the Stars (Idbara an-Nujoom)*
-
-#### [61] Glorify the Praise of Your Lord Whenever You Arise
-- Wa sabbih bi-hamdi Rabbika heena taqoom: glorify the praise of your Lord whenever you stand up for prayer.
-
-#### [62] And During the Stillness of the Night Exalt Him
-- Wa minal-layli fa-sabbih-hu: and in the quiet depths of the night celebrate His transcendent holiness.
-
-#### [63] And at the Receding of the Stars at Dawn (Idbara an-Nujoom)
-- Wa idbara an-nujoom: and at the retirement and setting of the stars as dawn illuminates the horizon.
-
-#### [64] Sealing Revelation in Unbroken Celestial Liturgy
-- Connecting mortal devotion with the rhythmic cosmic movements of celestial planetary spheres.
+#### [32] The Ancient Supplication to the Ever-Benevolent
+- *Innā Kunnā Min Qablu Nad'ūh:* "Indeed, we used to supplicate to Him constantly in the dark hours of earthly life!"
+- *Innahū Huwal-Barru ar-Raḥīm:* "Indeed, He alone is the Most Benevolent (*Al-Barr*), the Boundlessly Merciful (*Ar-Raḥīm*)!"
 
 ---
+
+## Plate 05: REFUTING CHARGES & THE EARLY INTERROGATIONS
+**Section:** `PLATE 05 : PROPHETIC DEFENSE & RHETORICAL INQUEST` | **Focus:** Pillars 09 & 10: Neither Soothsayer nor Madman, A Poet Awaiting Calamity (Rayb al-Manūn) & Producing a Discourse (Ayāt 29–34)
+
+### PILLAR 09: THE RADIANT SANCTITY OF THE PROPHET
+*Fa-Dhakkir, Bi-Ni'mati Rabbika, Neither Kāhin Nor Majnūn & Slander Rebutted*
+
+#### [33] The Imperative to Remind with Steadfast Resolve
+- *Fa-Dhakkir:* "So continuously remind and preach through the Qur'an!"—never allowing hostile slanders to paralyze your apostolic mission.
+- *The Divine Endorsement:* *Fa-Mā Anta Bi-Ni'mati Rabbika Bi-Kāhinin wa Lā Majnūn*—by the favor of your Lord, you are neither a soothsayer nor a madman!
+
+#### [34] Rebutting the Slander of Soothsaying (Kāhin)
+- *The False Equation:* Soothsayers dealt in cryptic rhyming ambiguities, extortion, and demonic whispers; the Prophet spoke crystal-clear moral law.
+- *Epistemic Contrast:* Grounding human reason in divine truth rather than chaotic occult riddles.
+
+#### [35] Rebutting the Slander of Madness (Majnūn)
+- *The Pinnacle of Rationality:* How can the most balanced, emotionally intelligent, and just leader in human history be dismissed as mad?
+- *Escapist Labeling:* Slapping labels of pathology onto unassailable virtue to justify continued societal corruption.
+
+#### [36] The Shield of Prophetic Dignity
+- *Sovereign Protection:* Allah personally defends His Messenger's reputation across scripture, preserving his pristine character for eternity.
+- *The Teacher's Solace:* Slander cannot injure truth; the Messenger stands towering above the malicious whispers of detractors.
+
+---
+
+### PILLAR 10: THE CYNIC'S GAMBIT: RAYB AL-MANŪN
+*A Poet Awaiting Misfortune, Do Their Intellects Dictate?, Rebellious Tyrants & Produce a Hadith*
+
+#### [37] The Cynical Consolation: "A Poet Awaiting Death!"
+- *Am Yaqūlūna Shā'irun-Natarabbaṣu Bihī Raybal-Manūn:* "Or do they say: 'He is merely a poet; we await for him the tragic accidents of time!'?"
+- *The Waiting Game:* Hoping the Prophet will die of illness or assassination, so the status quo of pagan oligarchy can resume unhindered.
+
+#### [38] The Prophetic Counter-Summons: Wait, I Am Waiting With You!
+- *Qul Tarabbaṣū Fa-Innī Ma'akum Minal-Mutarabbiṣīn:* "Say: Continue waiting! Indeed, I am waiting with you for the decree of divine justice!"
+- *The Inevitable Turn:* The tragedy of time struck the conspirators at Badr, while the Prophet's legacy rose supreme.
+
+#### [39] Do Their Intellects Command This Madness?
+- *Am Ta'muruhum Aḥlāmuhum Bi-Hādhā:* "Do their boasted intellects and philosophers command them to this glaring contradiction?"
+- *The Sarcastic Diagnostic:* Exposing the cognitive failure of elite intellectuals who pride themselves on logic yet worship lifeless stones.
+
+#### [40] Produce a Single Discourse Like It (Fa-l-Ya'tū Bi-Ḥadīth)
+- *Fa-l-Ya'tū Bi-Ḥadīthin Mithlihī In Kānū Ṣādiqīn:* "Then let them produce a single literary discourse like this Qur'an if they are truthful!"
+- *The Insuperable Challenge:* The greatest masters of Arabic rhetoric stood paralyzed, unable to compose a single matching passage.
+
+---
+
+## Plate 06: THE MASTER COSMOLOGICAL SYLLOGISM
+**Section:** `PLATE 06 : THE FOUNDATIONS OF EXISTENCE` | **Focus:** Pillars 11 & 12: Created by Nothing or Self-Creators?, Did They Create Heavens and Earth?, Treasuries of God & Celestial Ladders (Ayāt 35–40)
+
+### PILLAR 11: THE TRIPLE COSMOLOGICAL TRILEMMA
+*Am Khuliqū Min Ghayri Shay', Am Humul-Khāliqūn, Am Khalaqus-Samāwāt & Bal Lā Yūqinūn*
+
+#### [41] The Master Question: Were They Created from Nothing?
+- *Am Khuliqū Min Ghayri Shay':* "Were they brought into existence out of absolute nothingness without an agent or cause?"
+- *The Philosophical Impossibility:* Out of nothing, nothing comes (*Ex nihilo nihil fit*); spontaneous uncaused emergence of cosmos is an absurdity.
+
+#### [42] Or Are They Themselves the Creators?
+- *Am Humul-Khāliqūn:* "Or did they create their own selves ex nihilo?"
+- *The Logical Impossibility:* To create oneself, an entity must already exist before it exists, requiring an impossible logical contradiction.
+
+#### [43] Or Did They Engineer the Heavens and the Earth?
+- *Am Khalaqus-Samāwāti Wal-Arḍ:* "Or did they architect the celestial galaxies, planetary orbits, and terrestrial geology?"
+- *The Empirical Impossibility:* Human beings cannot create a single fly or atom; claiming cosmic authorship is a delusional fantasy.
+
+#### [44] The Underlying Truth: Rather, They Lack Certainty!
+- *Bal Lā Yūqinūn:* "Rather, the truth is that they lack certain conviction and anchor themselves in cynical doubt!"
+- *The Psychological Root:* Denial of God is not driven by scientific rigor, but by emotional resistance to moral accountability.
+
+---
+
+### PILLAR 12: THE DELUSION OF COSMIC OWNERSHIP
+*Treasuries of the Lord, Eavesdropping Ladders, Daughters to Allah & Overburdened by Debt*
+
+#### [45] Do They Possess the Treasuries of Your Lord?
+- *Am 'Indahum Khazā'inu Rabbik:* Do they control the cosmic storehouses of divine sustenance, life, revelation, and prophecy?
+- *Am Humul-Muṣayṭirūn:* Or are they the sovereign managers and despotic overlords governing the universe?
+
+#### [46] Do They Have a Ladder into Heaven to Eavesdrop?
+- *Am Lahum Sullamuy-Yastami'ūna Fīh:* Do they possess a celestial ladder reaching the highest assemblies of angels to eavesdrop?
+- *Demand for Evidence:* *Fa-l-ya'ti mustami'uhum bi-sulṭānim-mubīn*—let their listener produce clear, undeniable authorization!
+
+#### [47] The Misogynistic Blasphemy: Daughters for God?
+- *Am Lahul-Banātu wa Lakumul-Banūn:* Does Allah have daughters while you allocate for yourselves coveted sons?
+- *Exposing Pagan Hypocrisy:* Rebuking their double standard: attributing to God what they despise for their own households.
+
+#### [48] Are You Asking for a Ruinous Financial Tax?
+- *Am Tas'aluhum Ajran Fa-Hum Mim-Maghramim-Muthqalūn:* Are you demanding a burdensome financial fee that buries them under heavy debt?
+- *The Free Gift:* Revelation is offered freely as pure mercy; their resistance is driven purely by pride and stubbornness.
+
+---
+
+## Plate 07: POLITICAL PLOTS & THE OBSESSION OF CYNICISM
+**Section:** `PLATE 07 : CONSPIRATORIAL FUTILITY & BLIND DENIAL` | **Focus:** Pillars 13 & 14: Possessing the Unseen, The Entrapped Plotters, Fragments of Sky Dismissed as Clouds & Leaving Them to Their Day (Ayāt 41–47)
+
+### PILLAR 13: THE ENTRAMMELING PLOTTERS
+*Am 'Indahumul-Ghayb, Seeking a Cunning Plot & The Deniers Are the Entrapped*
+
+#### [49] Do They Possess the Unseen and Transcribe It?
+- *Am 'Indahumul-Ghaybu Fa-Hum Yaktubūn:* Do they have direct access to the celestial ledger of destiny, writing down future events?
+- *Intellectual Impotence:* Human beings are blind to tomorrow; pretending to know the future is sheer delusion.
+
+#### [50] Designing Political Conspiracies (Kayd)
+- *Am Yurīdūna Kaydā:* Or do the oligarchs gather in secret chambers plotting to assassinate the Prophet and extinguish truth?
+- *The Illusion of Power:* Believing clandestine political schemes can outmaneuver the Sovereign Architect of history.
+
+#### [51] The Conspirators Are Themselves Entrapped!
+- *Fal-Ladhīna Kafarū Humul-Makīdūn:* "The defiant deniers are themselves the trapped victims of their own cunning plot!"
+- *The Cosmic Trap:* Every conspiracy against truth boomerangs back, accelerating the downfall of the conspirators.
+
+#### [52] Do They Have Another Deity Beside Allah?
+- *Am Lahum Ilāhun Ghayrullāh:* Do they possess another god who can protect them from divine justice?
+- *Subḥānallāh:* Exalted and transcendent is Allah far above all false partners and pantheons they associate with Him!
+
+---
+
+### PILLAR 14: THE WILLFUL BLINDNESS: FALLING SKY DISMISSED
+*Kisfam-Minas-Samā'i Sāqiṭā, Sahābum-Markūm & Leaving Them to the Cataclysmic Day*
+
+#### [53] Even a Falling Fragment of Sky Dismissed
+- *Wa Iy-Yaraw Kisfam-Minas-Samā'i Sāqiṭā:* "And even if they were to see an enormous slab/fragment of the heavens crashing down upon them..."
+- *The Height of Absurdity:* Direct physical observation of cosmic collapse would not convince their hardened hearts.
+
+#### [54] The Smirking Denial: Just a Dense Heap of Clouds!
+- *Yaqūlū Sahābum-Markūm:* They would smirk and say: "It is merely a thick, dense heap of harmless rain clouds!"
+- *Rationalizing the Miracle:* Arrogance will invent any absurd scientific or optical explanation to avoid bowing to divine reality.
+
+#### [55] Leave Them Until They Meet Their Crashing Day!
+- *Fa-Dharhum Ḥattā Yulāqū Yawmahumulladhī Fīhi Yuṣ'aqūn:* "So leave them alone until they confront their Day wherein they will be struck down!"
+- *The Limit of Debate:* When cynicism becomes pathological, argument is useless; leave them to the inescapable landfall of their appointment.
+
+#### [56] The Day Their Plots Avail Nothing
+- *Yawma Lā Yughnī 'Anhum Kayduhum Shay'ā:* The Day their political coalitions, accumulated fortunes, and cunning plots offer zero defense.
+- *Wa Lā Hum Yunṣarūn:* "And they shall receive not a single helper or protector from any corner of the universe!"
+
+---
+
+## Plate 08: UNDER OUR WATCHFUL EYES & NOCTURNAL LITURGIES
+**Section:** `PLATE 08 : PROPHETIC SANCTUARY & CELESTIAL LITURGIES` | **Focus:** Pillars 15 & 16: Retribution Before the Grave, Under Our Watchful Eyes (Bi-A'yuninā), Glorifying at Rising & The Departure of the Stars (Ayāt 47–49)
+
+### PILLAR 15: THE SANCTUARY OF THE DIVINE GAZE: BI-A'YUNINĀ
+*Torment Before the Grave, Faṣbir Li-Ḥukmi Rabbik & For Indeed You Are in Our Eyes*
+
+#### [57] The Pre-Eschatological Torment of the Oppressors
+- *Wa Inna Lilladhīna Ẓalamū 'Adhāban Dūna Dhālika:* For the oppressors is an excruciating punishment prior to Judgment Day (in dunya and the grave).
+- *Lā Ya'lamūn:* But most of them are completely oblivious to the unseen ropes tightening around their necks.
+
+#### [58] Endure with Patient Composure for Your Lord's Decree
+- *Faṣbir Li-Ḥukmi Rabbik:* "So endure with beautiful, steadfast patience for the unfolding decree and judgment of your Lord!"
+- *The Unshakeable Anchor:* Human hostility, slanders, and delays in victory are all calibrated by divine wisdom.
+
+#### [59] The Supreme Consolation: You Are Under Our Watchful Eyes!
+- *Fa-Innaka Bi-A'yuninā:* The most tender, awe-inspiring words in revelation: "For indeed, you are intimately under Our watchful eyes!"
+- *Absolute Sanctuary:* The Prophet Muhammad is enveloped within the loving, omnipotent, continuous surveillance and custody of the Sovereign Lord.
+
+#### [60] The Dissolution of Grief and Fear
+- *Protected Forever:* When the Creator of galaxies looks upon you with personal protective love, what can mortal enemies ever achieve?
+- *The Believer's Comfort:* Sincere servants of God inherit a share of this divine companionship during their deepest trials.
+
+---
+
+### PILLAR 16: THE LITURGIES OF NIGHT & RETREATING STARS
+*Glorifying When Arising, Midnight Prayers, Retreating Stars & The Resounding Seal*
+
+#### [61] Glorify the Praise of Your Lord When You Arise
+- *Wa Sabbiḥ Bi-Ḥamdi Rabbika Hīna Taqūm:* "And glorify the praise of your Lord whenever you arise from sleep or from any gathering!"
+- *Constant Remembrance:* Elevating daily movements and transitions into continuous sacramental remembrance (*Tasbīḥ*).
+
+#### [62] Midnight Glorification in the Quiet of Night
+- *Wa Minal-Layli Fa-Sabbiḥhu:* And in the profound, quiet stillness of the night, rise and glorify Him in Tahajjud and contemplation.
+- *The Midnight Armor:* The secret power that fueled the Prophet's daytime resilience against civilizational hostility.
+
+#### [63] The Cosmic Liturgy: The Retreating Stars (Idbāran-Nujūm)
+- *Wa Idbāran-Nujūm:* "And at the cosmic retreat and fading of the morning stars at the first blush of dawn!"
+- *Harmonizing with Cosmos:* Joining the fading stars as they bow out before the rising sun, acknowledging the Singular Light of the Universe.
+
+#### [64] The Resounding Seal of At-Tur
+- *The Majestic Cadence:* Closing Surah At-Tur on the twin pillars of Divine Custody (*Bi-A'yuninā*) and Celestial Remembrance (*Tasbīḥ*).
+- *The Return of the Believer:* Stepping forward into life fearless, knowing that the promise of Allah is true and His watchful gaze is eternal.

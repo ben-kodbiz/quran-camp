@@ -40,8 +40,8 @@ def parse_script(script_path):
     match = re.search(r"## PRODUCTION SCRIPT & DIALOGUE(.*?)(?=\n## |\Z)", content, re.DOTALL)
     text = match.group(1) if match else content
 
-    # Find sections
-    sections_raw = re.split(r"### \d\d:\d\d", text)
+    # Find sections (support both timecodes like 00:00 and SECTION 1..5)
+    sections_raw = re.split(r"### (?:SECTION \d+|\d\d:\d\d)", text)
     sections = []
 
     for s_raw in sections_raw:

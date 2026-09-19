@@ -1,286 +1,365 @@
 # Surah Al-Hujurat: Master Mindmap Knowledge Architecture
-### 16:9 Landscape Cartography • 8 Plates • 16 Thematic Pillars • 64 Analytical Cards
-**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Ibn al-Qayyim)
-**Operating Principle:** Read. Reflect. Return.
+### 16:9 Landscape Cartography • Dual-Engine Ultra-Deep Edition (8 Plates • 16 Thematic Pillars • 64 Analytical Cards)
+**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Biqa'i) + Audio Archive Lectures (4 Foundation Dispatches, 01h 13m 49s)  
+**Operating Principle:** READ. REFLECT. RETURN.  
+**Cartographic Registry:** `07-HUJURAT-MM-001`  
 
 ---
 
-## Plate 01: SACRED PROTOCOLS BEFORE THE PROPHET ﷺ
-**Section:** `PLATE 01 : PROPHETIC PROTOCOLS` | **Focus:** Pillars 01 & 02: Do Not Precede Allah and His Messenger & Lowering Voices Before the Prophet
+## Plate 01: PROTOCOLS OF REVERENCE & DOMESTIC BOUNDARIES
+**Section:** `PLATE 01 : PROPHETIC ADAB & BOUNDARIES` | **Focus:** Pillars 01 & 02: Preempting Revelation Forbidden, Voice Modulation, The Heart's Crucible for Taqwa & The Rustic Shouting Behind the Chambers (Ayāt 1–5)
 
-### PILLAR 01: DO NOT PRECEDE ALLAH AND HIS MESSENGER
-*La Tuqaddimoo, Humility in Judgment & Subordinating Opinion to Revelation*
+### PILLAR 01: PROPHETIC SANCTITY & VOICE MODULATION
+*Lā Tuqaddimū, Voice Decibels Controlled & Annulment of Deeds Forewarned*
 
-#### [01] Do Not Precede Allah and His Messenger
-- La tuqaddimoo bayna yaday Allah wa Rasoolih: do not advance your opinions or judgments before divine law.
+#### [01] The Absolute Ban on Preempting Revelation
+- *Lā Tuqaddimū Bayna Yadayillāhi wa Rasūlih:* Never advance human opinions, political strategies, or legal rulings ahead of Allah and His Messenger.
+- *Epistemic Surrender:* Human reason is the humble student of divine revelation, never its judge, rival, or usurper.
 
-#### [02] Conscious Reverence of the All-Hearing
-- Wattaqoo Allah: be mindful of Allah, for He hears every whispered counsel and knows the secrets of hearts.
+#### [02] Modulating Decibels in the Prophetic Presence
+- *Lā Tarfa'ū Aṣwātakum Fawqa Ṣawtin-Nabiyy:* Forbidding loud, abrasive, or aggressive speech above the serene vocal standard of the Prophet.
+- *Reverence for Sacred Authority:* Dignified communication reflects internal spiritual discipline and humility before divine truth.
 
-#### [03] Subordinating Mortal Intellect to Revelation
-- True faith requires deferring personal intellect, tribal customs, and passions to prophetic guidance.
+#### [03] The Unconscious Annulment of Life Deeds
+- *An Taḥbaṭa A'mālukum wa Antum Lā Tash'urūn:* Arrogant, dismissive behavior toward prophetic guidance can quietly incinerate an entire lifetime of good deeds.
+- *The Invisible Ruin:* Spiritual bankruptcy occurs not only through explicit apostasy, but through covert cynicism and insolent posture.
 
-#### [04] The Foundation of Islamic Jurisprudence
-- Classical jurists derived the legal principle: no human legislation can supersede an authentic text of revelation.
-
-### PILLAR 02: LOWERING VOICES BEFORE THE MESSENGER
-*Do Not Raise Voices, Lest Deeds Be Struck Void & Hearts Tested for Taqwa*
-
-#### [05] Do Not Raise Your Voices Above the Prophet's
-- O you who believe, do not elevate your vocal tone above the voice of the Messenger in speech.
-
-#### [06] Do Not Shout at Him as You Shout at Each Other
-- Do not address the Prophet with harsh casual familiarity as you shout across streets to your peers.
-
-#### [07] Lest Your Good Deeds Be Rendered Void
-- An tahbata a'malukum wa antum la tash'uroon: lest your righteous works be erased without you realizing.
-
-#### [08] Hearts Tested and Purified for Taqwa
-- Those who lower their voices in his presence: Allah has refined and tested their hearts for true piety.
+#### [04] Lowering Voices as Proof of Heart Purification
+- *Yaghuḍḍūna Aṣwātahum 'Inda Rasūlillāh:* Those who voluntarily soften their tone and practice conversational restraint before sacred guidance.
+- *The Goldsmith's Crucible:* *Imtaḥanallāhu Qulūbahum Li-t-Taqwā*—hearts that have been tested through fire by Allah and purified for deep piety.
 
 ---
 
-## Plate 02: CIVILIZATIONAL DECENCY & VERIFYING INFORMATION
-**Section:** `PLATE 02 : VERIFICATION CHARTER` | **Focus:** Pillars 03 & 04: Calling Behind Chambers (Hujurat) & The Supreme Epistemic Charter: Fatabayyanoo!
+### PILLAR 02: THE SANCTITY OF PRIVATE SANCTUARIES (AL-HUJURĀT)
+*Behind the Chambers, Lack of Discernment & The Virtue of Patient Waiting*
 
-### PILLAR 03: CALLING OUT FROM BEHIND APARTMENTS
-*Shouting from Behind Hujurat, Lack of Decency & Waiting Patiently*
+#### [05] The Rustic Intrusion of Banu Tamim
+- *Yunādūnaka Min Warā'il-Ḥujurāt:* Desert delegates coarsely yelling from behind the private earthen residences of the Prophet's family: "Come out to us!"
+- *Breaching Intimate Boundaries:* Treating sacred leadership with transactional familiarity, disregarding the natural right to family privacy.
 
-#### [09] Those Shouting from Behind Private Rooms
-- Those desert tribesmen who holler rudely from outside your domestic apartments (Al-Hujurat).
+#### [06] The Diagnosis: Lack of Intellectual Discernment
+- *Aktharuhum Lā Ya'qilūn:* The Qur'an equates coarse social etiquette and invasive insensitivity directly with cognitive deficiency.
+- *Emotional Intelligence as Faith:* Intellectual maturity is measured by respect for human boundaries, modesty, and emotional empathy.
 
-#### [10] Most of Them Lack Discernment and Decency
-- Aktharuhum la ya'qiloon: the majority of them lack civilizational refinement, empathy, and intellect.
+#### [07] The Moral Elegance of Patient Restraint
+- *Wa Law Annahum Ṣabarū Ḥattā Takhruja Ilayhim:* Had they possessed the graceful patience to wait until he emerged naturally.
+- *Linguistic Precision:* *La-Kāna Khayran Lahum*—it would have been far better for their spiritual refinement, communal honor, and moral stature.
 
-#### [11] Far Better Had They Waited Patiently
-- Had they shown patient etiquette until you emerged to meet them, it would have been far better for them.
-
-#### [12] Allah is Immensely Forgiving and Merciful
-- Wallahu Ghafoorun Raheem: Allah overlooks past uncouth ignorance when people embrace proper decorum.
-
-### PILLAR 04: THE EPISTEMIC CHARTER: FATABAYYANOO!
-*When a Fasiq Brings News, Investigating Truth & Averting Tragic Remorse*
-
-#### [13] When an Iniquitous Person Brings News
-- If a corrupt, untrustworthy person (*Fasiq*) brings you information, never react or publish in haste!
-
-#### [14] The Command to Verify and Investigate (Fatabayyanoo)
-- Fatabayyanoo / Fatathabbatoo: verify the facts, cross-examine sources, and investigate thoroughly!
-
-#### [15] Lest You Harm Innocent People in Ignorance
-- Lest you strike an innocent community in unverified anger, inflicting grave injustice and harm.
-
-#### [16] Becoming Stricken with Bitter Remorse
-- Fa-tusbihoo 'ala ma fa'altum nadimeen: and become stricken with agonizing, irreparable regret.
+#### [08] The Open Sanctuary of Divine Forgiveness
+- *Wallāhu Ghafūrun Raḥīm:* Even coarse insensitivity is met with divine patience; sincere repentance unlocks boundless mercy and reformation.
+- *Transformative Grace:* God corrects human vulgarity with didactic gentleness rather than instantaneous punitive retribution.
 
 ---
 
-## Plate 03: DIVINE FAVOR & PURITY OF HEARTS
-**Section:** `PLATE 03 : SPIRITUAL BEAUTY` | **Focus:** Pillars 05 & 06: The Prophet Among You & Faith Made Beloved while Iniquity Made Detestable
+## Plate 02: THE FACT-CHECKING CHARTER & DIVINE GRACE
+**Section:** `PLATE 02 : EPISTEMIC INTEGRITY & SOTERIOLOGY` | **Focus:** Pillars 03 & 04: The Fāsiq News Directive (Fatabayyanū / Fatathabbatū), Preventing Regret, The Gift of Faith & Detesting Transgression (Ayāt 6–8)
 
-### PILLAR 05: THE MESSENGER OF ALLAH AMONG YOU
-*Prophet in Your Midst, Disastrous Consequence of Blind Compliance & Divine Wisdom*
+### PILLAR 03: THE UNIVERSAL FACT-CHECKING PROTOCOL
+*Fāsiq with News, Fatabayyanū/Fatathabbatū, Striking in Ignorance & Morning Regret*
 
-#### [17] Know That the Messenger of Allah is Among You
-- Recognize the profound blessing and weight that the Prophet of God resides and walks in your presence.
+#### [09] The Crisis of the Unverified Headline
+- *In Jā'akum Fāsiqum Bi-Naba'in:* When a corrupt, unreliable, or morally compromised individual arrives bearing sensational news.
+- *The Al-Walid Precedent:* Al-Walid ibn 'Uqbah misinterpreted Banu al-Mustaliq's welcoming party as military mobilization, nearly triggering war.
 
-#### [18] If He Obeyed You in Most Matters You Would Suffer
-- Were he to obey your emotional demands and rumors in many affairs, you would surely fall into disaster.
+#### [10] The Dual Qirā'āt: Fatabayyanū & Fatathabbatū
+- *Fatabayyanū:* Rigorously investigate facts, verify origins, unearth context, and illuminate ambiguous claims before forming conclusions.
+- *Fatathabbatū:* Halt reflexive reactions; anchor your mental footing; verify solid evidentiary grounding before speaking or mobilizing.
 
-#### [19] Divine Protection from Chaos and Conflict
-- Prophetic leadership anchors the community in transcendent wisdom rather than reactive hysteria.
+#### [11] Preventing the Massacre of the Innocent
+- *An Tuṣībū Qawman Bi-Jahālah:* Rash reactions to unvetted rumors cause communities to strike, defame, or attack innocent people in blind ignorance.
+- *Civilizational Catastrophe:* Viral misinformation destroys social peace, ignites ethnic hatreds, and fractures human solidarity.
 
-#### [20] Humility Before Apostolic Leadership
-- Believers find safety by aligning their loyalties with verified guidance rather than mob impulses.
-
-### PILLAR 06: FAITH MADE BELOVED & ADORNED IN HEARTS
-*Habbaba Ilaykumu al-Iman, Sins Made Repulsive & The Truly Rightly Guided*
-
-#### [21] Allah Endeared Faith to Your Inner Souls
-- Walakinna Allaha habbaba ilaykumu al-imana: He made faith beloved and exquisitely adorned inside hearts.
-
-#### [22] Disbelief, Iniquity and Rebellion Made Hateful
-- And He made disbelief, corruption, and moral defiance naturally repulsive and detestable to your nature.
-
-#### [23] Those Are the Truly Rightly Guided (Rashidoon)
-- Ula'ika humu ar-rashidoon: those gifted with this pure spiritual aesthetic are the truly mature and guided.
-
-#### [24] A Grace and Sovereign Bounty from Allah
-- Fadlan mina Allahi wa ni'mah: a purely unearned bounty from Allah, who is All-Knowing, All-Wise.
+#### [12] The Agony of Irreversible Regret
+- *Fa-Tuṣbiḥū 'Alā Mā Fa'altum Nādimīn:* Awakening the next morning to discover the rumors were false, trapped in suffocating, irreversible remorse.
+- *The Hujurat Shield:* Epistemic verification is an existential imperative protecting both the society and the individual conscience.
 
 ---
 
-## Plate 04: ARBITRATION & COMMUNAL RECONCILIATION
-**Section:** `PLATE 04 : SACRED JUSTICE` | **Focus:** Pillars 07 & 08: When Believers Fight, Quelling Aggression & Innamal-Mu'minoona Ikhwah (Believers Are Brethren)
+### PILLAR 04: THE DIVINE EMBELLISHMENT OF FAITH
+*Ḥabbaba Ilaykumul-Īmān, Beautifying the Heart & Detesting Rebellion*
 
-### PILLAR 07: ARBITRATION BETWEEN FIGHTING BELIEVERS
-*Two Factions at War, Reconciling Fairly & Striking the Transgressor*
+#### [13] The Presence of the Messenger Among You
+- *Wa'lamū Anna Fīkum Rasūlallāh:* Know that the Messenger of Allah is among you; do not attempt to manipulate policy through false reports.
+- *Sovereign Guidance:* Were he to obey your emotional panics in many matters, you would certainly fall into severe ruin and hardship (*La-'anittum*).
 
-#### [25] When Two Groups of Believers Fall into Conflict
-- If two factions among the faithful clash in armed conflict, intervene immediately to make peace.
+#### [14] Divine Endearment: Ḥabbaba Ilaykumul-Īmān
+- *Ḥabbaba Ilaykumul-Īmāna wa Zayyanahū Fī Qulūbikum:* Allah personally endeared faith to your soul and adorned it with radiant beauty within your hearts.
+- *Aesthetic Piety:* Faith is not a grim mechanical duty; it is an internal fountain of joy, intellectual elegance, and moral beauty.
 
-#### [26] Reconciling Between Them with Impartial Justice
-- Facilitate swift arbitration based on truth, restorative justice, and genuine reconciliation.
+#### [15] Natural Revulsion Toward Sin and Rebellion
+- *Wa Karraha Ilaykumul-Kufra wal-Fusūqa wal-'Iṣyān:* Generating an instinctual disgust toward disbelief, moral deviance, and anarchic rebellion.
+- *Psychological Re-Engineering:* The truly illuminated heart recoils from sin just as the physical body recoils from rotting filth.
 
-#### [27] Combating the Obstinate Aggressor (Tabghee)
-- If one faction defies arbitration and continues violent transgression, fight the oppressor collectively!
-
-#### [28] Until It Returns to the Command of Allah
-- Hatta tafee'a ila amrillahi: until the rogue faction yields and submits back to the divine decree of justice.
-
-### PILLAR 08: THE CHARTER OF UNIVERSAL BROTHERHOOD
-*Innamal-Mu'minoona Ikhwah, Absolute Equity (Aqsitoo) & Receiving Mercy*
-
-#### [29] Reconciling with Absolute Equity (Aqsitoo)
-- When the aggressor complies, make peace between them with fairness and be meticulously just!
-
-#### [30] Allah Loves the Meticulously Just (Muqsiteen)
-- Innallaha yuhibbu al-muqsiteen: Allah deeply loves those who establish uncompromising equity.
-
-#### [31] The Sovereign Declaration: Believers Are Brethren!
-- Innama al-mu'minoona ikhwatun: believers are nothing less than an indivisible spiritual family and brotherhood!
-
-#### [32] Reconcile Between Your Two Brothers to Find Mercy
-- So reconcile between your brothers and maintain Taqwa so that you may receive divine mercy.
+#### [16] The Hallmark of the Truly Guided (Ar-Rāshidūn)
+- *Ulā'ika Humur-Rāshidūn:* Those blessed with this internal moral compass are the genuinely mature, balanced, and upright souls.
+- *Unmerited Bounty:* *Faḍlam Minallāhi wa Ni'mah*—pure grace and divine endowment from the Knower of Hearts and Master of Wisdom.
 
 ---
 
-## Plate 05: PROHIBITION OF RIDICULE & DEROGATORY LABELS
-**Section:** `PLATE 05 : PRESERVING DIGNITY` | **Focus:** Pillars 09 & 10: Ban on Social Mockery, Preserving Honor & Prohibition of Sarcastic Nicknames (Tanabuz)
+## Plate 03: CONFLICT RESOLUTION & THE UNIVERSAL FRATERNITY
+**Section:** `PLATE 03 : CIVIC JUSTICE & MEDIATION` | **Focus:** Pillars 05 & 06: Warring Believing Factions, Neutral Arbitration, Suppressing the Aggressor (Tabghī) & The Sacred Fraternity (Ayāt 9–10)
 
-### PILLAR 09: NO GROUP RIDICULING ANOTHER GROUP
-*La Yaskhar Qawmun min Qawm, The Mocked May Be Better & Ban on Condescension*
+### PILLAR 05: THE JURISPRUDENCE OF CIVIC RECONCILIATION
+*Two Believing Factions Clashing, Fa-Aṣliḥū, Fighting the Aggressor & Absolute Justice*
 
-#### [33] Let No Community Ridicule Another Community
-- O you who believe, let not one group mock or demean another group in arrogant superiority.
+#### [17] Conflict Between Believing Communities Acknowledged
+- *Wa In Ṭā'ifatāni Minal-Mu'minīnaqtatalū:* The Qur'an realistically recognizes that armed conflict can erupt even between authentic believers.
+- *Retaining Faith Identity:* Engaging in civil strife is a catastrophic sin, yet the Qur'an still labels both factions as believers (*Minal-Mu'minīn*).
 
-#### [34] Perhaps the Mocked Are Far Better Before God
-- It may well be that the mocked are vastly superior in character, devotion, and divine honor.
+#### [18] Mandatory Third-Party Mediation (Fa-Aṣliḥū)
+- *Fa-Aṣliḥū Baynahumā:* The collective Muslim community is under absolute moral and legal obligation to intervene immediately as neutral arbiters.
+- *Active Peacemaking:* Passive bystander apathy during communal bloodshed is condemned as complicity with destruction.
 
-#### [35] Nor Shall Women Ridicule Other Women
-- Nor should women scoff at or demean other women: divine prohibition against all social snobbery.
+#### [19] Mobilizing Against the Transgressor (Tabghī)
+- *Fa-Im-Baghat Iḥdāhumā 'Alal-Ukhrā Fa-Qātilul-Latī Tabghī:* If one faction rejects peace terms and tyrannizes the other, fight the aggressor!
+- *Collective Security:* Establishing principled, armed deterrence against rogue aggression until it submits to the judgment of Allah (*Ta-fī'a Ilā Amrillāh*).
 
-#### [36] Eradicating Toxic Elitism and Social Sarcasm
-- Surah Al-Hujurat tears down the haughty habits of tribal, class, and aesthetic condescension.
-
-### PILLAR 10: BAN ON DEFAMATION & OFFENSIVE NICKNAMES
-*Wa La Talmizoo Anfusakum, No Tanabuz bil-Alqab & Unrepentant Are Wrongdoers*
-
-#### [37] Do Not Defame or Slander Yourselves
-- Wa la talmizoo anfusakum: do not insult, taunt, or defame one another, for believers are one soul.
-
-#### [38] Do Not Revile Each Other with Sarcastic Nicknames
-- Wa la tanabazoo bil-alqab: do not brand each other with derogatory, hurtful, or sarcastic labels.
-
-#### [39] Wretched is the Title of Iniquity After Faith
-- Bi'sa al-ismu al-fusooqu ba'dal-iman: how foul to label someone with sin after they entered faith!
-
-#### [40] Those Who Do Not Repent Are the Real Transgressors
-- And whoever does not desist and repent: those are the persistent, arrogant wrongdoers (Zalimoon).
+#### [20] Reconciliation with Absolute Equity (Bi'l-'Adli wa Aqsiṭū)
+- *Fa-Aṣliḥū Baynahumā Bil-'Adli wa Aqsiṭū:* Once the oppressor ceases violence, make peace between them with immaculate, objective justice.
+- *No Vindictive Spoils:* Peace must not be an instrument of punitive humiliation; Allah deeply loves the rigorously just (*Al-Muqsiṭīn*).
 
 ---
 
-## Plate 06: BANNING UNFOUNDED SUSPICION, SPYING & GHEEBAH
-**Section:** `PLATE 06 : INNER PURITY` | **Focus:** Pillars 11 & 12: Avoid Much Conjecture, Wa La Tajassasoo (Do Not Spy) & The Repulsive Parable of Backbiting
+### PILLAR 06: THE ETERNAL CHARTER: INNAMAL-MU'MINŪNA IKHWATUN
+*The Sacred Fraternity, Reconciling Brethren & Attaining Cosmic Mercy*
 
-### PILLAR 11: AVOIDING MUCH UNFOUNDED CONJECTURE (ZANN)
-*Ijtaniboo Katheeran minaz-Zann, Some Suspicion is Sin & Protecting Minds*
+#### [21] The Axiomatic Declaration: Believers Are Brothers
+- *Innamal-Mu'minūna Ikhwah:* The definitive constitutional axiom—all believers across the globe constitute a single indivisible brotherhood.
+- *Ontological Kinship:* Faith fraternity outranks biological lineage, national citizenship, economic class, and ethnic tribalism.
 
-#### [41] Avoid Much Groundless Suspicion (Zann)
-- Ijtaniboo katheeran minaz-zann: steer far clear of entertaining unwarranted suspicions and cynical paranoia.
+#### [22] The Continuous Duty of Interpersonal Repair
+- *Fa-Aṣliḥū Bayna Akhawaykum:* Continuously repair fractures, soothe bruised egos, and heal resentments between your fellow brethren.
+- *The Social Weaver:* The believer spends their life weaving social cohesion, extinguishing sparks of discord before they ignite forest fires.
 
-#### [42] Indeed, Some Suspicion is an Outright Sin
-- Inna ba'da az-zanni ithm: harbor no malicious assumptions, for unverified suspicion corrupts hearts.
+#### [23] Vigilant Taqwa as the Foundation of Community
+- *Wattaqullāha:* Re-anchor all social interactions, dispute settlements, and political negotiations in vigilant consciousness of God.
+- *The Supreme Deterrent:* Without God-consciousness, legal arbitrations degenerate into corrupt power plays and manipulative deals.
 
-#### [43] Preserving the Sanctity of Good Conjectures
-- Believers must grant fellow brethren the benefit of the doubt and assume virtuous intent by default.
-
-#### [44] The Psychological Shield of Communal Trust
-- Protecting the social fabric from rotting under secret distrust, jealousy, and imagined slights.
-
-### PILLAR 12: DO NOT SPY & CONSUMING A DEAD BROTHER'S FLESH
-*Wa La Tajassasoo, Wa La Yaghtab & The Horrific Parable of Necrophagy*
-
-#### [45] Do Not Spy into Private Faults (Wa La Tajassasoo)
-- Do not pry, snoop, wiretap, or investigate the private shortcomings and hidden flaws of people.
-
-#### [46] Do Not Backbite One Another (Wa La Yaghtab)
-- Do not speak of your brother behind his back in a manner that he would dislike or find offensive.
-
-#### [47] Would You Love to Eat the Flesh of Your Dead Brother?
-- A-yuhibbu ahadukum an ya'kula lahma akheehi maytan: would any of you relish eating dead rotting flesh?!
-
-#### [48] You Loathe It! So Fear Allah Who Accepts Repentance
-- Fakarihtumooh: you abhor it instinctively! So fear Allah; indeed, Allah is ever Accepter of Repentance.
+#### [24] The Prerequisite for Attaining Divine Mercy
+- *La'allakum Turḥamūn:* Divine communal mercy descends in direct proportion to how tenderly and justly believers treat one another.
+- *The Cosmic Reflex:* "Show mercy to those on earth, and the One in the heavens will show mercy unto you."
 
 ---
 
-## Plate 07: THE UNIVERSAL CHARTER OF HUMAN EQUALITY
-**Section:** `PLATE 07 : HUMAN BROTHERHOOD` | **Focus:** Pillars 13 & 14: Created from Male and Female, Nations and Tribes (Li-Ta'arafoo) & True Nobility is Taqwa
+## Plate 04: THE THREE SOCIAL DISEASES: MOCKERY, DEFAMATION & LABELS
+**Section:** `PLATE 04 : PSYCHOLOGICAL HYGIENE & TONGUE RESTRAINT` | **Focus:** Pillars 07 & 08: Outlawing Sarcasm and Ridicule, Defaming Yourselves (Anfusakum) & Weaponized Nicknames (Ayah 11)
 
-### PILLAR 13: THE COMMON GENESIS OF ALL HUMANITY
-*Ya Ayyuhan-Nas, Single Male and Female & Universal Human Dignity*
+### PILLAR 07: BANNING ARROGANT RIDICULE & SELF-INJURY
+*Lā Yaskhar Qawm, Concealed Worth, Insulting Yourselves & The Collective Organism*
 
-#### [49] Universal Address to the Entire Human Race
-- Ya ayyuhan-nas: O mankind! A global declaration directed beyond tribal or sectarian boundaries.
+#### [25] The Absolute Ban on Mockery and Sarcasm
+- *Lā Yaskhar Qawmum-Min Qawm:* No group of men or women shall ever ridicule, demean, or lampoon another group.
+- *The Root of Sarcasm:* Ridicule is born of spiritual narcissism—assuming personal moral, intellectual, or aesthetic superiority over others.
 
-#### [50] Created from a Single Male and Female
-- Inna khalaqnakum min dhakarin wa untha: all human beings originate from the same mother and father.
+#### [26] The Concealed Worth: They May Be Far Superior
+- *'Asā Ay-Yakūnū Khayram-Minhum:* The mocked individual may hold an exalted, beloved rank before Allah far surpassing the arrogant satirist.
+- *The Illusion of Status:* Worldly advantages (wealth, beauty, articulation) are zero proof of spiritual rank in the cosmic register.
 
-#### [51] Total Demolition of Racial and Blood Superiority
-- Eradicating all notions of racial supremacy, ethnic chosenness, genetic pride, or caste dominance.
+#### [27] The Profound Phrasing: Do Not Insult Yourselves
+- *Wa Lā Talmizū Anfusakum:* "And do not defame or insult your own selves!"—a breathtaking linguistic formulation.
+- *The Collective Organism:* Because believers form a single unified spiritual body, stabbing a brother's honor is literally self-mutilation!
 
-#### [52] Inherent Sacred Dignity Bestowed on Every Soul
-- Establishing universal biological kinship connecting all races across geography and historical eras.
-
-### PILLAR 14: DIVERSITY FOR MUTUAL RECOGNITION (LI-TA'ARAFOO)
-*Nations and Tribes to Know, Inna Akramakum 'Indallahi Atqakum & Complete Knowledge*
-
-#### [53] Made into Diverse Nations and Lineages
-- Wa ja'alnakum shu'ooban wa qaba'ila: We fashioned you into diverse cultural nations and tribes.
-
-#### [54] For Mutual Recognition, Not Hegemony (Li-Ta'arafoo)
-- Li-ta'arafoo: so that you may enrich, understand, and know one another, not despise or subjugate!
-
-#### [55] True Nobility Rests Only in God-Consciousness
-- Inna akramakum 'indallahi atqakum: the most noble of you in the sight of Allah is the most pious!
-
-#### [56] Allah is Omniscient and Fully Acquainted
-- Innallaha 'Aleemun Khabeer: Allah is fully cognizant of genuine inner virtue, free from mortal biases.
+#### [28] Feminine Sarcasm Addressed with Specific Symmetry
+- *Wa Lā Nisā'um-Min Nisā'in:* Explicitly reiterating the prohibition among women, outlawing social ostracization, gossip, and vanity circles.
+- *Universal Moral Standard:* Protecting human dignity across every demographic sector without exception.
 
 ---
 
-## Plate 08: TRUE FAITH VS VERBAL BEDOUIN ASLAMNA
-**Section:** `PLATE 08 : TRUE IMAN` | **Focus:** Pillars 15 & 16: Verbal Submission vs Inner Faith & The True Believers Who Never Harbor Skeptical Doubt
+### PILLAR 08: ERADICATING WEAPONIZED NICKNAMES (AT-TANĀBUZ)
+*Lā Tanābazū bil-Alqāb, Wretchedness of Wicked Names & Unrepentant Tyranny*
 
-### PILLAR 15: THE BEDOUINS PROCLAIMING ASLAMNA
-*Qalati al-A'rabu Amanna, Say You Submitted & Iman Has Not Entered Hearts*
+#### [29] Outlawing Offensive Nicknames and Monikers
+- *Wa Lā Tanābazū Bil-Alqāb:* Never brandish sarcastic labels, derogatory nicknames, or weaponized slurs against one another.
+- *The Cruelty of Shaming:* Targeting physical flaws, familial background, past mistakes, or ethnic traits to inflict psychological scars.
 
-#### [57] The Desert Nomads Claim: We Have Believed!
-- Qalatil-a'rabu amanna: the Bedouins boastful proclamation: We have attained complete faith!
+#### [30] The Wretched Reversion to Disobedience
+- *Bi'sal-Ismul-Fusūqu Ba'dal-Īmān:* How wretched it is to trade the noble mantle of faith for the filthy reputation of sinful wickedness!
+- *Spiritual Demotion:* Slandering brethren with ugly names strips away the dignity of Islam, reducing the abuser to pagan vulgarity.
 
-#### [58] Say: You Have Not Yet Attained True Faith
-- Qul lam tu'minoo: declare firmly that you have not yet reached the spiritual threshold of true Iman.
+#### [31] The Injunction of Immediate Repentance
+- *Wa Mal-Lam Yatub:* Whoever fails to immediately cease offensive labeling and offer sincere amends to the victim.
+- *The Moral Urgency:* The clock of accountability is ticking; sins against human honor require direct personal restitution.
 
-#### [59] Rather Say: We Have Outwardly Submitted (Aslamna)
-- Walakin qooloo aslamna: rather acknowledge that you have surrendered to the political covenant of Islam.
-
-#### [60] Until Faith Truly Permeates and Softens Hearts
-- Wa lamma yadkhulil-imanu fee quloobikum: for true faith has not yet entered and blossomed within your chests.
-
-### PILLAR 16: THE SINCERE BELIEVERS STRIVING UNWAVERINGLY
-*Those Who Believe and Doubt Not, Striving with Wealth and Lives & Sadiqoon*
-
-#### [61] The Authentic Definition of True Believers
-- Innamal-mu'minoon: true believers are exclusively those who had complete conviction in Allah and Messenger.
-
-#### [62] Then Never Harbor Any Lingering Doubt (Lam Yartaboo)
-- Thumma lam yartaboo: their faith remains pristine, never shaken by skeptical cynicism or hypocrisy.
-
-#### [63] Striving with Their Wealth and Lives in Allah's Way
-- Wa jahadoo bi-amwalihim wa anfusihim fee sabeelillah: sacrificing fortune and life for truth.
-
-#### [64] Those Are the Uncompromisingly Sincere (Sadiqoon)
-- Ula'ika humu as-sadiqoon: those are the ones whose deeds authenticate their words with truth!
+#### [32] The Severe Indictment: Truly The Oppressors
+- *Fa-Ulā'ika Humuẓ-Ẓālimūn:* "Then it is they who are the absolute, unjust oppressors (*Aẓ-Ẓālimūn*)!"
+- *No Trivial Sins:* What modern culture brushes off as casual banter or online trolling is categorized by Allah as systemic oppression.
 
 ---
+
+## Plate 05: THE THREE INTERPERSONAL SINS: SUSPICION, SPYING & SLANDER
+**Section:** `PLATE 05 : PRIVACY RIGHTS & CANNIBALISTIC GHEEBAH` | **Focus:** Pillars 09 & 10: Purging Toxic Suspicion, Criminalizing Spying (Tajassus) & The Visceral Horror of Consuming Dead Flesh (Ayah 12)
+
+### PILLAR 09: PURGING TOXIC PARANOIA & SURVEILLANCE
+*Ijtanibū Kathīram minaz-Ẓann, Some Suspicion is Sin & The Sanctity of Private Homes*
+
+#### [33] Preemptive Avoidance of Chronic Suspicion
+- *Ijtanibū Kathīram-Minaz-Ẓann:* Proactively avoid the vast majority of baseless assumptions, unvetted conjectures, and paranoid theories.
+- *Mental Sanitation:* Allowing suspicious thoughts to run rampant corrodes the psychological wells of human fellowship and marital trust.
+
+#### [34] The Indictment: Some Suspicion is Sinful Crime
+- *Inna Ba'ḍaẓ-Ẓanni Ithm:* Indeed, harbored suspicion lacking objective evidence constitutes an active, recorded spiritual transgression.
+- *The Presumption of Innocence:* Islamic jurisprudence establishes default purity and good faith for every individual until verified otherwise.
+
+#### [35] Outlawing Intrusive Surveillance and Spying
+- *Wa Lā Tajassasū:* The absolute legal and ethical prohibition: "And do not spy upon one another!"
+- *The Sanctity of Privacy:* Outlawing wiretapping, eavesdropping, hacking, peeking behind curtains, or probing into private personal matters.
+
+#### [36] The Juridical Distinction: Tajassus vs. Taḥassus
+- *Tajassus:* Stalking concealed flaws and vulnerabilities with malicious intent—strictly criminalized under Islamic constitutional law.
+- *Taḥassus:* Gathering legitimate intelligence to avert public catastrophe or locating missing family members with benevolent purpose.
+
+---
+
+### PILLAR 10: THE VISCERAL HORROR: DEVOURING HUMAN CORPSES
+*Lā Yaghtab, Consuming Brother's Dead Flesh, Fa-Karihtumūh & The Repentant Return*
+
+#### [37] The Total Ban on Backbiting (Al-Ghībah)
+- *Wa Lā Yaghtab Ba'ḍukum Ba'ḍā:* No one among you shall ever speak behind another's back regarding that which they dislike.
+- *The Prophetic Definition:* "Mentioning your brother with what he dislikes, even if it is true; if it is false, you have committed slander (*Buhtān*)!"
+
+#### [38] The Visceral Aesthetic Metaphor: Eating Dead Flesh
+- *A-Yuḥibbu Aḥadukum An Ya'kula Laḥma Akhīhi Maytan:* "Would any one of you relish devouring the rotting flesh of his dead brother?"
+- *The Psychological Shock:* Attacking an absent person who cannot defend their honor is identical to tearing strips of raw flesh off a corpse.
+
+#### [39] The Universal Human Revulsion: Fa-Karihtumūh
+- *Fa-Karihtumūh:* "You naturally and instinctively detest and recoil from it in utter nausea!"
+- *Emotional Reconditioning:* Linking the conversational pleasure of malicious gossip with the vomit-inducing horror of cannibalism.
+
+#### [40] The Door of Redemption: At-Tawwāb ar-Raḥīm
+- *Wattaqullāha Innallāha Tawwābur-Raḥīm:* Fear Allah, make amends to those you have slandered, and return to the sanctuary of His mercy.
+- *Boundless Grace:* Allah repeatedly accepts the repentance of those who cleanse their tongues and restore human dignity.
+
+---
+
+## Plate 06: THE UNIVERSAL HUMAN CHARTER & THE TAQWA METRIC
+**Section:** `PLATE 06 : GLOBAL ANTHROPOLOGY & EQUALITY` | **Focus:** Pillars 11 & 12: Created from One Pair, Nations and Tribes for Mutual Acquaintance (Li-Ta'ārafū) & The Nobility of Taqwa (Ayah 13)
+
+### PILLAR 11: DEMOLISHING RACIAL SUPREMACY: LI-TA'ĀRAFŪ
+*Yā Ayyuhan-Nās, One Male and Female, Shu'ūb and Qabā'il & The Teleology of Diversity*
+
+#### [41] The Universal Address to All Humanity
+- *Yā Ayyuhan-Nās:* The scope transcends theological boundaries, addressing every single member of the human species directly.
+- *The Common Ancestral Source:* *Innā Khalaqnākum Min Dhakarin wa Unthā*—every human being originates from a shared father (Adam) and mother (Hawwa).
+
+#### [42] Obliterating Biological and Caste Superiority
+- *Racial Egalitarianism:* No race, genetic lineage, skin tone, or ethnic pedigree possesses intrinsic superiority over any other.
+- *The Farewell Address:* "No Arab has superiority over a non-Arab, nor white over black, except by piety and good action."
+
+#### [43] The Architecture of Diversity: Nations and Tribes
+- *Wa Ja'alnākum Shu'ūban wa Qabā'il:* Structuring humanity deliberately into diverse macro-nations (*Shu'ūb*) and micro-tribes (*Qabā'il*).
+- *Pluralism as Design:* Diversity is not an evolutionary accident or social liability; it is an intentional, magnificent divine creation.
+
+#### [44] The Sacred Purpose: Mutual Acquaintance (Li-Ta'ārafū)
+- *Li-Ta'ārafū:* Engineered specifically so you may know one another, engage in cultural exchange, learn languages, and build shared welfare.
+- *Refuting Clash of Civilizations:* Pluralism is engineered for constructive synergy (*Ta'āruf*), never xenophobic war or colonial subjugation (*Tanākur*).
+
+---
+
+### PILLAR 12: THE SOLE METRIC OF HUMAN NOBILITY (INNA AKRAMAKUM)
+*Akramakum 'Indallāhi Atqākum, Beyond Wealth and Pedigree & Omniscient Evaluation*
+
+#### [45] The Demolition of Worldly Hierarchies
+- *De-weaponizing Privilege:* Lineage, hereditary titles, bank accounts, and imperial banners carry zero weight before the Creator.
+- *The Illusion of Aristocracy:* Earthly nobility is an artificial social game; the real status matrix operates on cosmic moral scales.
+
+#### [46] The Sole Universal Nobility Index: Taqwa
+- *Inna Akramakum 'Indallāhi Atqākum:* "Indeed, the most noble of you in the sight of Allah is the most righteous and god-conscious of you!"
+- *The Democratic Gold Standard:* True greatness is accessible to all: the enslaved laborer can outrank emperors through pure devotion and justice.
+
+#### [47] The Divine Attributes of True Valuation
+- *Innallāha 'Alīmun Khabīr:* Allah is infinitely All-Knowing of inward motives and thoroughly Cognizant of subtle deeds.
+- *No Counterfeiting Taqwa:* Humans can stage public piety for social media; Allah evaluates the microscopic sincerity of the heart.
+
+#### [48] The Foundation of Islamic Civil Rights
+- *Universal Human Dignity:* Ayah 13 constitutes the foundational Magna Carta of universal human rights, racial equality, and cosmic justice.
+- *A Global Antidote:* The timeless remedy to modern nationalism, ethno-fascism, and systemic racial oppression.
+
+---
+
+## Plate 07: NOMINAL SUBMISSION VS. INTERNALIZED FAITH
+**Section:** `PLATE 07 : SPIRITUAL PSYCHOLOGY` | **Focus:** Pillars 13 & 14: The Desert Bedouins' Claim, Say "You Have Submitted" (Aslamnā), Faith Penetrating Hearts & True Striving (Ayāt 14–15)
+
+### PILLAR 13: THE BIFURCATION: ISLAM VS. IMAN
+*Qālatil-A'rābu Āmannā, Qul Lam Tu'minū, Aslamnā & Faith Entering the Heart*
+
+#### [49] The Premature Claim of the Desert Bedouins
+- *Qālatil-A'rābu Āmannā:* Nomadic desert tribes arrived declaring: "We have attained complete, unshakeable faith!"
+- *Superficial Self-Assessment:* Human beings routinely confuse basic intellectual agreement or tribal affiliation with deep spiritual transformation.
+
+#### [50] The Firm Prophetic Correction: You Have Not Believed
+- *Qul Lam Tu'minū:* "Say to them: You have not yet believed!"—a blunt, uncompromising diagnostic refusal to indulge spiritual pretension.
+- *Precision in Terminology:* Guarding sacred vocabulary; true faith (*Īmān*) cannot be cheapened into a superficial identity badge.
+
+#### [51] The Accurate Nomenclature: We Have Submitted (Aslamnā)
+- *Wa Lākin Qūlū Aslamnā:* "Rather say: 'We have submitted in external surrender (*Aslamnā*)!'"
+- *The Graduated Path:* *Islam* is the external gate: behavioral conformity, civil laws, and ritual actions; *Iman* is internal illumination.
+
+#### [52] When Faith Has Not Yet Penetrated the Deep Heart
+- *Wa Lammā Yadkhulil-Īmānu Fī Qulūbikum:* "For true faith has not yet entered and taken root within the depths of your hearts!"
+- *The Interior Journey:* True faith requires rigorous self-purification, time, sacrifice, and divine light to penetrate the spiritual cortex.
+
+---
+
+### PILLAR 14: THE LIVING DEFINITION OF THE TRUE BELIEVER
+*Innamal-Mu'minūn, Believing Without Doubt, Striving with Wealth and Life & Aṣ-Ṣādiqūn*
+
+#### [53] Belief in Allah and His Messenger
+- *Innamal-Mu'minūnalladhīna Āmanū Billāhi wa Rasūlih:* The true believers are those who firmly place their total trust in Allah and His Messenger.
+- *The Unshakeable Anchor:* Grounded in rational and spiritual certitude, undeterred by philosophical doubts or societal ridicule.
+
+#### [54] The Eradication of Paralyzing Doubt (Lam Yartābū)
+- *Thumma Lam Yartābū:* "And then, they never entertained lingering doubt or hesitation!"
+- *Cognitive Steadfastness:* Weathering historical storms, intellectual critiques, and personal hardships with serene, immovable conviction.
+
+#### [55] Active Striving with Wealth and Physical Lives
+- *Wa Jāhadū Bi-Amwālihim wa Anfusihim Fī Sabīlillāh:* Striving vigorously with their financial fortunes and physical lives in the path of Allah.
+- *The Crucible of Action:* Genuine faith is validated on the anvil of sacrifice; it never settles for passive armchair commentary.
+
+#### [56] The Sovereign Verdict: They Are The Truthful (Aṣ-Ṣādiqūn)
+- *Ulā'ika Humuṣ-Ṣādiqūn:* "It is they alone who are the genuinely truthful in their claim of faith!"
+- *The Sealed Honor:* Honored by the Sovereign Creator as authentic witnesses of truth in both this world and the hereafter.
+
+---
+
+## Plate 08: THE ILLUSION OF FAVOR & COSMIC OMNISCIENCE
+**Section:** `PLATE 08 : SOTERIOLOGICAL GRACE & THE UNSEEN` | **Focus:** Pillars 15 & 16: Teaching Allah Your Religion?, Reproaching with Islam, Divine Grace of Guidance & The Knower of Cosmic Secrets (Ayāt 16–18)
+
+### PILLAR 15: DECONSTRUCTING THE TRANSACTIONAL CONSCIENCE
+*A-Tu'allimūnallāh, Yamunnūna 'Alayka, Balillāhu Yamunnu & The Gift of Guidance*
+
+#### [57] Are You Presuming to Teach Allah Your Creed?
+- *Qul A-Tu'allimūnallāha Bi-Dīnikum:* "Say: Do you presume to inform Allah of the contents of your religion and internal faith?"
+- *The Absurdity of Human Hubris:* Attempting to instruct the All-Knowing Creator regarding your personal loyalty or inner thoughts.
+
+#### [58] Encompassing Every Galaxy and Molecule
+- *Wallāhu Ya'lamu Mā Fis-Samāwāti wa Mā Fil-Arḍ:* Allah already encompasses every atom in the heavens and every hidden grain within the earth.
+- *Absolute Omniscience:* Before a thought crosses the human mind, the Sovereign Lord has already cataloged its trajectory.
+
+#### [59] Reproaching the Prophet with Their Conversion
+- *Yamunnūna 'Alayka An Aslamū:* Desert delegates boasted to the Prophet, feeling they did him an immense political favor by embracing Islam.
+- *Transactional Arrogance:* Treating religious commitment like a transactional concession made to human leaders or social causes.
+
+#### [60] The Transcendent Correction: Allah Favored You!
+- *Balillāhu Yamunnu 'Alaykum An Hadākum Lil-Īmān:* "No! Rather, Allah has bestowed the supreme, unmerited favor upon you by guiding you to faith!"
+- *The Debt of Gratitude:* Guided faith is the most precious cosmic treasure; the believer owes everything to God, God owes nothing to man.
+
+---
+
+### PILLAR 16: THE KNOWER OF THE COSMIC UNSEEN
+*Ghaybas-Samāwāt, All-Seeing Sovereign & The Eternal Seal of Hujurat*
+
+#### [61] The Condition of Authenticity: In Kuntum Ṣādiqīn
+- *In Kuntum Ṣādiqīn:* "If indeed you are truthful in your claim of loving truth and seeking eternal salvation."
+- *Internal Integrity:* Genuine gratitude to Allah is the ultimate hallmark separating the sincere believer from the spiritual fraud.
+
+#### [62] The Sole Keeper of the Unseen Horizons
+- *Innallāha Ya'lamu Ghaybas-Samāwāti Wal-Arḍ:* Allah alone holds the exclusive keys to the absolute unseen of the cosmic vaults and earth.
+- *The Outer Boundaries:* Human science observes the physical periphery; Allah encompasses the metaphysical reality behind all existence.
+
+#### [63] The All-Seeing Sovereign (Baṣīrun Bimā Ta'malūn)
+- *Wallāhu Baṣīrum-Bimā Ta'malūn:* "And Allah is ever All-Seeing of every single deed, whisper, and motivation you harbor!"
+- *The Unsleeping Eye:* Every whispered gossip, investigative verification, and peaceful reconciliation is witnessed and eternally preserved.
+
+#### [64] The Resounding Seal of the Social Constitution
+- *The Capstone of Islamic Civilization:* Closing Surah Al-Hujurat on the majestic harmony of Omniscience (*'Alīm*), Omnipresence (*Baṣīr*), and Grace (*Minnah*).
+- *The Return of the Believer:* Stepping out into the world equipped with sacred reverence, verified speech, pure brotherhood, and humble gratitude.
