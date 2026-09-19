@@ -17,8 +17,8 @@
 - *Elevating the Law:* Demonstrating that no human being, even the beloved Messenger, possesses authority to restrict divine permissions.
 
 #### [02] The Incident of the Self-Denying Vow
-- *The Honey and Concubine Oaths:* Swearing to abstain from pure mountain honey or domestic intimacy to appease spousal jealousy.
-- *The Trap of Over-Accommodation:* Warning against sacrificing personal legitimate rights to manage unreasonable domestic demands.
+- *The Honey Vow and Domestic Harmony:* Swearing to abstain from pure mountain honey or lawful domestic comforts to preserve domestic peace and address natural spousal sensitivities.
+- *The Trap of Over-Accommodation:* Warning against sacrificing personal legitimate rights to manage domestic sensitivities.
 
 #### [03] Seeking the Pleasure of Mortal Spouses
 - *Tabtaghī Marḍāta Azwājik:* Seeking the temporary satisfaction of human wives at the cost of restricting halal bounties.
