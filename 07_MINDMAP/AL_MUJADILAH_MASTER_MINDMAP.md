@@ -1,286 +1,365 @@
 # Surah Al-Mujadilah: Master Mindmap Knowledge Architecture
-### 16:9 Landscape Cartography • 8 Plates • 16 Thematic Pillars • 64 Analytical Cards
-**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Ibn al-Qayyim)
-**Operating Principle:** Read. Reflect. Return.
+### 16:9 Landscape Cartography • Dual-Engine Ultra-Deep Edition (8 Plates • 16 Thematic Pillars • 64 Analytical Cards)
+**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Biqa'i) + Audio Archive Lectures (4 Foundation Dispatches, 01h 05m 14s)  
+**Operating Principle:** READ. REFLECT. RETURN.  
+**Cartographic Registry:** `07-MUJADILAH-MM-001`  
 
 ---
 
 ## Plate 01: THE PLEA HEARD ACROSS SEVEN HEAVENS
-**Section:** `PLATE 01 : THE PLEA HEARD` | **Focus:** Pillars 01 & 02: Khawlah's Dialogue, Divine Hearing, Abolition of Zihar & Repudiation of False Speech
+**Section:** `PLATE 01 : THE PLEA & ZIHAR` | **Focus:** Pillars 01 & 02: Khawlah's Petition, Divine Hearing, Abolition of Zihar & Repudiation of False Speech (Ayāt 1–2)
 
 ### PILLAR 01: THE DIVINE RESPONSE TO KHAWLAH
-*Qad Sami'a Allahu, The Woman Pleading, Dialogue Heard & The All-Hearing*
+*Qad Sami'a Allahu, The Woman Pleading, Overheard Dialogue & All-Hearing Witness*
 
 #### [01] The Sovereign Hearing of the Weak
-- Qad sami'a Allahu qawla allati tujadiluka fi zawjiha: Allah has heard the speech of the woman who pleaded with you.
+- *Qad Sami'allahu:* Allah has heard the petition of the woman who pleaded with you regarding her husband.
+- *Validating the Oppressed:* Establishing that the private tears of an impoverished woman command direct celestial intervention.
 
-#### [02] Khawlah's Agony Before the Messenger
-- Khawlah bint Tha'labah poured out her distress concerning her husband Aws, weeping over her ruined household.
+#### [02] Khawlah's Domestic Agony
+- *The Broken Hearth:* Khawlah bint Tha'labah poured out her distress concerning her husband Aws, weeping over ruined children.
+- *Moral Tenacity:* Refusing to surrender to unjust custom, engaging the Prophet with persistent moral and emotional debate.
 
 #### [03] The Dialogue Overheard by Allah
-- Wallahu yasma'u tahawurakuma: Allah heard your mutual conversation while 'A'ishah sat close by yet missed words.
+- *Wallahu Yasma'u Tahawurakuma:* Divine hearing capturing every nuanced whisper in the small clay chamber.
+- *Transcending Sensory Limits:* 'A'ishah sat a few paces away and missed words, yet the Creator heard from above seven heavens.
 
-#### [04] The Infallible Witness of Pain
-- Inna Allaha Samee'un Baseer: Allah is intimately All-Hearing and All-Seeing, validating the voice of the distressed.
+#### [04] The Infallible Witness of Distressed Souls
+- *Inna Allaha Samee'un Baseer:* The Sovereign Lord is intimately All-Hearing and All-Seeing over human suffering.
+- *Cosmic Accountability:* No cry of the oppressed is lost in the cosmic void; divine justice responds with active law.
+
+---
 
 ### PILLAR 02: THE DECONSTRUCTION OF PAGAN ZIHAR
-*Declaring Wives Mothers, Repulsive False Speech & Forgiving Lord*
+*Declaring Wives Mothers, Biological Motherhood, Repulsive False Speech & Divine Pardon*
 
-#### [05] Abolishing Customary Injustice
-- Repudiating the pre-Islamic practice of Zihar, where men declared wives as forbidden as their mothers' backs.
+#### [05] Abolishing Customary Oppression
+- *Pagan Injustice:* Repudiating the pre-Islamic practice of Zihar, where men declared wives taboo like their mothers' backs.
+- *Social Trapping:* Abolishing a cruel convention that left women suspended without marital rights or legal divorce.
 
-#### [06] The Sacred Status of Motherhood
-- Ma hunna ummahatihim: wives can never be mothers; none are mothers except those who endured childbirth.
+#### [06] The Sacred Biological Reality of Motherhood
+- *Mā Hunna Ummahātihim:* Wives can never be transformed into mothers by arbitrary masculine verbal pronouncements.
+- *In Ummahātuhum Illallā'ī Waladnahum:* None are mothers except those who endured gestation, labor, and childbirth.
 
-#### [07] Denouncing Repulsive Falsehoods
-- Wa innahum la-yaqooloona munkaran min al-qawli wa zoora: they utter an abhorrent statement and a blatant lie.
+#### [07] Denouncing Repulsive Falsehoods (Zoora)
+- *Munkaran minal-Qawli wa Zūrā:* Denouncing Zihar as an abhorrent verbal abomination and a blatant, fraudulent lie.
+- *Moral Responsibility in Speech:* Words carry severe legal and ethical consequences; speech cannot violate biological truth.
 
 #### [08] The Gate of Divine Leniency
-- Wa inna Allaha la-'Afuwwun Ghafoor: yet Allah is Clement and Forgiving, offering a path of legal atonement.
+- *Wa Inna Allāha la-'Afuwwun Ghafoor:* Yet Allah is Clement and Oft-Forgiving, opening a legal avenue for atonement.
+- *Rehabilitation Over Ruin:* Restoring broken families through structured expiation rather than permanent dissolution.
 
 ---
 
 ## Plate 02: THE THREEFOLD EXPIATION & OPPOSITION REBUKED
-**Section:** `PLATE 02 : EXPIATION & DEFIANCE` | **Focus:** Pillars 03 & 04: Hierarchy of Kaffarah, Emancipation, Fasting, Feeding Sixty & Humiliation of Defiers
+**Section:** `PLATE 02 : EXPIATION & OPPOSITION` | **Focus:** Pillars 03 & 04: Hierarchy of Kaffarah, Emancipation, Fasting, Feeding Sixty & Abasement of Defiers (Ayāt 3–6)
 
 ### PILLAR 03: THE RIGOROUS THREEFOLD HIERARCHY
 *Freeing a Captive, Fasting Two Consecutive Months & Feeding Sixty Indigent*
 
-#### [09] The First Tier: Emancipation
-- Those retracting Zihar must liberate an enslaved soul before resuming intimate matrimonial contact.
+#### [09] The First Tier: Emancipation of Captive
+- *Taḥrīru Raqabah:* Those retracting Zihar must liberate an enslaved human soul before resuming intimate relations.
+- *Structural Freedom:* Transforming domestic transgression into an engine of human liberation and social dignity.
 
-#### [10] Admonition for Conscious Piety
-- Dhalikum too'adhoona bih: this severe expiation is prescribed to awaken your conscience against verbal abuse.
+#### [10] Awakening Moral Conscience
+- *Dhālikum Tū'aẓūna Bih:* Prescribed as a rigorous moral discipline to awaken conscience against verbal recklessness.
+- *Wallāhu bi-Mā Ta'malūna Khabeer:* Divine awareness penetrates the sincerity of the repentance and restitution.
 
-#### [11] The Second Tier: Continuous Fasting
-- Whoever lacks the means must fast two consecutive months without breaking before touching the spouse.
+#### [11] The Second Tier: Fasting Two Months
+- *Fa-Miyām Shahrāyni Mutatābi'ayn:* Whoever lacks financial means must fast sixty consecutive days without interruption.
+- *Physical Subjugation of Ego:* Disciplining unchecked animal passions through prolonged spiritual restraint and hunger.
 
-#### [12] The Third Tier: Feeding Sixty Poor
-- Whoever is physically unable must feed sixty impoverished souls, establishing complete socio-legal mercy.
+#### [12] The Third Tier: Feeding Sixty Indigent
+- *Fa-Iṭ'āmu Sittīna Miskīnā:* Whoever is physically incapable of fasting must feed sixty impoverished human beings.
+- *Socioeconomic Mercy:* Channels domestic atonement directly into neighborhood welfare and communal relief.
+
+---
 
 ### PILLAR 04: THE HUMILIATION OF DIVINE OPPONENTS
-*Kubitna Kama Kubita, Clear Revelations & Humiliating Torment*
+*Subjugating Opposers (Kubitū), Ancient Precedents, Clear Verses & Degrading Punishment*
 
-#### [13] Subjugating Those Who Oppose Truth
-- Inna alladhina yuhaddoona Allaha wa Rasoolahu kubitoo: those who resist Allah and His Messenger are disgraced.
+#### [13] Subjugating Opponents of Truth (Kubitū)
+- *Innal-Ladhīna Yuḥāddūnallāh:* Those who set up hostile frontiers against Allah and His Messenger are cast down.
+- *Kubitū:* Struck down upon their faces in disgrace, stripped of political prestige and geopolitical power.
 
 #### [14] The Precedent of Ancient Destroyed Tyrants
-- Disgraced and humbled just as the defiant arrogance of earlier civilizations was crushed to dust.
+- *Kamā Kubital-Ladhīna min Qablihim:* Crushed and humbled just as the arrogant tyrants of antiquity were pulverized.
+- *Historical Continuity:* Falsehood appears mighty momentarily, but the law of moral collapse remains immutable.
 
-#### [15] Clarity of Revealed Legislation
-- And We have already sent down clear, decisive verses to delineate justice from societal oppression.
+#### [15] Decisive Clear Verses (Ayatin Bayyinat)
+- *Wa Qad Anzalnā Āyātim-Bayyināt:* We have already revealed unambiguous, luminous verses delineating justice.
+- *Eliminating Ambiguity:* Leaving zero excuse for those who construct oppressive social systems under divine guise.
 
-#### [16] Humiliating Punishment for Disbelievers
-- Wa lil-kafireena 'adhabun muheen: for persistent transgressors awaits a degrading, inescapable chastisement.
+#### [16] Degrading Punishment for Transgressors
+- *Wa Lil-Kāfirīna 'Adhābun Muhīn:* For stubborn transgressors awaits an agonizing, humiliating chastisement.
+- *Poetic Justice:* Those who humiliated vulnerable servants of God are repaid with eternal disgrace.
 
 ---
 
-## Plate 03: THE RECORDED FORGOTTEN DEEDS & THE FOURTH PRESENCE
-**Section:** `PLATE 03 : RECORD & WITNESS` | **Focus:** Pillars 05 & 06: Resurrected Human History, Omnipresent Witness, No Secret Trio Except He is Fourth
+## Plate 03: THE RECORDED DEEDS & THE FOURTH PRESENCE
+**Section:** `PLATE 03 : THE RECORD & THE FOURTH` | **Focus:** Pillars 05 & 06: Universal Resurrection, Ledgers of Forgotten Deeds & The Omnipresent Fourth (Ayāt 6–7)
 
 ### PILLAR 05: THE ENUMERATION OF FORGOTTEN DEEDS
-*Yawma Yab'athuhumu Allahu Jamee'an, Ahsahullahu wa Nasooh & All Things Witnessed*
+*Universal Gathering, Informed of Every Committed Action, Ledger Accounting & Eternal Witness*
 
-#### [17] The Grand Assembly of Resurrection
-- On the Day when Allah resurrects every soul simultaneously from their graves to witness truth.
+#### [17] Universal Simultaneous Resurrection
+- *Yawma Yab'athuhumullāhu Jamī'ā:* On the Day when Allah raises every human being simultaneously from dust.
+- *The Inescapable Reckoning:* Confronting the totality of humanity on a unified, unblemished stage of standing.
 
-#### [18] Informing Souls of Reality
-- Confronting human beings with the exact reality of every hidden intention and public action.
+#### [18] Informed of Every Committed Action
+- *Fa-Yunabbi'uhum bi-Mā 'Amilū:* Confronted with detailed forensic accounts of every private deed, choice, and transaction.
+- *Total Exposure:* Worldly coverups, political justifications, and secret agendas unmasked under absolute light.
 
-#### [19] Recorded by Allah, Forgotten by Man
-- Ahsahu Allahu wa nasooh: Allah meticulously registered every deed while frail mortals forgot their sins.
+#### [19] Divine Ledger Accounting (Ahsahullah)
+- *Aḥṣāhullāhu wa Nasūh:* Allah calculated and recorded every detail with precision, while human beings forgot their sins.
+- *The Fragility of Memory:* Man conveniently forgets past compromises, but the celestial registry preserves every second.
 
-#### [20] The Inescapable Witness
-- Wallahu 'ala kulli shay'in Shaheed: Allah is an active, undeniable Witness over every atom in creation.
-
-### PILLAR 06: THE UBIQUITOUS WITNESS IN SECRET COUNCILS
-*No Three Except He is Fourth, Nor Five Except Sixth, With Them Wherever They Be*
-
-#### [21] The Divine Presence in Whispered Groups
-- Ma yakoonu min najwa thalathatin illa Huwa rabi'uhum: there is no private trio without Him as fourth.
-
-#### [22] Expanding to Every Gathering
-- Nor five without Him as their sixth, nor fewer nor more except He is consciously with them wherever they reside.
-
-#### [23] Unveiling the Hidden Agenda
-- Then He will fully disclose to them what they secretly conspired on the Day of Resurrection.
-
-#### [24] Infinite Knowledge of Reality
-- Inna Allaha bi-kulli shay'in 'Aleem: Allah's primordial knowledge encompasses every private whispering.
+#### [20] The Omnipresent Cosmic Witness
+- *Wallāhu 'Alā Kulli Shay'in Shaheed:* Allah is the immediate, conscious, unblinking Witness over all reality.
+- *Total Accountability:* Eliminating the illusion of anonymity; every soul lived in the direct presence of its Creator.
 
 ---
 
-## Plate 04: CONSPIRACY REBUKED & SATANIC WHISPERS
-**Section:** `PLATE 04 : CONSPIRACY & TAQWA` | **Focus:** Pillars 07 & 08: Forbidden Whispering Resumed, False Greetings, Whispering in Taqwa & Satanic Grievance
+### PILLAR 06: THE OMNIPRESENT WITNESS IN SECRET WHISPERS
+*No Trio Except He is Fourth, The Sixth in Five-Party Talks, With Them Everywhere & Full Accounting*
 
-### PILLAR 07: SINFUL CONSPIRACIES & INSULTING SALUTATIONS
-*Returning to Forbidden Whispers, Sin, Hostility & Inverted Prophetic Greetings*
+#### [21] Cosmic Omnipresence in Whispers
+- *Mā Yakūnu min Najwā Thalāthah:* There is no clandestine whisper between three persons except He is their fourth (*Rābi'uhum*).
+- *Eliminating Secrecy:* In uncreated omniscience, divine awareness surrounds every private room and encrypted conversation.
 
-#### [25] Persisting in Banned Secret Plots
-- Have you not observed those forbidden from conspiratorial whispers returning obstinately to intrigue?
+#### [22] The Sixth in Five-Party Gatherings
+- *Wa Lā Khamsatin Illā Huwa Sādisuhum:* Nor are there five conspirators except He is their sixth (*Sādisuhum*).
+- *Mathematical Precision:* Divine surveillance scales seamlessly across every party, committee, and secret caucus.
 
-#### [26] The Anatomy of Evil Councils
-- Conspiring in sin, hostile aggression, and active disobedience against the teachings of the Messenger.
+#### [23] He is With Them Wherever They Dwell
+- *Wa Lā Adnā min Dhālika wa Lā Akthar:* Whether fewer or more, He is consciously with them wherever they dwell.
+- *The Transcendent Companion:* No geographic bunker, underground vault, or dark chamber can shield human speech from God.
 
-#### [27] Perverted Greetings to the Prophet
-- Greeting the Prophet with disguised insults: saying 'As-Samu 'Alayka' (Death upon you) instead of Salam.
-
-#### [28] Mocking the Absence of Immediate Wrath
-- Saying within themselves: 'Why does Allah not strike us dead right now if this man is truly a prophet?'
-
-### PILLAR 08: CONFERRING IN RIGHTEOUSNESS & SATAN'S PLOYS
-*Najwa in Birr and Taqwa, Satanic Sowing of Sorrow & Reliance on Allah*
-
-#### [29] The Sacred Protocol of Secret Meetings
-- O believers, when you confer privately, do not confer in sin and enmity, but in virtue and piety (Birr & Taqwa).
-
-#### [30] Reverence for the Ultimate Assembly
-- Maintain constant awe of Allah unto Whom you will all be gathered for final moral appraisal.
-
-#### [31] The Mechanism of Satanic Whispering
-- Malicious secret conspiracies are purely from Satan to cast sorrow and suspicion into believers' hearts.
-
-#### [32] The Impotence of Demonic Plots
-- Yet Satan cannot harm the believers in the least without Allah's leave; let the faithful rely upon Allah alone.
+#### [24] The Complete Accounting on Judgment Day
+- *Thumma Yunabbi'uhum bi-Mā 'Amilū Yawmal-Qiyāmah:* Then He will unveil their secret plots publicly on Judgment Day.
+- *Inna Allāha bi-Kulli Shay'in 'Aleem:* Allah’s uncreated knowledge completely encompasses every hidden intention.
 
 ---
 
-## Plate 05: MAKING ROOM IN ASSEMBLIES & THE ELEVATION OF SCHOLARS
-**Section:** `PLATE 05 : ASSEMBLIES & SCHOLARS` | **Focus:** Pillars 09 & 10: Tafassahoo fi'l-Majalis, Making Space for Others, Ranks of Knowledge & Divine Awareness
+## Plate 04: SANCTIFIED COUNSEL VS. SINFUL WHISPERS
+**Section:** `PLATE 04 : CONSPIRACY & SANCTIFIED SPEECH` | **Focus:** Pillars 07 & 08: Prohibiting Malicious Conspiracies, Perverted Greetings & Sanctified Whispers of Taqwa (Ayāt 8–10)
 
-### PILLAR 09: THE SACRED ETIQUETTE OF PUBLIC SPACE
-*Tafassahoo fi'l-Majalis, Generosity of Seating & Allah Expanding for You*
+### PILLAR 07: PROHIBITING MALICIOUS CONSPIRACIES
+*Persistent Disease of Najwa, Sin and Aggression, Perverted Greetings & Delusions of Impunity*
 
-#### [33] The Command to Make Room
-- O you who have believed, when you are told to make room within communal gatherings, generously make room.
+#### [25] The Persisting Disease of Najwa
+- *A-Lam Tara Ilal-Ladhīna Nuhū:* Have you not observed those who were expressly forbidden from clandestine whispering?
+- *Defiant Relapse:* Returning stubbornly to the very covert conspiracies that divine revelation had outlawed.
 
-#### [34] The Reciprocal Expansion from Allah
-- Yafsahi Allahu lakum: Allah will expand your provisions, your graves, and your space in Paradise.
+#### [26] Whispering for Sin, Enmity & Disobedience
+- *Yatanājawna bil-Ithmi wal-'Udwān:* Whispering together for sin (*Ithm*), aggression (*'Udwān*), and defying the Messenger.
+- *Corrosive Factionalism:* Undermining community solidarity through malicious rumors, slander, and covert sabotage.
 
-#### [35] Rising When Called to Duty
-- Wa idha qeela unshuzoo fanshuzoo: and when told to rise for prayer, charity, or collective welfare, rise promptly.
+#### [27] Perverted Greetings of the Hypocrites
+- *Hayyawka bi-Mā Lam Yuḥayyika Bihillāh:* Greeting the Prophet with twisted phrases: 'As-Samu 'Alayka' (death upon you).
+- *Cowardly Passive Aggression:* Disguising venomous malice behind polite social salutations to mock prophetic authority.
 
-#### [36] Eliminating Petty Territoriality
-- Purging social arrogance and territorial entitlement from the collective sanctuary of believers.
-
-### PILLAR 10: THE ELEVATION OF BELIEVERS AND SCHOLARS
-*Yarfa'i Allahu Alladhina Amano, Those Given Knowledge & Elevated Ranks*
-
-#### [37] The Divine Elevation of Faith
-- Allah will elevate those who have believed among you to stations of dignity in this world and the Next.
-
-#### [38] The Superior Ranks of the Knowledgeable
-- Walladhina ootoo al-'ilma darajat: and those gifted with authentic knowledge He raises by multiple degrees.
-
-#### [39] Knowledge as the Crown of Faith
-- Knowledge anchored in humility and scripture outshines mere outward ritual observance.
-
-#### [40] All-Knowing of Inner Movements
-- Wallahu bima ta'maloona Khabeer: Allah is fully Acquainted with the secret motives behind all your deeds.
+#### [28] Arrogant Delusions of Impunity
+- *Wa Yaqūlūna fī Anfusihim:* Thinking privately: 'Why does Allah not punish us immediately for our mocking speech?'
+- *Ḥasbuhum Jahannam:* Sufficient for them is Hellfire; they shall burn in it—wretched is their ultimate destination.
 
 ---
 
-## Plate 06: PRIVATE AUDIENCE & CHARITABLE ABROGATION
-**Section:** `PLATE 06 : CONSULTATION & LENIENCY` | **Focus:** Pillars 11 & 12: Charity Before Consultation, Sifting True Seekers, Leniency of Abrogation & Establishing Prayer
+### PILLAR 08: SANCTIFIED WHISPERS & SATANIC GRIEF
+*Sanctified Whispers of Birr and Taqwa, Final Gathering, Satanic Psychological Warfare & Tawakkul*
 
-### PILLAR 11: CHARITY PRECEDING PROPHETIC AUDIENCE
-*Idha Najaytumu ar-Rasoola, Offering Sadaqah, Purity of Intention & Alleviation*
+#### [29] The Standard of Sanctified Whispers
+- *Fa-Lā Tatanājaw bil-Ithm:* If you must confer in private, never whisper for sin, hostility, or rebellion against justice.
+- *Wa Tanājaw bil-Birri wat-Taqwā:* Whisper only to advance social virtue (*Birr*), charity, reconciliation, and conscious piety (*Taqwā*).
 
-#### [41] The Injunction of Prior Charity
-- When you desire private consultation with the Messenger, offer a charitable donation before your conference.
+#### [30] Consciousness of the Final Gathering
+- *Wattaqullāhalladhī Ilayhi Tuḥsharūn:* Revere Allah to whom you shall all be gathered to account for every spoken word.
+- *Integrity of Tongue:* Ensuring that what is spoken in the dark matches what is confessed in the brilliant light of day.
 
-#### [42] Purity and Betterment for Souls
-- Dhalika khayrun lakum wa athar: this requirement purifies intentions and curbs unnecessary demands.
+#### [31] Satanic Psychological Warfare
+- *Innaman-Najwā minash-Shayṭān:* Malicious clandestine whispering is inspired by Satan to cast grief into the hearts of believers.
+- *Anxiety and Paranoia:* Sowing suspicion, distrust, and emotional fatigue among righteous comrades through covert exclusion.
 
-#### [43] Exemption for the Impoverished
-- Fa-in lam tajidoo: if you lack material financial resources, Allah is Oft-Forgiving, Most Merciful.
-
-#### [44] Ali's Fulfillment of the Command
-- Narrated that Ali ibn Abi Talib was the sole companion who took a dinar, exchanged it, and gave charity to consult.
-
-### PILLAR 12: THE MERCIFUL ABROGATION & CORE PILLARS
-*A-Ashfaqtum, Fear of Spending, Repentance Accepted & Preserving Salah and Zakat*
-
-#### [45] The Gentle Divine Reproach
-- A-ashfaqtum an tuqaddimoo bayna yaday najwakum sadaqat: did you hesitate to offer charity before speaking?
-
-#### [46] Divine Forgiveness Bestowed
-- Since you could not fulfill it and Allah turned to you in mercy, the formal financial obligation was lifted.
-
-#### [47] Refocusing on Core Liturgy
-- Establish regular prayer (Salah), dispense purifying charity (Zakat), and obey Allah and His Messenger.
-
-#### [48] Absolute Awareness of Conduct
-- Wallahu Khabeerun bima ta'maloon: Allah remains intimately Aware of all your hidden and manifest works.
+#### [32] The Inviolable Shield of Tawakkul
+- *Wa Laysa bi-Ḍārrihim Shay'an:* Satan and conspirators cannot harm the believers except by the sovereign permission of Allah.
+- *Wa 'Alallāhi Fal-Yatawakkalil-Mu'minūn:* Therefore, let the faithful cast off paranoia and place unwavering trust in their Lord.
 
 ---
 
-## Plate 07: THE FACTION OF SATAN & FALSE PERJURY
-**Section:** `PLATE 07 : FACTION OF SATAN` | **Focus:** Pillars 13 & 14: Hypocrites Befriending Enemies, False Oaths, Satan's Mastery & Complete Loss
+## Plate 05: ASSEMBLY ETIQUETTE & ELEVATION OF KNOWLEDGE
+**Section:** `PLATE 05 : ETIQUETTE & SCHOLARSHIP` | **Focus:** Pillars 09 & 10: Making Room in Gatherings, Prompt Rising to Duty & The Dual Elevation of Faith and Knowledge (Ayāt 11–13)
 
-### PILLAR 13: THE DUPLICITOUS ALLIANCE WITH ENATH
-*Befriending Those Under Wrath, Neither of You Nor of Them & Swearing on Falsehood*
+### PILLAR 09: CIVIC ETIQUETTE IN GATHERINGS
+*Making Space (Tawassa'u), Divine Expansion of Grace, Prompt Rising (Fanshuzu) & Civic Harmony*
 
-#### [49] Alliances with Condemned Opponents
-- Have you not observed those who ally with people against whom Allah is angry?
+#### [33] Making Space in Assemblies (Tawassa'u)
+- *Idhā Qīla Lakum Tafassaḥū:* When told to make space in gatherings, expand and make room generously for newcomers.
+- *Erasing Spatial Arrogance:* Dismantling elitist seat reservation; welcoming every believer with open arms and dignity.
 
-#### [50] The Stranded Middle Ground
-- Ma hum minkum wa la minhum: they belong neither to the sincere believers nor to the declared enemies.
+#### [34] The Divine Expansion of Grace
+- *Yafsaḥillāhu Lakum:* Allah will expand your life, your heart, your grave, and your eternal estate in Paradise.
+- *Moral Reciprocity:* The one who expands physical space for a fellow human being is granted divine spiritual expansion.
 
-#### [51] Perjury on the Sacred Name
-- They repeatedly swear false oaths of allegiance while knowing in their hearts that they are lying.
+#### [35] Prompt Rising to Duty (Fanshuzu)
+- *Wa Idhā Qīlan-Shuzū Fanshuzū:* When summoned to rise for prayer, community defense, or good works, rise promptly.
+- *Disciplined Readiness:* Erasing sluggish inertia; responding with agility to collective moral imperatives and leadership.
 
-#### [52] The Prepared Severe Torment
-- Allah has prepared for them a severe punishment; vile indeed is the trajectory of their deceit.
-
-### PILLAR 14: SHIELDING WITH OATHS & HIZB ASH-SHAYTAN
-*Oaths as Shields, Forgotten Remembrance, Party of Satan & The True Losers*
-
-#### [53] Using Sacred Oaths as Armor
-- They take their solemn oaths as a deceptive screen to obstruct people from the straight path of Allah.
-
-#### [54] Total Domination by Satan
-- Istahwadha 'alayhimu ash-shaytanu fa-ansahum dhikr Allah: Satan has overpowered them, causing them to forget Allah.
-
-#### [55] The Proclamation of Satan's Faction
-- Ula'ika hizbu ash-shaytan: they are the official faction of Satan, marshaled under delusion.
-
-#### [56] The Absolute Doom of the Lost
-- Ala inna hizba ash-shaytani humu al-khasiroon: unassailably, the party of Satan are the ultimate losers.
+#### [36] Civic Harmony and Social Courtesy
+- *Community Solidarity:* Cultivating an atmosphere of effortless hospitality, mutual consideration, and unselfish brotherhood.
+- *Eliminating Petty Friction:* Social grace in small assemblies reflects spiritual maturity in vast civilizational endeavors.
 
 ---
 
-## Plate 08: THE FACTION OF ALLAH & TRANSCENDENT ALLEGIANCE
-**Section:** `PLATE 08 : FACTION OF ALLAH` | **Focus:** Pillars 15 & 16: Divine Decrees Victory, Disavowal of Hostile Kin, Faith Written on Hearts & Hizbullah
+### PILLAR 10: ELEVATION OF FAITH AND KNOWLEDGE
+*Yarfa'illah, Immense Degrees (Darajat), Synthesis of Intellect and Spirit & Omniscient Witness*
 
-### PILLAR 15: THE INEVITABLE TRIUMPH OF APOSTLES
-*Kataba Allahu La-Aghlibanna Ana wa Rusuli, The Abased & The Omnipotent King*
+#### [37] The Dual Foundation of Elevation
+- *Yarfa'illāhul-Ladhīna Āmanū Minkum:* Allah elevates those who possess sincere, steadfast faith among you.
+- *Walladhīna Ūtul-'Ilma:* And He elevates those granted deep, verified, authentic knowledge (*Al-'Ilm*).
 
-#### [57] Humiliation for Divine Opponents
-- Those who oppose Allah and His Messenger will be among the most humiliated and degraded of beings.
+#### [38] Infinite Tiers of Honor (Darajat)
+- *Darajāt:* Elevated by immense, cascading tiers of honor, moral influence, and eternal reward in the Hereafter.
+- *True Meritocracy:* The Qur'an rejects genealogies and wealth as markers of nobility; faith and verified knowledge alone elevate.
 
-#### [58] The Immutable Divine Decree
-- Kataba Allahu la-aghlibanna Ana wa rusuli: Allah has irrevocably decreed: 'I shall surely prevail, I and My messengers.'
+#### [39] Knowledge Harmonized with Action
+- *Living Scholarship:* Authentic knowledge humbles the ego, softens the heart, and directs life toward service of mankind.
+- *Intellectual Integrity:* Scholarship decoupled from faith becomes dangerous sophistry; revelation binds them together.
 
-#### [59] The Sovereign Strength of Allah
-- Inna Allaha Qawiyyun 'Azeez: Allah is Invincibly Strong and Exalted in unassailable Might.
-
-#### [60] The Unstoppable Victory of Truth
-- Worldly tyranny may hold temporary dominance, but prophetic truth inevitably triumphs in the cosmic ledger.
-
-### PILLAR 16: HIZBULLAH & TRANSCENDENT AFFECTION
-*No Believers Befriend Opponents, Faith Inscribed, Aided by Spirit & Radhiya Allahu 'Anhum*
-
-#### [61] Severing Loyalties with Aggressors
-- You will not find believers in Allah and the Last Day loving those who war against Allah and His Messenger.
-
-#### [62] Even if Fathers, Sons, or Brethren
-- Even if they be their own fathers, biological sons, brothers, or entire tribal clans.
-
-#### [63] Faith Inscribed Upon Living Hearts
-- Kataba fee quloobihimu al-iman: Allah has engraved immovable faith on their hearts and strengthened them with His Spirit.
-
-#### [64] The Ultimate Faction of Salvation
-- Ula'ika hizbullah ala inna hizballahi humu al-muflihoon: they are the Party of Allah; surely Allah's Party are the triumphant.
+#### [40] The Omniscient Witness of Motives
+- *Wallāhu bi-Mā Ta'malūna Khabeer:* Allah is intimately aware of all your deeds and the secret motivations behind learning.
+- *Purifying Intentions:* Warning scholars against seeking academic prestige, social applause, or worldly dominance.
 
 ---
+
+## Plate 06: CONSULTATION CHARITY & HYPOCRITICAL PERJURY
+**Section:** `PLATE 06 : CONSULTATION & PERJURY` | **Focus:** Pillars 11 & 12: Charity Before Prophetic Consultation, Divine Mitigation & The Shield of False Oaths (Ayāt 12–16)
+
+### PILLAR 11: REVERENCE FOR PROPHETIC CONSULTATION
+*Charity Before Consultation, Purity and Discernment, Divine Mitigation & Mercy Over Rigidity*
+
+#### [41] Charity Before Private Audience
+- *Qaddimū Bayna Yaday Najwākum:* When seeking private audience with the Messenger, offer voluntary charity beforehand.
+- *Honoring Prophetic Time:* Protecting leadership from trivial demands and filtering frivolous inquiries through financial sacrifice.
+
+#### [42] Purity and Discernment (Khayrun wa Athar)
+- *Dhālika Khayrul-Lakum wa Aṭhar:* That is far better for you and more purifying for your intentions and character.
+- *Testing Sincerity:* Distinguishing between genuine spiritual seekers and status-seeking opportunists who waste communal resources.
+
+#### [43] Divine Leniency and Mitigation
+- *A-Ashfaqtum An Tuqaddimū:* 'Did you fear offering charities before your consultations?'—revealing human hesitance.
+- *Fa-Idh Lam Taf'alū:* When you hesitated and Allah turned to you in mercy, He lifted the obligation, demanding prayer and zakah.
+
+#### [44] Mercy Over Rigid Demands
+- *Realistic Capacity:* Proving that divine legislation tests human devotion, yet bends with tenderness to human frailty.
+- *Unwavering Core:* Establishing the immovable pillars: regular prayer (*As-Salah*), charity (*Az-Zakah*), and obedience.
+
+---
+
+### PILLAR 12: HYPOCRITICAL ALLIANCES & FALSE OATHS
+*Alliances with the Cursed, Perjury on Conscious Lies, Severe Chastisement & Oaths as a Shield*
+
+#### [45] Alliances with the Cursed Factions
+- *Tawallaw Qawman Ghaḍiballāhu 'Alayhim:* Allying intimately with factions that incurred divine wrath through persistent treachery.
+- *Existential Ambiguity:* Mā hum minkum wa lā minhum: neither truly belonging to the believers nor completely to disbelievers.
+
+#### [46] Swearing Oaths Upon Conscious Lies
+- *Wa Yaḥlifūna 'alal-Kadhib:* Swearing solemn religious oaths of loyalty while fully conscious of their internal treason.
+- *Spiritual Desecration:* Weaponizing the sacred Name of God to protect worldly business, status, and double-dealing.
+
+#### [47] Severe Chastisement Prepared
+- *A'addallāhu Lahum 'Adhāban Shadīdā:* Allah has prepared for them a terrifying, customized punishment.
+- *Innahum Sā'a Mā Kānū Ya'malūn:* Wretched indeed is the continuous course of action they chose to pursue.
+
+#### [48] False Oaths as a Camouflage Shield (Junnah)
+- *Ittakhadhū Aymānahum Junnah:* They took their oaths as a camouflage shield (*Junnah*) to protect themselves from exposure.
+- *Fa-Ṣaddū 'an Sabīlillāh:* And they actively obstructed sincere souls from the path of God; for them is degrading torment.
+
+---
+
+## Plate 07: HIZB ASH-SHAYTAN & THE INSCRIBED VICTORY
+**Section:** `PLATE 07 : SATAN'S COHORT & VICTORY` | **Focus:** Pillars 13 & 14: Bankruptcy of Satan's Faction, Resurrected Perjury & The Decree: Kataballahu La-Aghlibanna (Ayāt 17–21)
+
+### PILLAR 13: THE ANATOMY OF SATAN'S FACTION
+*Bankruptcy of Assets, Companions of the Fire, Perjury at Judgment & Hizb ash-Shaytan*
+
+#### [49] Bankruptcy of Worldly Assets
+- *Lan Tughniya 'Anhum Amwāluhum:* Neither their accumulated wealth nor their progeny will avail them against divine justice.
+- *Complete Impotence:* Material assets cannot bribe the cosmic scale; worldly leverage evaporates at the threshold of the grave.
+
+#### [50] Companions of the Roaring Fire
+- *Ulā'ika Aṣ-ḥābun-Nār:* They are the permanent companions of the Fire, dwelling therein for eternity.
+- *The Harvest of Deceit:* Reaping the inescapable consequence of building life upon hypocrisy, perjury, and treason.
+
+#### [51] Perjury on the Day of Resurrection
+- *Yawma Yab'athuhumullāhu Jamī'ā:* On the Day when Allah raises them all, they will swear false oaths to Him as they swore to man.
+- *Delusional Incurability:* Pathological lying so deeply entrenched that they imagine deceiving the Omniscient Lord on Judgment Day.
+
+#### [52] The Tragic Epitaph: Hizb ash-Shaytan
+- *Istaḥwadha 'Alayhimush-Shayṭān:* Satan completely enveloped their consciousness, causing them to forget the remembrance of God.
+- *Inna Ḥizbash-Shayṭāni Humul-Khāsirūn:* Unquestionably, the Faction of Satan—they are the ultimate, irreversible losers.
+
+---
+
+### PILLAR 14: THE SOVEREIGN DECREE OF DIVINE VICTORY
+*The Lowest of Creation (Al-Adhalleen), Kataballahu, Inevitable Triumph & Inna Allaha Qawiyyun 'Azeez*
+
+#### [53] The Lowest of Creation (Al-Adhalleen)
+- *Fīl-Adhallīn:* Those who oppose Allah and His Messenger are recorded among the most humiliated, wretched creatures.
+- *Stripped of Grandeur:* Imperial armies and political cartels defying divine truth are reduced to cosmic ignominy.
+
+#### [54] Kataballahu: The Inscribed Axiom
+- *Kataballāhu La-Aghlibanna Anā wa Rusulī:* 'Allah has permanently inscribed: Most surely I and My Messengers shall prevail!'
+- *The Unshakeable Law:* Truth is woven into the fabric of the universe; moral justice will inevitably conquer falsehood.
+
+#### [55] Inna Allaha Qawiyyun 'Azeez
+- *The Sovereign Dynamic:* Indeed, Allah is All-Powerful (*Qawiyy*), Invincible in Majesty (*'Azīz*).
+- *Absolute Supremacy:* Divine decree requires no external assistance; no coalition can withstand the execution of His will.
+
+#### [56] Historical Vindication of Prophets
+- *The Final Stand:* Every prophetic mission triumphs—either through guidance of nations or divine destruction of tyrannies.
+- *Consolation of the Believer:* Knowing that standing with revelation guarantees alignment with the winning side of history.
+
+---
+
+## Plate 08: HIZBULLAH: TRANSCENDING BLOOD FOR SACRED TRUTH
+**Section:** `PLATE 08 : THE SACRED FACTION` | **Focus:** Pillars 15 & 16: Severing Compromise with Tyranny, Transcending Kinship & The Crown of Hizbullah (Āyah 22)
+
+### PILLAR 15: SEVERING COMPROMISE WITH TYRANNY
+*Incompatibility of Faith and Hostility, Transcending Kinship, Allegiance Above Blood & Badr Exemplars*
+
+#### [57] The Incompatibility of Faith and Hostility
+- *Lā Tajidu Qawman Yu'minūna Billāh:* You will not find people who truly believe in Allah and the Last Day harboring affection for divine enemies.
+- *Clear Spiritual Demarcation:* Faith requires emotional and ideological separation from those who actively war against truth and justice.
+
+#### [58] Transcending Closest Kinship Ties
+- *Wa Law Kānū Ābā'ahum Aw Abnā'ahum:* Even if the aggressors be their own biological fathers, sons, brothers, or tribal clans.
+- *The Test of Abrahamic Faith:* Proving that devotion to the Creator takes absolute precedence over genealogical loyalty.
+
+#### [59] Sacred Allegiance Above Bloodlines
+- *Spiritual Brotherhood:* Forging a new universal community bound by shared submission to divine law rather than tribal blood.
+- *Dismantling Tribal Nepotism:* Eradicating racist and nationalist prejudices that blind human conscience to oppression.
+
+#### [60] The Historical Exemplars of Badr
+- *Standing for Truth:* Exemplified by Abu 'Ubaydah, Abu Bakr, and Mus'ab ibn 'Umayr confronting misguided kin on the field of Badr.
+- *Unwavering Resolve:* Choosing eternal truth over temporal family approval when truth itself is under mortal threat.
+
+---
+
+### PILLAR 16: THE CROWN OF RADIANT VICTORY: HIZBULLAH
+*Faith Inscribed in Hearts, Spirit from Him, Radhiyallahu 'Anhum & The Flourishing Party*
+
+#### [61] Faith Inscribed in the Heart (Kataba fil-Quloob)
+- *Kataba fī Qulūbihimul-Īmān:* Souls in whose deepest spiritual chambers Allah has engraved unshakeable, living faith.
+- *Indelible Conviction:* Faith that cannot be erased by persecution, worldly bribes, torture, or social isolation.
+
+#### [62] Aided with Spirit from Him (Bi-Roohim-Minh)
+- *Wa Ayyadahum bi-Rūḥim-Minh:* Reinforced with divine illumination, angelic fortitude, tranquility, and inner strength.
+- *Unseen Reinforcements:* Empowered by a celestial courage that enables them to stand serene amidst worldly storms.
+
+#### [63] Gardens of Flowing Rivers and Divine Pleasure
+- *Jannātin Tajrī min Taḥtihal-Anhār:* Admitted into gardens beneath which rivers flow, abiding therein forever.
+- *Raḍiyallāhu 'Anhum wa Raḍū 'Anh:* Allah is pleased with them, and they are eternally pleased, satisfied, and delighted in Him.
+
+#### [64] The Eternal Seal: Hizbullahi Humul-Muflihoon
+- *Ulā'ika Ḥizbullāh:* Those are the true Faction of Allah (*Ḥizbullāh*), united in worship, justice, and truth.
+- *Alā Inna Ḥizballāhi Humul-Mufliḥūn:* Unquestionably, the Party of Allah—they are the ones who attain ultimate, eternal flourishing!
