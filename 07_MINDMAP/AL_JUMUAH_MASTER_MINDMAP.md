@@ -1,286 +1,365 @@
 # Surah Al-Jumu'ah: Master Mindmap Knowledge Architecture
-### 16:9 Landscape Cartography • 8 Plates • 16 Thematic Pillars • 64 Analytical Cards
-**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Ibn al-Qayyim)
-**Operating Principle:** Read. Reflect. Return.
+### 16:9 Landscape Cartography • Dual-Engine Ultra-Deep Edition (8 Plates • 16 Thematic Pillars • 64 Analytical Cards)
+**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Biqa'i) + Audio Archive Lectures (5 Foundation Dispatches, 01h 14m 24s)  
+**Operating Principle:** READ. REFLECT. RETURN.  
+**Cartographic Registry:** `07-JUMUAH-MM-001`  
 
 ---
 
 ## Plate 01: COSMIC PRAISE & THE APOSTLE TO THE GENTILES
-**Section:** `PLATE 01 : APOSTOLIC MISSION` | **Focus:** Pillars 01 & 02: Universal Praise of the Sovereign Holy King, Ba'atha fee al-Ummiyyeen, Tilawah, Tazkiyah & Ta'leem
+**Section:** `PLATE 01 : APOSTOLIC MISSION` | **Focus:** Pillars 01 & 02: Universal Praise of the Sovereign Holy King, Ba'atha fil-Ummiyyīn, Tilāwah, Tazkiyah & Ta'līm (Ayāt 1–2)
 
 ### PILLAR 01: THE TRANSCENDENT TITLES OF SOVEREIGNTY
-*Yusabbihu Lillahi, Al-Malik, Al-Quddoos, Al-'Azeez & Al-Hakeem*
+*Yusabbiḥu Lillāh, Al-Malik, Al-Quddūs, Al-'Azīz & Al-Ḥakīm*
 
 #### [01] The Perpetual Cosmic Glorification
-- Yusabbihu lillahi ma fi as-samawati wa ma fi al-ard: all creation continuously extols the Sovereign.
+- *Yusabbiḥu Lillāhi Mā Fis-Samāwāti:* All that exists in the celestial firmaments and upon earth unceasingly declares the divine majesty.
+- *Universal Symphony:* Creation functions in perpetual, effortless doxology; every celestial body bows to transcendent order.
 
 #### [02] The Absolute King and Pure Sovereign
-- Al-Maliki (The Sovereign King possessing dominion), Al-Quddoosi (The Pure, Flawless, Holy Sanctuary).
+- *Al-Malik:* The absolute Sovereign Ruler possessing supreme ownership, unconditional dominion, and command over all realms.
+- *Al-Quddūs:* The Immaculate, Holy Sanctuary free from all partners, deficiencies, anthropomorphic distortions, and human flaws.
 
 #### [03] The Omnipotent and Perfectly Wise
-- Al-'Azeez (The Invincible in strength and authority), Al-Hakeem (The Flawless in wisdom and design).
+- *Al-'Azīz:* The Invincible, All-Mighty in authority whose will cannot be resisted or hindered by any earthly coalition.
+- *Al-Ḥakīm:* The Perfectly Wise whose every cosmic law and moral ordinance achieves profound, flawless purpose.
 
-#### [04] The Precondition for Human Salvation
-- Establishing that mortal guidance is grounded strictly in reverence for these primal divine realities.
+#### [04] The Precondition for Human Guidance
+- *Awe of the Divine:* Establishing that mortal guidance is grounded strictly in reverence and absolute surrender to these divine realities.
+- *Humbling Mortal Ego:* Recognizing that human intellect can only flourish when oriented toward its immaculate Creator.
+
+---
 
 ### PILLAR 02: THE TRIPARTITE PROPHETIC MISSION
-*Ba'atha fee al-Ummiyyeen, Reciting Verses, Purifying Souls & Teaching Book and Wisdom*
+*Ba'atha fil-Ummiyyīn, Reciting Verses, Purifying Souls & Teaching Book and Wisdom*
 
 #### [05] The Prophet to the Unlettered Nation
-- Huwa alladhi ba'atha fee al-ummiyyeena rasoolan minhum: raising a messenger from among the unlettered Arabs.
+- *Huwalladhī Ba'atha Fīl-Ummiyyīn:* It is He who raised among the unlettered, pristine Arab nation a noble Messenger from their midst.
+- *The Uncorrupted Slate:* Choosing a people without written philosophical archives to receive the untarnished final revelation.
 
-#### [06] The First Pillar: Ayat Recitation (Tilawah)
-- Yatloo 'alayhim ayatih: reciting the uncreated divine signs to shatter intellectual illusions.
+#### [06] The First Pillar: Āyāt Recitation (Tilāwah)
+- *Yatlū 'Alayhim Āyātih:* Reciting the living, uncreated divine signs to shatter intellectual illusions and pierce callous hearts.
+- *The Foundation of Knowledge:* Awakening the dormant human fitrah through the melodic, rhythmic cadence of divine speech.
 
 #### [07] The Second Pillar: Spiritual Purification (Tazkiyah)
-- Wa yuzakkeehim: cleansing hearts from the filth of polytheism, arrogance, and moral corruption.
+- *Wa Yuzakkīhim:* Cleansing human souls from the toxic filth of polytheism, vanity, greed, malice, and moral corruption.
+- *Purity Before Wisdom:* Knowledge without ethical purification produces arrogant tyranny; the heart must be cleansed before it can hold truth.
 
-#### [08] The Third Pillar: Wisdom and Scripture (Ta'leem)
-- Teaching the Book (Scripture) and Wisdom (Sunnah), rescuing humanity from manifest error.
+#### [08] The Third Pillar: Wisdom and Scripture (Ta'līm)
+- *Wa Yu'allimuhumul-Kitāba wal-Ḥikmah:* Teaching the written Scripture (*Al-Kitāb*) and living Sunnah and judgment (*Al-Ḥikmah*).
+- *Rescuing from Manifest Error:* Emancipating humanity from the dark, chaotic pit of ignorance (*Ḍalālin Mubīn*) into clear light.
 
 ---
 
 ## Plate 02: LATTER GENERATIONS & THE DONKEY PARABLE
-**Section:** `PLATE 02 : BOOKS & DONKEYS` | **Focus:** Pillars 03 & 04: Reaching Future Nations, Divine Bounty, The Parable of the Donkey Bearing Books & False Pretense
+**Section:** `PLATE 02 : BOOKS & DONKEYS` | **Focus:** Pillars 03 & 04: Reaching Future Nations, Divine Bounty, The Parable of the Donkey Bearing Books & False Pretense (Ayāt 3–5)
 
 ### PILLAR 03: EXPANDING TO LATTER BELIEVERS
-*Wa Akhareena Minhum Lamma Yalhaqoo Bihim, Universal Scope & Boundless Bounty*
+*Wa Ākharīna Minhum Lammā Yalḥaqū Bihim, Universal Scope & Boundless Bounty*
 
 #### [09] Embracing Distant Nations and Eras
-- Wa akhareena minhum lamma yalhaqoo bihim: extending apostolic blessing to future peoples who have not yet joined.
+- *Wa Ākharīna Minhum Lammā Yalḥaqū Bihim:* Extending apostolic blessings to distant civilizations and future generations yet unborn.
+- *Transcending Geography:* The mission of Muhammad ﷺ is boundless, embracing every race, language, and era until the end of time.
 
 #### [10] Salman al-Farsi & Distant Believers
-- When asked who these were, the Prophet placed his hand on Salman and said: 'Even if faith were at the Pleiades, Persians would attain it.'
+- *The Pleiades Prophecy:* The Prophet placing his hand on Salman: 'Even if faith were at the Pleiades, Persian men would attain it.'
+- *Shattering Tribal Elitism:* Eradicating genealogical pride; spiritual greatness is determined purely by intellectual and moral striving.
 
 #### [11] The Sovereign Bestowal of Divine Favor
-- Dhalika fadlullahi yu'teehi man yasha': that is Allah's boundless grace which He bestows without ethnic limitation.
+- *Dhālika Faḍlullāhi Yu'tīhi Man Yashā':* That spiritual leadership is Allah's sovereign grace, bestowed upon whomever He chooses.
+- *Beyond Human Calculation:* Divine bounty cannot be hoarded, inherited through bloodlines, or restricted by ethnic borders.
 
 #### [12] The Owner of Monumental Grace
-- Wallahu dhu al-fadli al-'adheem: Allah is the Possessor of vast, inexhaustible, universal spiritual bounty.
+- *Wallāhu Dhul-Faḍlil-'Aẓīm:* Allah is the Possessor of infinite, inexhaustible, universal spiritual majesty and bounty.
+- *Gratitude Over Arrogance:* Sincere believers receive divine favors with deep humility, knowing all grace originates with God alone.
+
+---
 
 ### PILLAR 04: THE PARABLE OF UNCOMPREHENDING SCHOLARS
-*Mathal al-Himar Yahmilu Asfara, Torah Entrusted & Vile Parable of Deniers*
+*Mathalul-Ḥimāri Yaḥmilu Asfārā, Torah Entrusted & Vile Parable of Deniers*
 
 #### [13] The Entrusted Mosaic Revelation
-- The parable of those charged with the Torah who failed to embody, comprehend, or implement its moral commands.
+- *Mathalulladhīna Ḥummilūt-Tawrāh:* The parable of those entrusted with the sacred covenant of the Torah who failed to embody its truth.
+- *The Tragedy of Neglect:* Possessing divine instructions on parchment while living in defiance, injustice, and moral hypocrisy.
 
 #### [14] The Donkey Laden with Priceless Volumes
-- Ka-mathali al-himari yahmilu asfara: like a weary donkey laden with heavy volumes of sublime philosophy.
+- *Ka-Mathalil-Ḥimāri Yaḥmilu Asfārā:* Like a weary donkey loaded down with massive, priceless volumes (*Asfār*) of divine philosophy.
+- *The Blind Beast:* Bearing the physical exhaustion of heavy books without gaining a single ounce of insight, beauty, or light.
 
-#### [15] Carrying Weight Without Gaining Light
-- Bearing the physical exhaustion of sacred knowledge while remaining completely blind to its life-saving guidance.
+#### [15] Bearing Weight Without Gaining Light
+- *Academic Formalism:* Memorizing texts, debating legal minutiae, and arguing doctrines while the heart remains hard as bedrock.
+- *The Epistemological Warning:* Divine scripture is revealed for inner transformation, not for academic vanity or pedantic prestige.
 
-#### [16] The Abhorrence of Neglected Scriptures
-- Bi'sa mathalu al-qawmi alladhina kadhdhaboo bi-ayatillah: vile is the parable of those who falsify Allah's signs.
+#### [16] The Abhorrence of Neglected Revelation
+- *Bi'sa Mathalul-Qawmilladhīna Kadhdhabū:* Vile and repulsive is the state of a people who falsify, distort, or ignore Allah's signs.
+- *Divine Justice:* Allah leaves willfully obstinate transgressors (*Aẓ-Ẓālimīn*) wandering blindly in their self-inflicted confusion.
 
 ---
 
 ## Plate 03: THE CHALLENGE OF DEATH & SOUGHT EXCLUSIVITY
-**Section:** `PLATE 03 : CHALLENGE OF DEATH` | **Focus:** Pillars 05 & 06: Claims of Exclusivity Rebuked, The Death Desire Challenge, Refusal Due to Guilt & Knowing Tyrants
+**Section:** `PLATE 03 : THE ACID TEST OF MORTALITY` | **Focus:** Pillars 05 & 06: Claims of Exclusivity Rebuked, The Death Desire Challenge & Fear Due to Guilt (Ayāt 6–7)
 
 ### PILLAR 05: THE CLAIM OF DIVINE MONOPOLY REFUTED
-*In Za'amtum Annakum Awliya'u Lillahi, Exclusive Chosen Status & The Test of Truth*
+*In Za'amtum Annakum Awliyā'u Lillāh, Exclusive Chosen Status & The Test of Truth*
 
 #### [17] Deconstructing Religious Exceptionalism
-- Say: O you who hold Judaism, if you claim that you alone are the beloved allies of Allah to the exclusion of mankind...
+- *Qul Yā Ayyuhalladhīna Hādū:* 'Say: O you who adhere to Judaism, if you claim that you alone are Allah's intimate allies...'
+- *Challenging Chosenness:* Interrogating the presumption that lineage grants automatic salvation regardless of ethical conduct.
 
-#### [18] The Acid Test: Wish for Death
-- Fa-tamannawoo al-mawta in kuntum sadiqeen: then ardently wish for death if you are indeed truthful!
+#### [18] The Acid Test: Wish for Death!
+- *Fa-Tamannawul-Mawta In Kuntum Ṣādiqīn:* 'Then ardently wish for death if you are indeed truthful in your claims of intimacy!'
+- *The Ultimate Litmus:* True certainty and love for God remove the terror of the veil; a soul convinced of paradise welcomes arrival.
 
 #### [19] The Logic of the Longing Lover
-- A true beloved longs eagerly to meet the Divine Beloved; only those dreading reckoning fear departure.
+- *Longing for the Beloved:* A true friend longs to be in the company of the Beloved; only criminals dread entering the judgment chamber.
+- *Exposing the Bluff:* The Qur'an uses death—the ultimate unavoidable reality—to test the sincerity of theological arrogance.
 
-#### [20] Silencing Religious Chauvinism
-- Exposing that hollow claims of salvation mean nothing without moral rectitude and willingness to face God.
+#### [20] Silencing Chauvinistic Pride
+- *Stripping the Façade:* Exposing that tribal exceptionalism collapses when confronted with the immediate reality of facing God.
+- *Egalitarian Accountability:* Divine favor is earned through righteous action, taqwa, and humility, never through ancestral claims.
+
+---
 
 ### PILLAR 06: GUILT-RIDDEN FEAR OF MORTALITY
-*Wa La Yatamannawnahu Abadan, Deeds Sent Ahead & Allah Knows the Oppressors*
+*Wa Lā Yatamannawnahū Abadā, Deeds Sent Ahead & Allah Knows the Oppressors*
 
 #### [21] The Absolute Refusal to Wish for Death
-- Wa la yatamannawnahu abadan: but they will never wish for it, ever, throughout their lives.
+- *Wa Lā Yatamannawnahū Abadā:* But they will never wish for it, ever, throughout their earthly lives.
+- *The Silence of Guilt:* Their inability to utter the wish exposes the secret terror hidden beneath loud theological boasts.
 
 #### [22] Tied to Crimes Committed by Hands
-- Bima qaddamat aydeehim: precisely because of the betrayals, alterations of scripture, and sins their hands sent ahead.
+- *Bimā Qaddamat Aydīhim:* Precisely because of the sins, scripture alterations, broken treaties, and usury their hands sent ahead.
+- *The Ledger of Transgression:* The human conscience knows its betrayals; guilt transforms the thought of eternity into horror.
 
 #### [23] Inner Terror of the Judgment Seat
-- Conscious of their secret transgressions, they cling desperately to worldly breath to delay their reckoning.
+- *Clinging to Fleeting Dunyā:* Desperately hoarding mortal breath, wealth, and status to delay standing before the Supreme Judge.
+- *Existential Anxiety:* The corrupt soul is trapped in agony, fearing the inevitable moment when all secular masks are shattered.
 
 #### [24] Divine Omniscience of the Unjust
-- Wallahu 'Aleemun bidh-dhalimeen: and Allah possesses total, exhaustive knowledge of all deceitful wrongdoers.
+- *Wallāhu 'Alīmum Biẓ-Ẓālimīn:* And Allah possesses total, exhaustive, penetrating knowledge of all deceitful wrongdoers.
+- *Zero Evasion:* No clever legalistic loophole or verbal sophistry can conceal crimes from the All-Seeing Sovereign.
 
 ---
 
 ## Plate 04: THE INEVITABLE MEETING WITH DEATH
-**Section:** `PLATE 04 : MORTALITY'S AMBUSH` | **Focus:** Pillars 07 & 08: Flight from Death Futile, The Ambush of Mortality, Returning to Knower of Unseen & Unveiling Deeds
+**Section:** `PLATE 04 : THE AMBUSH OF MORTALITY` | **Focus:** Pillars 07 & 08: Flight from Death Futile, The Head-On Ambush (Mulāqīkum) & Return to Knower of Reality (Āyah 8)
 
 ### PILLAR 07: THE FUTILE ESCAPE FROM MORTALITY
-*Inna al-Mawta Alladhi Tafirroona Minhu, Fa-Innahu Mulaqeekum & The Ambush*
+*Innal-Mawta Alladhī Tafirrūna Minhu, Fa-Innahū Mulāqīkum & The Head-On Collision*
 
-#### [25] The Universal Instinct to Flee Death
-- Say: Indeed, the death from which you desperately flee will inevitably meet you head-on.
+#### [25] The Universal Instinct to Flee
+- *Innal-Mawta Alladhī Tafirrūna Minhu:* Say: Indeed, the very death from which you desperately and constantly flee...
+- *The Panic of Evasion:* Running through palaces, clinics, fortresses, and diets in frantic efforts to prolong mortal existence.
 
-#### [26] The Paradox of the Encounter
-- You run forward to escape it, yet death stands directly in front of your trajectory to intercept your breath.
+#### [26] The Paradox of the Encounter: Mulāqīkum
+- *Fa-Innahū Mulāqīkum:* It will inevitably intercept and meet you head-on!
+- *Not Chasing from Behind:* Death does not pursue from the rear; it stands waiting directly ahead on the road you run toward.
 
-#### [27] Dissolution of Physical Defenses
-- Neither castles, vitamins, armies, nor physicians can arrest the exact second of physical departure.
+#### [27] Dissolution of All Physical Defenses
+- *The Futility of Fortresses:* Neither armies, high walls, advanced surgical medicine, nor vaults can delay the appointed hour.
+- *The Sovereign Timer:* Every heartbeat brings the runner closer to the exact point of collision where breath ceases.
 
-#### [28] The Leveling of Monarchs and Peasants
-- Every soul, regardless of pedigree or wealth, must step through the narrow gateway of bodily dissolution.
+#### [28] The Great Equalizer of Mankind
+- *Leveling All Hierarchies:* Emperors and beggars, scholars and laborers, all pass through the identical doorway of bodily death.
+- *Awakening to Reality:* Confronting the absolute certainty of departure frees the human mind from petty worldly delusions.
+
+---
 
 ### PILLAR 08: THE RETURN TO THE KNOWER OF REALITY
-*Thumma Turaddoona ila 'Alimi al-Ghaybi wash-Shahadah, Disclosure of Deeds*
+*Thumma Turaddūna Ilā 'Ālimil-Ghayb, Wash-Shahādah & Full Disclosure of Deeds*
 
 #### [29] The Sovereign Return of the Soul
-- Then you will all be returned unto the Knower of the unseen and the witnessed reality.
+- *Thumma Turaddūna:* Then you will all be forcibly returned unto the Sovereign Lord of all existence.
+- *The End of Autonomy:* The illusion of independent human control terminates; every created entity surrenders to divine custody.
 
-#### [30] The Unveiling of the Secret Record
-- Fa-yunabbi'ukum bima kuntum ta'maloon: then He will fully inform you of the exact essence of all you did.
+#### [30] The Knower of Unseen and Witnessed
+- *Ilā 'Ālimil-Ghaybi wash-Shahādah:* Unto the Knower of the hidden secrets of the heart and the witnessed realities of deeds.
+- *Exhaustive Knowledge:* Nothing is forgotten, lost, or obscured in the divine consciousness; reality is laid bare.
 
-#### [31] Dissolving Public Rationalizations
-- Every hypocritical justification and public pretense is stripped away in the piercing light of absolute truth.
+#### [31] The Complete Disclosure of Deeds
+- *Fa-Yunabbi'ukum Bimā Kuntum Ta'malūn:* Then He will fully and comprehensively inform you of the true nature of what you did.
+- *Stripping the Rationalizations:* Every public façade, PR campaign, and private justification is stripped away before absolute truth.
 
-#### [32] The Preparation for the Great Encounter
-- Reorienting life from running away from death to actively preparing for the meeting with the Sustainer.
+#### [32] Reorienting Life for the Meeting
+- *From Fear to Preparation:* Shifting the soul's trajectory from terrified flight to tranquil, disciplined preparation for God.
+- *The Keystone of Wisdom:* Living every hour conscious of the great reunion transforms mortal life into a purposeful masterpiece.
 
 ---
 
 ## Plate 05: THE FRIDAY CALL & ABANDONING COMMERCE
-**Section:** `PLATE 05 : THE FRIDAY CALL` | **Focus:** Pillars 09 & 10: Idha Noodiya lis-Salat min Yawmi al-Jumu'ah, Fas'aw ila Dhikrillah, Dharoo al-Bay' & Infinite Betterment
+**Section:** `PLATE 05 : THE SACRED LITURGY` | **Focus:** Pillars 09 & 10: The Friday Adhān, Fas'aw Ilā Dhikrillāh, Dharul-Bay' & Infinite Superiority (Āyah 9)
 
 ### PILLAR 09: THE MANDATORY CONGREGATIONAL CALL
-*Call on the Day of Congregation, Hastening to Dhikrullah & Cessation of Trade*
+*Idhā Nūdiya Liṣ-Ṣalāt, Yawmul-Jumu'ah, Hastening with Dignity & Immediate Cessation of Trade*
 
-#### [33] The Sacred Liturgical Injunction
-- O you who believe, when the call is sounded for prayer on the Day of Congregation (Friday), hasten to remembrance!
+#### [33] The Sacred Assembly Injunction
+- *Yā Ayyuhalladhīna Āmanū Idhā Nūdiya Liṣ-Ṣalāt:* 'O you who believe, when the call to prayer is sounded on Friday...'
+- *The Crown of the Week:* Setting aside the primary day of assembly for collective spiritual renewal and communal cohesion.
 
-#### [34] The Immediate Cessation of Trade
-- Wa dharoo al-bay': and immediately abandon all buying, selling, commercial transactions, and worldly business.
+#### [34] The Summons: Fas'aw Ilā Dhikrillāh
+- *Fas'aw Ilā Dhikrillāh:* Hasten with deliberate intention, serious resolve, and inner urgency toward the remembrance of Allah.
+- *Composure in Motion:* Moving not in reckless physical running, but with profound solemnity, dignity, and focused hearts.
 
-#### [35] Hastening with Dignity and Presence
-- Approaching the Friday assembly with internal urgency, walking with composure, ready for communal renewal.
+#### [35] The Absolute Embargo on Trade: Dharul-Bay'
+- *Wa Dharul-Bay':* And immediately drop, cast away, and completely abandon all buying, selling, and commercial transactions!
+- *Contractual Nullity:* Halting the economic machine; commercial contracts signed after the call are legally and spiritually invalid.
 
-#### [36] The Absolute Superiority of the Sacred
-- Dhalikum khayrun lakum in kuntum ta'lamoon: that pause from trade is infinitely better for you if you only knew!
+#### [36] The Supreme Superiority of the Sacred
+- *Dhālikum Khayrul-Lakum In Kuntum Ta'lamūn:* That pause from commerce is infinitely better for you, if only you possessed true knowledge!
+- *Eternal Perspective:* An hour in the presence of revelation yields transcendent blessings that all world financial markets cannot buy.
+
+---
 
 ### PILLAR 10: RECONNECTING THE EARTH WITH HEAVEN
-*Communal Unity, Weekly Moral Realignment & Purifying Economic Pursuits*
+*The Minbar Sanctuary, Weekly Recalibration, Social Equalization & De-Idolizing Capital*
 
 #### [37] The Sanctuary of the Friday Khutbah
-- Sitting in solemn silence to absorb prophetic reminders that recalibrate societal ethics.
+- *Prophetic Ethical Discourse:* Sitting in pin-drop silence before the minbar to absorb reminders that recalibrate societal conscience.
+- *Communal Therapy:* The weekly sermon dismantles cognitive biases, restores moral clarity, and re-anchors the community in Tawheed.
 
 #### [38] Equalizing Social Strata in Worship
-- Billionaires and laborers standing shoulder-to-shoulder, bowing before the singular King of Kings.
+- *Eradicating Class Barriers:* Wealthy merchants and penniless day-laborers stand shoulder-to-shoulder, bowing before the singular King.
+- *The True Leveler:* In the sacred rank, earthly net worth vanishes; true distinction is measured exclusively by taqwa.
 
-#### [39] Releasing the Idol of Profit
-- Breaking the trance of relentless capital accumulation by halting financial operations for sacred time.
+#### [39] Releasing the Idol of Capital
+- *Breaking the Financial Trance:* Overcoming the neurotic compulsion to accumulate endless profit by imposing a divine cease-work order.
+- *Mastering Wealth:* Demonstrating that money is a servant to human flourishing, never a tyrannical deity that owns human time.
 
-#### [40] Knowledge Over Short-Term Gain
-- Prioritizing the eternal dividends of collective remembrance over temporary worldly profit.
+#### [40] Prioritizing the Soul's Balance Sheet
+- *The Higher Currency:* Investing time in spiritual reflection pays eternal dividends that survive physical bankruptcy and bodily death.
+- *Cultivating Tranquility:* Stepping out of market friction into the cool, tranquil sanctuary of collective divine remembrance.
 
 ---
 
 ## Plate 06: THE DISPERSAL FOR LIVELIHOOD AFTER PRAYER
-**Section:** `PLATE 06 : DISPERSAL & TRADE` | **Focus:** Pillars 11 & 12: Fantashiroo fee al-Ard, Wabtaghoo min Fadlillah, Perpetual Dhikr & The Key to Authentic Falah
+**Section:** `PLATE 06 : THE CONSECRATED MARKET` | **Focus:** Pillars 11 & 12: Fantashirū fīl-Arḍ, Seeking Divine Bounty & Copious Remembrance in Commerce (Āyah 10)
 
 ### PILLAR 11: BALANCING SACRED LITURGY & PRODUCTION
-*When Prayer Ends Disperse in Earth, Seek Divine Bounty & Re-entering Marketplaces*
+*Fa-Idhā Quḍiyatiṣ-Ṣalāt, Fantashirū fīl-Arḍ, Wabtaghū min Faḍlillāh & Active Society*
 
-#### [41] The Resumption of Earthly Production
-- Fa-idha qudiyati as-salatu fantashiroo fee al-ard: and when the prayer has ended, disperse throughout the land.
+#### [41] The Resumption of Earthly Striving
+- *Fa-Idhā Quḍiyatiṣ-Ṣalātu Fantashirū Fīl-Arḍ:* And when the congregational prayer has concluded, disperse across the land!
+- *The Dynamic Rhythm:* The Qur'an balances intense liturgical worship with energetic civil engineering, agriculture, and industry.
 
-#### [42] Seeking the Sovereign's Bounty (Fadl)
-- Wabtaghoo min fadlillah: and pursue honest livelihood, trade, and economic enterprise as gifts from Allah.
+#### [42] Pursuing Divine Bounty (Faḍlillāh)
+- *Wabtaghū Min Faḍlillāh:* And actively seek the bounty, lawful wealth, and provision provided by Allah Most High.
+- *Earning as Worship:* Pursuing halal income with honest labor is transformed into a continuous act of devotion.
 
-#### [43] Rejecting Escapist Asceticism
-- Islam rejects permanent monastic withdrawal: the faithful pray with devotion, then build society with vigor.
+#### [43] Rejecting Monastic Withdrawal
+- *Islam's Anti-Ascetic Ethic:* Refusing permanent hermitage; believers pray with celestial depth, then engage society with practical vigor.
+- *Civilizational Responsibility:* A community cannot lead the world if it retreats into caves; it must master ethical technology and trade.
 
-#### [44] The Market as a Theatre of Faith
-- Transforming trade, agriculture, and industry into acts of worship governed by honesty and justice.
+#### [44] The Consecrated Marketplace
+- *Infusing Ethics into Economics:* Bringing the spiritual light of the Friday khutbah directly into the trading stalls, farms, and offices.
+- *The Clean Enterprise:* Ensuring transactions are free from interest (*Ribā*), deception (*Gharar*), hoarding, and exploitation.
+
+---
 
 ### PILLAR 12: THE CONSCIOUS MARKETPLACE: COPIOUS DHIKR
-*Wadhkuroo Allaha Katheeran, La'allakum Tuflihoon & Integrity in Exchange*
+*Wadhkurūllāha Kathīran, La'allakum Tufliḥūn & Safeguarding Against Commercial Fraud*
 
 #### [45] Copious Remembrance Amidst Ledger Books
-- Wadhkuroo Allaha katheeran: and remember Allah frequently while negotiating, weighing, and contracting.
+- *Wadhkurūllāha Kathīran:* And remember Allah abundantly while counting coins, negotiating prices, and signing contracts.
+- *The Spiritual Fortress:* Dhikr in the marketplace is a radiant shield guarding the merchant's soul against the intoxication of greed.
 
-#### [46] Shielding Against Fraud and Greed
-- Dhikr in the marketplace prevents fraud, false advertising, cheating scales, and exploitation of clients.
+#### [46] Eradicating Commercial Fraud
+- *Honest Scales and Transparency:* Remembering God's watchful eye prevents deceptive marketing, false oaths, and price-gouging.
+- *The Trustworthy Merchant:* Hadith: 'The honest, trustworthy merchant will be gathered with the Prophets, the truthful, and martyrs.'
 
-#### [47] The True Formula for Ultimate Triumph
-- La'allakum tuflihoon: that you may attain authentic holistic success in both earthly sustenance and the Hereafter.
+#### [47] The True Formula for Success (Falāḥ)
+- *La'allakum Tufliḥūn:* That you may attain genuine, enduring, multifaceted success in both worldly livelihood and eternal bliss.
+- *Beyond Materialism:* Falāḥ combines economic prosperity with moral dignity, mental peace, and ultimate salvation.
 
 #### [48] The Complete Holistic Integration
-- Unifying the mosque and the marketplace under the overarching authority of divine accountability.
+- *Unifying Mosque and Market:* Breaking the false secular divide between sacred religion and practical commercial reality.
+- *The Balanced Life:* Surah Al-Jumu'ah anchors the human being as a worshiper in the Mihrab and a righteous architect in the world.
 
 ---
 
 ## Plate 07: THE ARRIVAL OF THE CARAVAN & THE STANDING PROPHET
-**Section:** `PLATE 07 : CARAVAN & MINBAR` | **Focus:** Pillars 13 & 14: Dihyah's Caravan Arrival, The Rushing Believers, Tarakooka Qa'iman & The Historic Reproach
+**Section:** `PLATE 07 : THE TEST OF SCARCITY` | **Focus:** Pillars 13 & 14: The Syrian Caravan Arrival, The Stampede, Tarakūka Qā'imā & The Historic Reproach (Āyah 11)
 
 ### PILLAR 13: THE COMMERCIAL DISTRACTION IN MEDINA
-*Infaddoo Ilayha, Merchandise or Amusement & Leaving the Messenger Standing*
+*Wa Idhā Ra'aw Tijāratan Aw Lahwā, Infaḍḍū Ilayhā & Leaving the Prophet Standing*
 
-#### [49] The Bustle of Incoming Trade
-- And when they saw a trade caravan arriving from Syria bearing food, or amusement with beating drums...
+#### [49] The Bustle of Incoming Commerce
+- *Wa Idhā Ra'aw Tijāratan Aw Lahwā:* When they saw a trade caravan arriving or frivolous amusement with beating festival drums...
+- *The Sensory Temptation:* The arrival of Dihyah al-Kalbi's caravan from Syria bearing vital grain during a severe famine.
 
-#### [50] The Stampede of the Hungry Crowd
-- Infaddoo ilayha: they broke ranks and rushed out toward the market square in eagerness to purchase supplies.
+#### [50] The Stampede of the Crowd: Infaḍḍū
+- *Infaḍḍū Ilayhā:* They broke ranks and stampeded outward toward the festive market square in frantic desire for goods.
+- *The Grip of Scarcity:* Fear of missing food provisions overwhelmed the liturgical decorum of the newly formed community.
 
-#### [51] The Prophet Left Standing Alone
-- Wa tarakooka qa'iman: and they left you standing alone delivering the Friday sermon upon the minbar.
+#### [51] The Solitary Prophet Left Standing
+- *Wa Tarakūka Qā'imā:* And they left you standing alone upon the wooden minbar delivering the sacred Friday sermon!
+- *The Heartbreaking Tableau:* The Messenger of God left speaking while the crowd rushes out to bargain over bags of flour.
 
-#### [52] The Twelve Unshakable Companions
-- Only twelve companions remained steadfast before the Messenger, including Abu Bakr, Umar, and Ali.
+#### [52] The Twelve Steadfast Champions
+- *The Pillars of Loyalty:* Only twelve companions remained seated before the Prophet, including Abu Bakr, Umar, and Ali.
+- *Quality Over Quantity:* History is preserved and civilizational foundations are anchored by the steadfast few, not the fickle crowd.
+
+---
 
 ### PILLAR 14: THE PROPHETIC REPROACH & DIVINE MERCY
-*Had They All Left Hell Would Strike, Human Fragility & Loving Exhortation*
+*Had All Left Fire Would Strike, Human Fragility & Gentle Pedagogical Correction*
 
-#### [53] The Gravity of Abandoning the Minbar
-- The Prophet remarked: 'By the One in Whose hand is my soul, had you all dispersed, the valley would run with fire!'
+#### [53] The Gravity of Deserting Revelation
+- *The Severe Prophetic Warning:* The Prophet said: 'Had you all dispersed until none remained, this valley would have flowed with fire!'
+- *The Weight of Prophecy:* Abandoning the divine word for temporal grain risks invoking the elemental wrath of heaven.
 
-#### [54] Exposing Human Vulnerability to Want
-- Occurring during a severe famine, demonstrating how visceral physical anxiety can cloud spiritual judgment.
+#### [54] Exposing Human Vulnerability in Crisis
+- *The Test of Hunger:* Acknowledging that economic hardship and physical panic can momentarily shatter even good intentions.
+- *The Mirror for All Generations:* Memorializing this stumble so future believers never trade eternal guidance for fleeting panic.
 
 #### [55] Gentle Pedagogical Correction
-- Allah did not destroy them, but gently corrected their priorities with eternal verses recited until Judgment Day.
+- *Divine Mercy in Reproach:* Allah did not incinerate the community; He recorded their stumble as an immortal teaching monument.
+- *Parental Patience of Revelation:* Educating an emerging civilization step by step, cultivating unshakeable discipline through experience.
 
-#### [56] The Permanent Legacy of the Minbar
-- Establishing that divine discourse on the minbar outweighs every commercial ship and golden caravan.
+#### [56] The Permanent Supremacy of the Minbar
+- *Sacred Over Ephemeral:* Establishing that the spoken word of guidance from the minbar outweighs every commercial fleet and gold mine.
+- *The Anchor of Stability:* Communities that abandon the minbar for the marketplace eventually lose both faith and economic stability.
 
 ---
 
 ## Plate 08: THE SUPREME WEALTH & THE BEST OF PROVIDERS
-**Section:** `PLATE 08 : THE BEST PROVIDER` | **Focus:** Pillars 15 & 16: What is with Allah is Better, Fleeting Amusement vs Eternal Grace & Wallahu Khayru ar-Raziqeen
+**Section:** `PLATE 08 : THE SUPREME PROVIDER` | **Focus:** Pillars 15 & 16: What is with Allah is Better Than Diversion or Trade, Wallāhu Khayrur-Rāziqīn (Āyah 11)
 
 ### PILLAR 15: TRANSCENDING FLEETING ENTERTAINMENT
-*Qul Ma 'inda Allahi Khayrun, Transcending Lahw and Tijarah & Unfading Treasure*
+*Qul Mā 'Indallāhi Khayrun, Transcending Lahw and Tijārah & Everlasting Spiritual Grace*
 
-#### [57] The Sovereign Value Comparison
-- Qul ma 'inda Allahi khayrun mina al-lahwi wa mina at-tijarah: say: What is with Allah is far better than diversion or trade!
+#### [57] The Sovereign Value Verdict
+- *Qul Mā 'Indallāhi Khayrun:* 'Say: What is in the custody of Allah is infinitely better and more enduring...'
+- *The Ultimate Contrast:* Placing earthly profits and entertainments on one scale, and divine pleasure on the other.
 
-#### [58] The Ephemeral Vanity of Earthly Profits
-- Commercial gains perish, fabrics fray, and festival amusements fade into silence within hours.
+#### [58] Transcending Ephemeral Diversions (Lahw)
+- *Minal-Lahw:* Superior to all frivolous amusements, festival drums, sensory highs, and fleeting worldly entertainment.
+- *The Hollow Euphoria:* Worldly amusements evaporate within minutes, leaving the soul thirsty, empty, and spiritually desolate.
 
-#### [59] The Everlasting Sanctuary of Divine Reward
-- The light, tranquility, and immortal gardens reserved with Allah endure completely untarnished forever.
+#### [59] Transcending Commercial Gains (Tijārah)
+- *Wa Minat-Tijārah:* And far superior to all commercial profits, grain investments, business deals, and bank balances.
+- *The Perishable Asset:* Wealth perishes, food is consumed, currencies inflate, and empires collapse into historical dust.
 
-#### [60] The True Wealth of the Soul
-- Instilling contentment that the highest profit is the divine pleasure earned through steadfast worship.
-
-### PILLAR 16: ALLAH: THE ULTIMATE SUSTAINER
-*Wallahu Khayru ar-Raziqeen, Provision Guaranteed & Resting in Divine Assurance*
-
-#### [61] The Sovereign Provider Proclaimed
-- Wallahu khayru ar-raziqeen: and Allah is unequivocally the Best of all providers!
-
-#### [62] Rizq Ordained Before Birth
-- No merchant provides sustenance; merchants are merely secondary channels through which the Sustainer pours grace.
-
-#### [63] Freedom from Commercial Paranoia
-- The believer never compromises divine liturgy for profit, trusting that the True Provider withholds no decreed sustenance.
-
-#### [64] The Final Harmony of Al-Jumu'ah
-- Sealing the Surah by anchoring the believer's heartbeat in peaceful surrender to the Supreme Provider.
+#### [60] The Unfading Treasure of Divine Grace
+- *Enduring Dividends:* The light of prayer, the peace of remembrance, and the eternal gardens reserved with Allah never fade.
+- *The Enriched Soul:* True wealth is contentment (*Ghinan-Nafs*); the soul anchored in God possesses treasures no market crash can touch.
 
 ---
+
+### PILLAR 16: ALLAH: THE ULTIMATE SUSTAINER
+*Wallāhu Khayrur-Rāziqīn, Rizq Guaranteed, Freedom from Panic & Final Harmony*
+
+#### [61] The Royal Seal: Khayrur-Rāziqīn
+- *Wallāhu Khayrur-Rāziqīn:* And Allah is unequivocally, definitively the Best and Most Generous of all providers!
+- *The Keystone of Faith:* Sealing Surah Al-Jumu'ah by dissolving all commercial paranoia in the ocean of divine providence.
+
+#### [62] Sustenance Decreed Before Creation
+- *The Unshakable Assurance:* No caravan or boss creates your sustenance; provision is decreed and written before biological birth.
+- *Zero Loss in Obedience:* No servant will ever lose an atom of decreed sustenance by halting work to attend the Friday prayer.
+
+#### [63] Emancipation from Scarcity Mindset
+- *The Free Heart:* Understanding that Allah provides from avenues unimagined frees the believer from groveling before employers or clients.
+- *Dignity in Striving:* The Muslim strives with excellence, but places complete trust exclusively in the Supreme Provider.
+
+#### [64] The Triumphant Harmony of Al-Jumu'ah
+- *The Complete Journey:* From cosmic glorification and the unlettered mission, through the book-laden donkey and death ambush, to the peaceful Friday sanctuary.
+- *READ. REFLECT. RETURN:* The decree is sealed: pause the market, answer the call, sit before the minbar, and trust the Best of Providers!

@@ -1,286 +1,365 @@
 # Surah At-Talaq: Master Mindmap Knowledge Architecture
-### 16:9 Landscape Cartography • 8 Plates • 16 Thematic Pillars • 64 Analytical Cards
-**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Ibn al-Qayyim)
-**Operating Principle:** Read. Reflect. Return.
+### 16:9 Landscape Cartography • Dual-Engine Ultra-Deep Edition (8 Plates • 16 Thematic Pillars • 64 Analytical Cards)
+**Source Authority:** Classical Sunni Exegesis (Tabari, Ibn Kathir, Qurtubi, Razi, Baghawi, Biqa'i) + Audio Archive Lectures (3 Foundation Dispatches, 57m 42s)  
+**Operating Principle:** READ. REFLECT. RETURN.  
+**Cartographic Registry:** `07-TALAQ-MM-001`  
 
 ---
 
 ## Plate 01: SACRED PROTOCOL OF MARITAL DISSOLUTION
-**Section:** `PLATE 01 : MARITAL PROTOCOL` | **Focus:** Pillars 01 & 02: Divorcing at Prescribed Periods, Counting the 'Iddah, Do Not Evict Wives & Sacred Boundaries
+**Section:** `PLATE 01 : LITURGICAL TIMING & INVIOLABLE DOMICILE` | **Focus:** Pillars 01 & 02: Li-'Iddatihinna, Aḥṣūl-'Iddah, Lā Tukhrijūhunna & Sacred Limits (Āyah 1)
 
 ### PILLAR 01: THE PRECISE LITURGICAL TIMING
-*Idha Tallaqtumu an-Nisa'a fa-Talliqoohunna li-'Iddatihinna, Ahsoo al-'Iddah*
+*Fa-Ṭalliqūhunna li-'Iddatihinna, Aḥṣūl-'Iddah & Wattaqullāha Rabbakum*
 
-#### [01] The Sovereign Direction to the Prophet
-- Ya ayyuha an-nabiyyu idha tallaqtumu an-nisa'a: O Prophet, when you divorce women, divorce at their term.
+#### [01] The Sovereign Address to Leadership
+- *Yā Ayyuhan-Nabiyyu Idhā Ṭallaqtumun-Nisā':* Addressing the Prophet directly to establish constitutional marital law for the entire Ummah.
+- *Elevating Marital Ethics:* Demonstrating that domestic dissolution is governed by divine jurisprudence, never by emotional impulse or spite.
 
-#### [02] Divorcing During Purity Without Intimacy
-- Divorcing strictly during a period of ritual purity (Tuhr) in which no marital intimacy took place.
+#### [02] Divorcing at the Prescribed Term
+- *Fa-Ṭalliqūhunna li-'Iddatihinna:* Divorcing strictly during a period of ritual purity (*Ṭuhr*) in which no marital intimacy has taken place.
+- *The Cooling-Off Mechanism:* Banning divorce during menses or post-intimacy, forcing an intentional pause that prevents rash anger.
 
-#### [03] The Sacred Duty of Counting the 'Iddah
-- Wa ahsoo al-'iddah: and calculate the waiting period with meticulous precision to protect lineage.
+#### [03] Forensic Mathematical Tracking
+- *Wa Aḥṣūl-'Iddah:* And calculate, count, and track the days and cycles of the waiting period with meticulous precision.
+- *Protecting Sacred Rights:* Ensuring unambiguous verification of paternity, financial maintenance, and legal rights of inheritance.
 
-#### [04] Reverence for the Sustainer
-- Wattaqoo Allaha Rabbakum: and maintain awe of Allah your Lord throughout all domestic disputes.
+#### [04] Maintaining Taqwa Throughout Conflict
+- *Wattaqullāha Rabbakum:* And maintain conscious awe and reverence of Allah your Lord throughout all marital disagreements.
+- *Conscience Over Power:* Remembering that the husband's physical or economic strength is held accountable to the Lord of the Throne.
+
+---
 
 ### PILLAR 02: THE PROHIBITION OF DOMESTIC EVICTION
-*La Tukhrijoohunna min Buyootihinna, Nor Shall They Leave & Transgressing Bounds*
+*Lā Tukhrijūhunna min Buyūtihinna, Wa Lā Yakhrujna & Tilka Ḥudūdullāh*
 
-#### [05] Absolute Sanctuary of the Marital Home
-- La tukhrijoohunna min buyootihinna: do not evict them from their homes during the waiting period.
+#### [05] The Absolute Inviolability of Domicile
+- *Lā Tukhrijūhunna min Buyūtihinna:* Do not evict or cast them out from their homes during the prescribed waiting period!
+- *Divine Ownership Designation:* Allah refers to the dwelling as *Buyūtihinna* ('their homes'), establishing her legal right to reside there.
 
-#### [06] The Wife's Right to Remain Sheltered
-- Wa la yakhrujna: nor should they depart voluntarily; the home remains their protective sanctuary.
+#### [06] The Wife's Right and Duty to Remain
+- *Wa Lā Yakhrujna:* Nor should they depart voluntarily in pride or anger; the home remains their shared, protective sanctuary.
+- *Preserving the Bridge:* Daily proximity under the same roof allows anger to subside, fostering opportunities for reconciliation.
 
-#### [07] The Sole Exception: Proven Indecency
-- Illa an ya'teena bi-fahishatin mubayyinah: except if they commit clear, manifest moral indecency.
+#### [07] The Sole Legal Exception: Proven Indecency
+- *Illā an Ya'tīna bi-Fāḥishatin Mubayyinah:* Except if they commit clear, manifest, legally proven moral indecency or gross obscenity.
+- *Narrowing Grounds for Eviction:* Barring husbands from fabricating petty pretexts to eject vulnerable wives onto the street.
 
-#### [08] The Sacred Boundaries of Allah (Hudood)
-- Wa tilka hudoodu Allahi: those are Allah's limits; whoever transgresses them wrongs his own soul.
+#### [08] The Inviolable Limits of Allah
+- *Wa Tilka Ḥudūdullāh:* Those are the sacred boundaries of Allah; whoever transgresses them has committed profound injustice against his own soul.
+- *The Moral Boomerang:* Oppressing a spouse in divorce triggers divine retribution; the oppressor ultimately destroys himself.
 
 ---
 
 ## Plate 02: THE CRITICAL THRESHOLD & TWO JUST WITNESSES
-**Section:** `PLATE 02 : CRITICAL THRESHOLD` | **Focus:** Pillars 03 & 04: Reaching Term: Retaining in Kindness or Releasing Honourably, Two Just Witnesses & Sincere Admonition
+**Section:** `PLATE 02 : THE CRITICAL BINARY & TWO JUST WITNESSES` | **Focus:** Pillars 03 & 04: Retaining or Parting in Ma'rūf, Two Upright Witnesses & Establishing Testimony (Ayāt 2–3)
 
 ### PILLAR 03: THE BINARY AT THE APPOINTED TERM
-*Fa-Idha Balaghna Ajalahunna, Retain in Kindness (Ma'roof) or Separate in Kindness*
+*Fa-Amsikūhunna bi-Ma'rūf aw Fāriqūhunna bi-Ma'rūf & Eradicating Domestic Cruelty*
 
-#### [09] Approaching the Term's Conclusion
-- Fa-idha balaghna ajalahunna: and when they have almost reached the end of their prescribed period.
+#### [09] Approaching the Appointed Term
+- *Fa-Idhā Balaghna Ajalahunna:* And when they have almost reached the conclusion of their prescribed waiting term.
+- *The Moment of Decision:* The husband must execute a clear, unambiguous choice before the final cycle concludes.
 
-#### [10] The First Option: Retaining in Honour
-- Fa-amsikoohunna bi-ma'roof: retain them in recognized honour, mutual respect, and restored love.
+#### [10] The First Path: Retention in Honor (Bi-Ma'rūf)
+- *Fa-Amsikūhunna bi-Ma'rūf:* Retain them in recognized goodness, mutual dignity, restored affection, and equitable companionship.
+- *No Retention for Harm:* Banning the pagan practice of revoking divorce purely to prolong the woman's agony or prevent her remarriage.
 
-#### [11] The Second Option: Honourable Parting
-- Aw fariqoohunna bi-ma'roof: or separate from them in dignity, generosity, and complete absence of malice.
+#### [11] The Second Path: Honorable Parting (Bi-Ma'rūf)
+- *Aw Fāriqūhunna bi-Ma'rūf:* Or part from them in gracious honor, generous financial gifts, and total absence of slander or malice.
+- *Dignity in Separation:* If compatibility fails, separation must mirror the nobility of faith; ending the marriage without enmity.
 
-#### [12] Eradicating Domestic Spite
-- Barring men from holding wives in emotional limbo or abusing legal loopholes to inflict psychological harm.
+#### [12] Eradicating Domestic Retaliation
+- *Sublime Standards:* Islam commands *Ma'rūf* (recognized moral excellence) in both reunion and separation, leaving zero room for spite.
+- *The Civilized Ending:* Setting a standard of dignified closure that protects children and preserving mutual respect between extended clans.
+
+---
 
 ### PILLAR 04: THE REQUIREMENT OF TWO JUST WITNESSES
-*Ash-hidoo Dhaway 'Adlin Minkum, Establish Testimony for Allah & Sincere Counsel*
+*Wa Ash-hidū Dhaway 'Adlin Minkum, Wa Aqīmūsh-Shahādata Lillāh & Sincere Counsel*
 
-#### [13] Formal Legal Institutionalization
-- Wa ash-hidoo dhaway 'adlin minkum: and call to witness two just, upright men from among your community.
+#### [13] Institutionalizing Formal Witnesses
+- *Wa Ash-hidū Dhaway 'Adlin Minkum:* And call to witness two just, upright, impartial men from among your community.
+- *Legal Transparency:* Eliminating secretive, impulsive verbal divorces and reconciliations executed behind closed doors.
 
-#### [14] Witnessing Both Return and Separation
-- Securing public legal clarity whether the marriage is restored or formally dissolved, preventing fraud.
+#### [14] Securing Public Clarity
+- *Preventing Fraud:* Witnessing both the decision to reconcile and the decision to dissolve, safeguarding paternity and inheritances.
+- *Judicial Protection:* Ensuring that neither party can later deny the event or manipulate terms in bad faith.
 
-#### [15] Establishing Testimony Solely for Allah
-- Wa aqeemoo ash-shahadata lillah: and establish the testimony purely for Allah, free from bias or bribery.
+#### [15] Establishing Testimony Exclusively for God
+- *Wa Aqīmūsh-Shahādata Lillāh:* And establish the legal testimony purely for Allah, free from familial bias, fear, or financial bribery.
+- *The Sacred Duty of the Witness:* Witnesses are custodians of divine justice; distorting testimony violates cosmic trust.
 
-#### [16] Admonition for Believers in Eternity
-- Dhalikum yoo'adhu bihi man kana yu'minu billahi wal-yawmi al-akhir: counsel for whoever believes in Allah and the Last Day.
+#### [16] Counsel for Believers in Eternity
+- *Dhālikum Yū'aẓu Bihī Man Kāna Yu'minu Billāh:* That is solemn divine counsel for whoever truly believes in Allah and the Last Day.
+- *The Ultimate Accountability:* Knowing that every domestic contract will be audited by the King of Judgment Day inspires scrupulous fairness.
 
 ---
 
 ## Plate 03: THE GOLDEN AXIOM OF DELIVERANCE & PROVISION
-**Section:** `PLATE 03 : DELIVERANCE & TAWAKKUL` | **Focus:** Pillars 05 & 06: Wa Man Yattaqi Allaha Yaj'al Lahu Makhraja, Sustenance Beyond Calculation, Tawakkul & Qadr
+**Section:** `PLATE 03 : DELIVERANCE THROUGH TAQWA & UNFORESEEN RIZQ` | **Focus:** Pillars 05 & 06: Wa Man Yattaqillāha Yaj'al Lahū Makhrajā & Provision Beyond Calculation (Ayāt 2–3)
 
 ### PILLAR 05: THE DIVINE WAY OUT FROM BLIND ALLEYS
-*Wa Man Yattaqi Allaha Yaj'al Lahu Makhraja, Breaking Deadlocks & Unforeseen Provision*
+*Wa Man Yattaqillāha Yaj'al Lahū Makhrajā, Unlocking Deadlocks & Unforeseen Sustenance*
 
-#### [17] The Supreme Promise to the God-Conscious
-- Wa man yattaqi Allaha yaj'al lahu makhraja: and whoever fears Allah—He will create for him a miraculous way out!
+#### [17] The Supreme Universal Promise
+- *Wa Man Yattaqillāha Yaj'al Lahū Makhrajā:* Whoever maintains awe and consciousness of Allah—He will create for him a miraculous way out!
+- *The Deliverance Anchor:* Embedded directly in marital trauma, proving that piety unlocks exits from the most suffocating domestic crises.
 
-#### [18] Deliverance from Financial & Emotional Traps
-- When domestic crisis, divorce, or financial collapse seems hopeless, Taqwa unlocks unseen exits.
+#### [18] Deliverance from Trapping Deadlocks
+- *The Concept of Makhraj:* An opening, exit route, or escape corridor through an impassable, towering mountain barrier.
+- *Transcending Despair:* When legal battles, emotional despair, and financial ruin seem absolute, divine providence engineers an escape.
 
 #### [19] Sustenance Beyond All Calculations
-- Wa yarzuqhu min haythu la yahtasib: and He will provide for him from sources he could never imagine!
+- *Wa Yarzuqhū min Ḥaythu Lā Yaḥtasib:* And He will provide for him from avenues, dimensions, and sources he could never imagine!
+- *Beyond Statistics:* Divine provision (*Rizq*) defies economic modeling; when one worldly avenue closes, ten celestial gates swing open.
 
 #### [20] Rewarding Uncompromising Integrity
-- Proving that choosing ethical righteousness over deceitful advantage always yields divine abundance.
+- *The Victory of Restraint:* Refusing to cheat, slander, or hoard in divorce is rewarded with supernatural abundance in life and soul.
+- *The True Balance Sheet:* A believer never loses by acting with righteousness; what is surrendered for Allah is restored with interest.
+
+---
 
 ### PILLAR 06: TOTAL SUFFICIENCY IN TAWAKKUL
-*Wa Man Yatawakkal 'ala Allahi fa-Huwa Hasbuh, Inna Allaha Balighu Amrih & Qadr*
+*Wa Man Yatawakkal 'Alallāhi fa-Huwa Ḥasbuh, Bālighu Amrih & Decreed Measure*
 
 #### [21] Allah as Absolute Sufficiency
-- Wa man yatawakkal 'ala Allahi fa-huwa hasbuh: and whoever places his reliance upon Allah—He is all-sufficient for him!
+- *Wa Man Yatawakkal 'Alallāhi fa-Huwa Ḥasbuh:* And whoever places his unyielding reliance upon Allah—He is all-sufficient for him!
+- *The Solitary Sanctuary:* No human patron, lawyer, or bank account can grant the absolute security provided by the Creator.
 
-#### [22] The Unstoppable Execution of Divine Will
-- Inna Allaha balighu amrih: indeed, Allah will inevitably accomplish and execute His sovereign purpose.
+#### [22] The Unstoppable Execution of Will
+- *Innallāha Bālighu Amrih:* Indeed, Allah will inevitably accomplish, fulfill, and execute His sovereign purpose.
+- *The Defeat of worldly Plots:* Human conspiracies and vindictive actions are powerless against the immutable decree of God.
 
-#### [23] The Ordained Measure for Everything
-- Qad ja'ala Allahu li-kulli shay'in qadra: Allah has already set for everything a precise, appointed measure.
+#### [23] The Predetermined Measure for All Things
+- *Qad Ja'alallāhu li-Kulli Shay'in Qadrā:* Allah has already set for everything a precise, appointed timeline and measure.
+- *Cosmic Timing:* Hardships, disputes, and tears do not last forever; every trial is calibrated with an exact expiration second.
 
-#### [24] Patience Within Decreed Timelines
-- Surrendering anxiety, knowing that every grief, hardship, and trial has a predetermined expiration date.
+#### [24] Serenity Within Decreed Timelines
+- *Dissolving Existential Panic:* Knowing that relief arrives at its mathematically appointed second anchors the soul in profound calm.
+- *Tawakkul in Action:* Doing what is ethically right, taking lawful means, and releasing anxiety into the hands of the All-Wise.
 
 ---
 
 ## Plate 04: TAXONOMY OF THE WAITING PERIOD ('IDDAH)
-**Section:** `PLATE 04 : TAXONOMY OF IDDAH` | **Focus:** Pillars 07 & 08: Post-Menopausal Women, Those Without Menses, Pregnant Women Deliver & Ease in Hardship
+**Section:** `PLATE 04 : TAXONOMY OF 'IDDAH & PROMISES OF EASE` | **Focus:** Pillars 07 & 08: Post-Menopausal, Amenorrheic, Pregnant Women & Yaj'al Lahū min Amrihī Yusrā (Ayāt 4–5)
 
 ### PILLAR 07: SPECIALIZED WAITING PERIODS CLARIFIED
-*Allati Ya'isna min al-Maheed, Three Months & Those Who Have Not Menstruated*
+*Wallā'ī Ya'isna Minal-Maḥīḍ, Wallā'ī Lam Yaḥiḍna & Objective Legal Timelines*
 
-#### [25] The Inquiry of the Companions
-- When the three menstrual cycles of Al-Baqarah were revealed, Ubayy ibn Ka'b asked about non-menstruating women.
+#### [25] Responding to Companion Inquiries
+- *Resolving Legislative Gaps:* Answering Ubayy ibn Ka'b's questions regarding women who do not experience standard monthly menstrual cycles.
+- *The Precision of Revelation:* Providing exhaustive legal clarity for every physiological demographic in the human family.
 
 #### [26] Post-Menopausal Women ('Iddah)
-- Wallati ya'isna mina al-maheedi min nisa'ikum: those who have despaired of menstruation—their term is three months.
+- *Wallā'ī Ya'isna Minal-Maḥīḍi min Nisā'ikum:* Those who have despaired of menstruation—their prescribed waiting term is three lunar months.
+- *Emotional and Physical Reset:* Providing a clear temporal boundary to verify freedom from pregnancy and allow emotional closure.
 
-#### [27] Women with Irregular or Absent Menses
-- Wallati lam yahidna: and those who have not yet menstruated or have amenorrhea—their term is likewise three months.
+#### [27] Women with Absent or Irregular Menses
+- *Wallā'ī Lam Yaḥiḍna:* And those who have not yet menstruated or experience chronic amenorrhea—their term is likewise three months.
+- *Standardizing Protection:* Ensuring uniform legal protection across diverse biological variations without ambiguity.
 
-#### [28] Eliminating Ambiguity in Marital Law
-- Establishing clear, objective temporal benchmarks to protect paternity, financial rights, and emotional closure.
+#### [28] Eliminating Domestic Conflict
+- *Definitive Benchmarks:* Clear, numerical timeframes prevent protracted legal disputes over alimony, paternity, and remarriage rights.
+- *The Compassionate Law:* Formulating legislation that protects the emotional dignity and financial stability of both former spouses.
+
+---
 
 ### PILLAR 08: THE PREGNANT WOMAN & PROMISES OF EASE
-*Wa Ulatul-Ahmali Ajaluhunna an Yada'na Hamlahunn, Ease in Command & Expiation*
+*Wa Ulātul-Aḥmāli Ajaluhunna an Yaḍa'na Ḥamlahunn & Yaj'al Lahū min Amrihī Yusrā*
 
-#### [29] The Waiting Period of Pregnant Women
-- Wa ulatu al-ahmali ajaluhunna an yada'na hamlahunn: and for pregnant women, their term ends when they deliver.
+#### [29] The Waiting Period of Expectant Mothers
+- *Wa Ulātul-Aḥmāli Ajaluhunna an Yaḍa'na Ḥamlahunn:* And for pregnant women, their term ends the exact moment they deliver!
+- *Biological Finality:* Childbirth instantly terminates the 'Iddah, whether delivery occurs two hours after divorce or six months later.
 
-#### [30] Immediate Conclusion Upon Childbirth
-- Whether delivery occurs hours after divorce or months later, giving birth instantly terminates the 'Iddah.
+#### [30] Protecting the Unborn Child
+- *Inviolable Lineage:* Tying marital maintenance directly to the child's gestation, ensuring complete nutritional and emotional security.
+- *The Mother's Sanctuary:* Shielding the expectant mother from financial stress during the delicate months of pregnancy and labor.
 
-#### [31] Facilitating Life Through God-Consciousness
-- Wa man yattaqi Allaha yaj'al lahu min amrihi yusra: and whoever fears Allah—He will make his matter easy for him!
+#### [31] Facilitating Life Through Piety
+- *Wa Man Yattaqillāha Yaj'al Lahū min Amrihī Yusrā:* Whoever fears Allah—He will make his affairs smooth, gentle, and easy!
+- *Divine Decompression:* Taqwa transforms overwhelming bureaucratic, financial, and emotional complexities into effortless ease.
 
 #### [32] Expiating Evils and Magnifying Rewards
-- Dhalika amru Allahi: whoever heeds Allah's command will have sins expiated and rewards multiplied manifold.
+- *Dhālika Amrullāh:* That is the command of Allah sent down to you; whoever obeys will have sins expiated and rewards multiplied!
+- *Celestial Dividends:* Honoring divine family law generates spiritual forgiveness and immense celestial honors.
 
 ---
 
 ## Plate 05: HOUSING MANDATES & REVENUE PROPORTIONS
-**Section:** `PLATE 05 : HOUSING & MAINTENANCE` | **Focus:** Pillars 09 & 10: Askinoohunna min Haythu Sakantum, Do Not Harass, Financial Support for Pregnant Wives & Nursing
+**Section:** `PLATE 05 : HOUSING RIGHTS & PARENTAL EQUALITY` | **Focus:** Pillars 09 & 10: Askinūhunna min Wujdikum, Lā Tuḍārrūhunna, Maintenance & Nursing Wages (Āyah 6)
 
 ### PILLAR 09: THE MANDATORY HOUSING STANDARD
-*Askinoohunna min Haythu Sakantum min Wujdikum, Do Not Harm to Constrict*
+*Askinūhunna min Ḥaythu Sakantum min Wujdikum, Lā Tuḍārrūhunna & Continuous Dignity*
 
-#### [33] Shelter Commensurate with Living Standards
-- Askinoohunna min haythu sakantum min wujdikum: lodge them where you dwell, according to your means.
+#### [33] Housing Matching Actual Living Standards
+- *Askinūhunna min Ḥaythu Sakantum min Wujdikum:* Lodge them where you dwell, according to your actual financial capacity and means.
+- *Prohibiting Downgrading:* A wealthy husband cannot force his divorced wife into substandard housing while he lives in luxury.
 
-#### [34] Strict Prohibition of Harassment
-- Wa la tudarroohunna li-tudayyiqoo 'alayhinn: and do not harass them in order to make their living conditions unbearable.
+#### [34] Strict Embargo on Domestic Harassment
+- *Wa Lā Tuḍārrūhunna li-Tuḍayyiqū 'Alayhinn:* And do not inflict harm or harassment upon them in order to make life unbearable!
+- *Banning Passive Aggression:* Criminalizing subtle psychological abuse, withholding utilities, or hostility designed to force her out.
 
 #### [35] Protecting Vulnerable Divorced Women
-- Banning passive-aggressive domestic cruelty designed to force the woman to abandon her shelter prematurely.
+- *Sanctuary Against Coercion:* Ensuring the former wife does not forfeit her legal rights or financial dues out of sheer desperation.
+- *The Shield of Law:* The state and community must enforce the wife's peaceful right of residence without intimidation.
 
-#### [36] The Dignity of Continuous Maintenance
-- Ensuring that separation does not degrade the material standard of living she enjoyed during matrimony.
+#### [36] Preserving Dignity Post-Separation
+- *Continuity of Maintenance:* Separation of hearts must not result in the degradation of human dignity or standard of physical living.
+- *The Civilized Society:* The moral health of an entire civilization is judged by how it protects women and children after marital breakdown.
+
+---
 
 ### PILLAR 10: FULL MAINTENANCE FOR PREGNANT MOTHERS
-*Wa In Kunna Ulati Hamlin fa-Anfiqoo 'Alayhinn, Breastfeeding Compensation & Consultation*
+*Wa In Kunna Ulāti Ḥamlin fa-Anfiqū 'Alayhinn, Breastfeeding Wages & Consult in Ma'rūf*
 
-#### [37] Compulsory Support for Expectant Mothers
-- Wa in kunna ulati hamlin fa-anfiqoo 'alayhinna hatta yada'na hamlahunn: spend on pregnant wives until birth.
+#### [37] Mandatory Support for Expectant Wives
+- *Wa In Kunna Ulāti Ḥamlin fa-Anfiqū 'Alayhinn:* If they are pregnant, provide full financial maintenance until they deliver their child.
+- *Unconditional Coverage:* Food, clothing, medical care, and housing are mandatory legal obligations upon the father.
 
 #### [38] Fair Compensation for Nursing Mothers
-- Fa-in arda'na lakum fa-atoohunna ujoorahunn: and if they breastfeed your child after divorce, pay their due wages.
+- *Fa-In Arḍa'na Lakum fa-Ātūhunna Ujūrahunn:* And if they breastfeed your child after divorce, pay them their rightful, fair wages!
+- *Economic Independence:* Acknowledging maternal lactation as valuable labor deserving independent, dignified remuneration.
 
-#### [39] Mutual Consultation in Goodness (Ma'roof)
-- Wa'tamiroo baynakum bi-ma'roof: and consult together in recognized goodness and mutual goodwill.
+#### [39] Mutual Consultation in Goodness (Ma'rūf)
+- *Wa'tamirū Baynakum bi-Ma'rūf:* And consult together in recognized goodness, mutual dignity, and cooperative goodwill.
+- *Co-Parenting with Dignity:* Barring parents from weaponizing the child, parental access, or custody disputes against one another.
 
 #### [40] Contingency for Impasse: Wet Nurses
-- Wa in ta'asartum fa-saturdi'u lahu ukhra: if you encounter difficult friction, another woman may breastfeed.
+- *Wa In Ta'āsartum fa-Saturḍi'u Lahū Ukhrā:* If you encounter irreconcilable friction, another woman may nurse the child.
+- *Protecting the Infant's Rights:* The physical well-being of the infant takes precedence over parental pride and obstinacy.
 
 ---
 
 ## Plate 06: CAPACITY-BASED SPENDING & HARDSHIP TRANSCENDED
-**Section:** `PLATE 06 : CAPACITY & EASE` | **Focus:** Pillars 11 & 12: Li-Yunfiq Dhu Sa'atin min Sa'atih, Spending According to Divine Provision, Ease After Hardship
+**Section:** `PLATE 06 : PROPORTIONATE MAINTENANCE & EXPANSIVE EASE` | **Focus:** Pillars 11 & 12: Li-Yunfiq Dhū Sa'atin min Sa'atih, Lā Yukallifullāh & Sayaj'alullāhu Ba'da 'Usrin Yusrā (Āyah 7)
 
 ### PILLAR 11: EXPENDITURE COMMENSURATE TO WEALTH
-*Li-Yunfiq Dhu Sa'ah, The Constrained Spends from What Allah Gave & No Burden*
+*Li-Yunfiq Dhū Sa'ah, The Constrained Spends from What Allah Gave & No Burden*
 
 #### [41] The Affluent Must Spend Proportionately
-- Li-yunfiq dhu sa'atin min sa'atih: let the man of vast means spend generously according to his wealth.
+- *Li-Yunfiq Dhū Sa'atin min Sa'atih:* Let the man of vast financial means spend generously according to his abundant capacity.
+- *No Stinginess for the Wealthy:* The affluent husband is legally and spiritually barred from pleading artificial poverty to shortchange his family.
 
-#### [42] The Realism for the Impoverished
-- Wa man qudira 'alayhi rizquhu: and whoever has his provision restricted, let him spend from what Allah granted him.
+#### [42] Compassionate Realism for the Impoverished
+- *Wa Man Qudira 'Alayhi Rizquh:* And whoever has his sustenance restricted, let him spend from whatever modest means Allah granted him.
+- *Eradicating Impossible Demands:* Divorced wives and courts must not impose crushing, impossible financial demands upon poor men.
 
 #### [43] No Soul Burdened Beyond Divine Gifts
-- La yukallifu Allahu nafsan illa ma ataha: Allah never tasks any soul beyond that which He has bestowed upon it.
+- *Lā Yukallifullāhu Nafsan Illā Mā Ātāhā:* Allah never places a burden upon any soul beyond that which He has bestowed upon it!
+- *The Universal Principle:* Economic obligations in Islam are always calibrated to actual capacity, preserving justice for both parties.
 
-#### [44] Protecting Both Spouses from Injustice
-- Preventing wives from demanding impossible luxury, and preventing wealthy husbands from pleading artificial poverty.
+#### [44] Preventing Mutual Oppression
+- *Balanced Justice:* Protecting the husband from bankruptcy, while protecting the wife and children from destitution and abandonment.
+- *The Harmony of Law:* Islamic domestic law establishes an equilibrium where neither gender can exploit the other.
+
+---
 
 ### PILLAR 12: THE GUARANTEE OF EASE AFTER HARDSHIP
-*Sayaj'alu Allahu Ba'da 'Usrin Yusra, Temporal Nature of Crisis & Divine Guarantee*
+*Sayaj'alullāhu Ba'da 'Usrin Yusrā, The Corridor of Trial & Unshakeable Hope*
 
 #### [45] The Infallible Sovereign Guarantee
-- Sayaj'alu Allahu ba'da 'usrin yusra: Allah will soon bring about, after intense hardship, expansive ease!
+- *Sayaj'alullāhu Ba'da 'Usrin Yusrā:* Allah will soon bring about, after intense hardship, expansive ease and relief!
+- *The Unbroken Promise:* The particle *Sa-* signifies an imminent, inevitable arrival; distress is destined to be swallowed by grace.
 
-#### [46] Hardship Bound by Two Eases
-- Echoing Surah Ash-Sharh: distress is temporary, fragile, and inevitably overtaken by divine relief.
+#### [46] Hardship Bound by Expansive Relief
+- *The Grammar of Hope:* Echoing Surah Ash-Sharh: *'Usr* (hardship) is singular and limited, while *Yusr* (ease) is boundless and eternal.
+- *No Permanent Midnight:* Dark financial valleys and painful divorces are temporary corridors leading to brighter spiritual horizons.
 
-#### [47] Mental Solace in Financial Strain
-- Comforting families undergoing divorce or poverty that their current constriction is not their permanent destiny.
+#### [47] Mental Solace in Bitter Strain
+- *Comforting Wounded Families:* Reassuring parents and children that current economic constriction is not their permanent destiny.
+- *Healing Post-Divorce Trauma:* Instilling tranquil confidence that God will restore joy, abundance, and peace to sincere hearts.
 
 #### [48] Anchoring Hope in the Sustainer
-- Teaching the faithful to look through the storm of immediate difficulty toward the promised dawn of relief.
+- *Looking Through the Storm:* Teaching the faithful to focus not on the immediate difficulty, but on the Almighty Deliverer who guides it.
+- *The Keystone of Resilience:* Surviving domestic breakdown by holding unshakeable conviction in divine restoration and ease.
 
 ---
 
 ## Plate 07: THE RUINS OF REBELLIOUS TOWNSHIPS
-**Section:** `PLATE 07 : REBELLIOUS TOWNSHIPS` | **Focus:** Pillars 13 & 14: How Many Cities Rebelled, Severe Accounting, Tasting Catastrophic Fruit & Prepared Severe Doom
+**Section:** `PLATE 07 : VANISHED EMPIRES & DOMESTIC OPPRESSION` | **Focus:** Pillars 13 & 14: Townships That Rebelled, Severe Audit, Wabāl & Prepared Torment (Ayāt 8–10)
 
 ### PILLAR 13: THE HISTORICAL RETRIBUTION OF ARROGANCE
-*Wa Ka'ayyin min Qaryatin 'Atat, Rebellious Against Lord and Messengers, Stern Accounting*
+*Wa Ka'ayyin min Qaryatin 'Atat, Fa-Ḥāsabnāhā Ḥisāban Shadīdā & 'Adhāban Nukrā*
 
 #### [49] The Warning from Vanished Empires
-- Wa ka'ayyin min qaryatin 'atat 'an amri Rabbiha wa rusulih: how many townships insolently rebelled against their Lord!
+- *Wa Ka'ayyin min Qaryatin 'Atat:* How many proud, powerful townships insolently rebelled against the command of their Lord and Messengers!
+- *Elevating the Horizon:* Connecting intimate domestic ethics directly to the monumental geopolitical fate of entire civilizations.
 
 #### [50] The Rigorous Sovereign Audit
-- Fa-hasabnaha hisaban shadeedan: so We called them to a severe, unsparing accounting for their corruption.
+- *Fa-Ḥāsabnāhā Ḥisāban Shadīdā:* So We called them to a severe, rigorous, unsparing audit and accounting for their systemic injustice.
+- *No Impunity:* Divine justice tracks institutional oppression; nations that tolerate cruelty to the vulnerable face inevitable reckoning.
 
-#### [51] Terrible Unheard-of Chastisement
-- Wa 'adhdhabnaha 'adhaban nukra: and We punished them with an unprecedented, dreadful chastisement.
+#### [51] Terrible Unprecedented Chastisement
+- *Wa 'Adhdhabnāhā 'Adhāban Nukrā:* And We punished them with an unprecedented, dreadful, and catastrophic chastisement!
+- *The Collapse of Power:* Fortified stone walls, massive armies, and immense treasuries could not shield them when the decree fell.
 
-#### [52] Domestic Law Linked to Civilizational Health
-- Connecting marital justice directly to the survival of civilizations: moral rot in homes destroys whole cities.
+#### [52] Domestic Cruelty as Civilizational Cancer
+- *The Microcosm of Society:* Injustice within the household is the seed of national ruin; a society that abuses its women rots from within.
+- *The Moral Immune System:* Upholding divine family law is the indispensable shield protecting civilization from collapse.
+
+---
 
 ### PILLAR 14: TASTING THE BITTER HARVEST OF DEFIANCE
-*Fa-Dhaqat Wabala Amriha, The End Was Utter Loss & Severe Torment Prepared*
+*Fa-Dhāqat Wabāla Amrihā, 'Āqibatu Amrihā Khusrā & Fattaqullāha Yā Ulīl-Albāb*
 
-#### [53] Tasting the Evil Fruit of Rebellion
-- Fa-dhaqat wabala amriha: so each rebellious society tasted the catastrophic consequence of its conduct.
+#### [53] Tasting the Bitter Harvest of Transgression
+- *Fa-Dhāqat Wabāla Amrihā:* So each rebellious township tasted the catastrophic, heavy consequence (*Wabāl*) of its corruption.
+- *The Inevitable Reaping:* What human societies sow in arrogance and cruelty, they inevitably reap in humiliation and devastation.
 
-#### [54] The Final Outcome: Total Perdition
-- Wa kana 'aqibatu amriha khusra: and the ultimate culmination of their arrogant affair was absolute loss!
+#### [54] The Ultimate Outcome: Absolute Perdition
+- *Wa Kāna 'Āqibatu Amrihā Khusrā:* And the ultimate culmination and end of their arrogant affair was absolute, unmitigated loss!
+- *The Bankrupt Empire:* History's graveyard is filled with superpowers that believed themselves invincible, now reduced to dust.
 
-#### [55] Prepared Chastisement for Deniers
-- A'adda Allahu lahum 'adhaban shadeedan: Allah has prepared for them a crushing, inescapable punishment.
+#### [55] Prepared Torment for the Defiant
+- *A'addallāhu Lahum 'Adhāban Shadīdā:* Allah has prepared for them in the eternal realm a crushing, inescapable punishment.
+- *Double Retribution:* Tasting ruin in Dunya followed by an unsparing trial on the Day of Judgment.
 
-#### [56] The Call to Men of Understanding
-- Fattaqoo Allaha ya olee al-albabi alladhina amanoo: so fear Allah, O people of profound intellect who believe!
+#### [56] The Summons to Men of Intellect
+- *Fattaqullāha Yā Ulīl-Albāb:* So maintain awe and fear of Allah, O people of profound intellect and spiritual discernment who believe!
+- *True Wisdom:* True intelligence is not tactical cunning; it is aligning one's life, family, and society with divine revelation.
 
 ---
 
 ## Plate 08: THE GUIDING APOSTLE & THE SEVEN HEAVENS
-**Section:** `PLATE 08 : SEVEN HEAVENS` | **Focus:** Pillars 15 & 16: Sending a Reminder, Messenger Bringing from Darkness to Light, Seven Heavens & Encompassing Knowledge
+**Section:** `PLATE 08 : THE MESSENGER OF LIGHT & THE SEVEN HEAVENS` | **Focus:** Pillars 15 & 16: Rasūlan Yatlū Āyātillāh, Darkness to Light, Seven Heavens & Encompassing Knowledge (Ayāt 10–12)
 
 ### PILLAR 15: THE APOSTLE OF LIGHT & IMMORTAL REWARD
-*Qad Anzala Allahu Lakum Dhikra, Rasoolan Yatloo Ayatillah, Darkness to Light*
+*Qad Anzalallāhu Dhikrā, Rasūlan Yatlū, Minaẓ-Ẓulumāti Ilan-Nūr & Qad Aḥsanallāh*
 
 #### [57] The Descent of the Living Reminder
-- Qad anzala Allahu ilaykum dhikra: Allah has indeed sent down unto you an awakening Reminder (Scripture).
+- *Qad Anzalallāhu Ilaykum Dhikrā:* Allah has indeed sent down unto you an awakening, transformative Reminder (*Dhikr*).
+- *The Living Compass:* Scripture revealed to rescue human consciousness from the trance of cruelty, ignorance, and despair.
 
 #### [58] The Messenger Reciting Manifest Signs
-- Rasoolan yatloo 'alaykum ayati Allahi mubayyinat: an apostle reciting clear divine signs of justice and truth.
+- *Rasūlan Yatlū 'Alaykum Āyātillāhi Mubayyināt:* An apostle reciting clear, manifest divine signs of justice, compassion, and truth.
+- *The Model of Integrity:* The Prophet ﷺ living the revelation, demonstrating how to treat wives with tenderness and govern with equity.
 
-#### [59] Liberation from Darkness into Radiant Light
-- Li-yukhrija alladhina amanoo wa 'amiloo as-salihati mina adh-dhulumati ila an-noor: guiding from shadows to light.
+#### [59] Emancipation from Shadows into Radiant Light
+- *Li-Yukhrijalladhīna Āmanū Minaẓ-Ẓulumāti Ilan-Nūr:* To lead those who believe and do righteous deeds out of darkness into light!
+- *The Great Emancipation:* Breaking the chains of patriarchal tyranny, tribal savagery, and economic oppression through revelation.
 
-#### [60] Perpetual Abodes with Flowing Springs
-- Admitting believers into eternal paradises beneath which rivers flow: Qad ahsana Allahu lahu rizqa!
-
-### PILLAR 16: COSMIC ARCHITECTURE & ENCOMPASSING KNOWLEDGE
-*Seven Heavens and of the Earth Like Them, Command Descends & Knowing All Things*
-
-#### [61] The Sevenfold Multiverse Architecture
-- Allahu alladhi khalaqa sab'a samawatin wa mina al-ardi mithlahunn: Allah created seven heavens and of the earth like them.
-
-#### [62] The Continuous Descent of Cosmic Decrees
-- Yatanazzalu al-amru baynahunna: the divine command continuously descends through their immense cosmic strata.
-
-#### [63] Omnipotence Verified by Cosmology
-- Li-ta'lamoo anna Allaha 'ala kulli shay'in Qadeer: that you may know with absolute certainty that Allah is Omnipotent!
-
-#### [64] Total Knowledge Encompassing Creation
-- Wa anna Allaha qad ahata bi-kulli shay'in 'ilma: and that Allah has completely encompassed all things in uncreated knowledge!
+#### [60] Perpetual Abodes with Murmuring Streams
+- *Qad Aḥsanallāhu Lahū Rizqā:* Admitting believers into eternal gardens with flowing rivers: Allah has perfected for them an exquisite provision!
+- *The Final Vindication:* The patient soul who suffered domestic trauma with dignity inherits eternal mansions of delight in Paradise.
 
 ---
+
+### PILLAR 16: COSMIC ARCHITECTURE & ENCOMPASSING KNOWLEDGE
+*Seven Heavens and Earth, Yatanazzalul-Amr, 'Alā Kulli Shay'in Qadīr & Encompassing Knowledge*
+
+#### [61] The Sevenfold Multiverse Architecture
+- *Allāhulladhī Khalaqa Sab'a Samāwātin wa Minal-Arḍi Mithlahunn:* Allah is the One who created seven heavens and of the earth like them.
+- *Cosmic Staggering Scale:* Framing domestic legislation against the colossal backdrop of multi-layered cosmic space.
+
+#### [62] The Continuous Descent of Cosmic Decrees
+- *Yatanazzalul-Amru Baynahunn:* The sovereign divine command continuously descends through their immense celestial strata.
+- *The Pulse of Creation:* Every galaxy, planet, atom, and human heartbeat is sustained by the continuous descent of divine command.
+
+#### [63] Omnipotence Verified by Cosmology
+- *Li-Ta'lamū Annallāha 'Alā Kulli Shay'in Qadīr:* That you may know with absolute, unshakable certainty that Allah is Omnipotent!
+- *The Source of Confidence:* The God who governs the expansion of the universe is fully capable of providing your sustenance and ease.
+
+#### [64] The Sovereign Seal: Encompassing Knowledge
+- *Wa Annallāha Qad Aḥāṭa bi-Kulli Shay'in 'Ilmā:* And that Allah has completely encompassed all things in uncreated, flawless knowledge!
+- *READ. REFLECT. RETURN:* The decree is sealed: protect the vulnerable in the home, trust in Makhraj, fear the God of the seven heavens, and live in truth!
